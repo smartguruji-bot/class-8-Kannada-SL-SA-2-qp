@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Class 8 Second Language Kannada SA-2 Question Paper Generator 2026-27 - SmartGuruji</title>
+  <title>8ನೇ ತರಗತಿ ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ SA-2 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ 2026-27 - SmartGuruji</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Kannada:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     /* =====================================================================
-       SCOPED STYLES FOR #sg8knsa2_root (SmartGuruji Class 8 SL Kannada SA-2)
+       SCOPED STYLES FOR #sg8knsa2-root (SMARTGURUJI Class 8 Kannada SL SA-2)
        ===================================================================== */
-    #sg8knsa2_root {
-      font-family: 'Noto Sans Kannada', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    #sg8knsa2-root {
+      font-family: 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
       font-size: 1.2rem;
       line-height: 1.6;
       color: #1e293b;
@@ -22,39 +22,40 @@
       box-sizing: border-box;
     }
 
-    #sg8knsa2_root *,
-    #sg8knsa2_root *::before,
-    #sg8knsa2_root *::after {
+    #sg8knsa2-root *,
+    #sg8knsa2-root *::before,
+    #sg8knsa2-root *::after {
       box-sizing: border-box;
     }
 
-    .sg8knsa2_container {
+    .sg8knsa2-container {
       max-width: 1000px;
       margin: 0 auto;
     }
 
-    /* Marathi Description Intro Card */
-    .sg8knsa2_intro_card {
-      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #ea580c 100%);
+    /* Kannada Intro Header Card */
+    .sg8knsa2-hero {
+      background: linear-gradient(135deg, #1d4ed8 0%, #6d28d9 58%, #ea580c 100%);
       color: #ffffff;
-      border-radius: 16px;
-      padding: 22px 24px;
+      border-radius: 18px;
+      padding: 24px 26px;
       margin-bottom: 18px;
-      box-shadow: 0 10px 26px rgba(79, 70, 229, 0.22);
+      box-shadow: 0 10px 26px rgba(37, 99, 235, 0.22);
     }
 
-    .sg8knsa2_brand_bar {
+    .sg8knsa2-brand-tag {
       display: inline-block;
       background: rgba(255, 255, 255, 0.2);
-      padding: 3px 12px;
+      color: #ffffff;
+      padding: 4px 14px;
       border-radius: 999px;
       font-size: 0.98rem;
       font-weight: 800;
-      letter-spacing: 0.6px;
-      margin-bottom: 8px;
+      letter-spacing: 0.8px;
+      margin-bottom: 10px;
     }
 
-    .sg8knsa2_intro_title {
+    .sg8knsa2-hero-title {
       margin: 0 0 10px 0;
       font-size: 1.55rem;
       font-weight: 800;
@@ -62,104 +63,67 @@
       color: #ffffff;
     }
 
-    .sg8knsa2_intro_desc {
-      margin: 0 0 12px 0;
+    .sg8knsa2-hero-desc {
+      margin: 0 0 14px 0;
       font-size: 1.2rem;
       color: #f8fafc;
     }
 
-    .sg8knsa2_intro_badges {
+    .sg8knsa2-badges {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
 
-    .sg8knsa2_badge {
-      background: rgba(255, 255, 255, 0.18);
+    .sg8knsa2-badge {
+      background: rgba(15, 23, 42, 0.25);
       color: #ffffff;
-      padding: 4px 12px;
+      padding: 5px 12px;
       border-radius: 999px;
       font-size: 1.02rem;
       font-weight: 600;
     }
 
     /* Control Panel */
-    .sg8knsa2_panel {
+    .sg8knsa2-panel {
       background: #ffffff;
       border-radius: 16px;
-      padding: 20px;
+      padding: 20px 22px;
       margin-bottom: 18px;
       box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
     }
 
-    .sg8knsa2_label_head {
-      font-size: 1.2rem;
+    .sg8knsa2-panel-title {
+      font-size: 1.25rem;
       font-weight: 800;
-      color: #1e1b4b;
-      margin: 0 0 10px 0;
+      color: #1e3a8a;
+      margin: 0 0 12px 0;
     }
 
-    /* Marks Tabs */
-    .sg8knsa2_marks_tabs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .sg8knsa2_mark_btn {
-      font-family: inherit;
-      font-size: 1.2rem;
-      font-weight: 700;
-      padding: 12px 10px;
-      border: none;
-      border-radius: 12px;
-      background: #e2e8f0;
-      color: #334155;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      text-align: center;
-    }
-
-    .sg8knsa2_mark_btn small {
-      display: block;
-      font-size: 0.98rem;
-      font-weight: 600;
-      opacity: 0.92;
-      margin-top: 2px;
-    }
-
-    .sg8knsa2_mark_btn.sg8knsa2_active {
-      background: linear-gradient(135deg, #2563eb, #4f46e5);
-      color: #ffffff;
-      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
-    }
-
-    /* Form Grid */
-    .sg8knsa2_form_grid {
+    .sg8knsa2-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 12px;
       margin-bottom: 16px;
     }
 
-    .sg8knsa2_field {
+    .sg8knsa2-field {
       display: flex;
       flex-direction: column;
       gap: 4px;
     }
 
-    .sg8knsa2_field label {
+    .sg8knsa2-field label {
       font-size: 1.08rem;
       font-weight: 700;
       color: #334155;
     }
 
-    .sg8knsa2_field input,
-    .sg8knsa2_field select {
+    .sg8knsa2-field input,
+    .sg8knsa2-field select {
       font-family: inherit;
       font-size: 1.15rem;
-      padding: 9px 11px;
+      padding: 9px 12px;
       border-radius: 10px;
       border: 1.5px solid #cbd5e1;
       background: #f8fafc;
@@ -167,25 +131,25 @@
       outline: none;
     }
 
-    .sg8knsa2_field input:focus,
-    .sg8knsa2_field select:focus {
-      border-color: #4f46e5;
+    .sg8knsa2-field input:focus,
+    .sg8knsa2-field select:focus {
+      border-color: #2563eb;
       background: #ffffff;
     }
 
-    /* Toggle Row */
-    .sg8knsa2_toggles {
+    /* Toggles Row */
+    .sg8knsa2-toggles {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 18px;
       margin-bottom: 16px;
       padding: 10px 14px;
       background: #f8fafc;
       border-radius: 10px;
     }
 
-    .sg8knsa2_toggle_item {
-      display: flex;
+    .sg8knsa2-toggle-item {
+      display: inline-flex;
       align-items: center;
       gap: 8px;
       font-size: 1.12rem;
@@ -194,125 +158,174 @@
       cursor: pointer;
     }
 
-    .sg8knsa2_toggle_item input {
+    .sg8knsa2-toggle-item input {
       width: 18px;
       height: 18px;
-      accent-color: #4f46e5;
+      accent-color: #6d28d9;
+      cursor: pointer;
     }
 
     /* Action Buttons */
-    .sg8knsa2_btn_grid {
+    .sg8knsa2-btn-row {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 16px;
     }
 
-    .sg8knsa2_btn {
+    .sg8knsa2-btn {
       font-family: inherit;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 700;
       padding: 11px 16px;
       border: none;
       border-radius: 11px;
       cursor: pointer;
       color: #ffffff;
-      transition: transform 0.15s ease, box-shadow 0.2s ease;
-      flex: 1 1 180px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      flex: 1 1 175px;
     }
 
-    .sg8knsa2_btn:hover {
+    .sg8knsa2-btn:hover {
       transform: translateY(-1px);
+      opacity: 0.95;
     }
 
-    .sg8knsa2_btn_green { background: linear-gradient(135deg, #059669, #047857); }
-    .sg8knsa2_btn_blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
-    .sg8knsa2_btn_purple { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
-    .sg8knsa2_btn_orange { background: linear-gradient(135deg, #ea580c, #c2410c); }
-    .sg8knsa2_btn_red { background: linear-gradient(135deg, #dc2626, #b91c1c); }
-    .sg8knsa2_btn_slate { background: linear-gradient(135deg, #475569, #334155); }
+    .sg8knsa2-btn-blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+    .sg8knsa2-btn-purple { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
+    .sg8knsa2-btn-orange { background: linear-gradient(135deg, #ea580c, #c2410c); }
+    .sg8knsa2-btn-green { background: linear-gradient(135deg, #059669, #047857); }
+    .sg8knsa2-btn-red { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+    .sg8knsa2-btn-slate { background: linear-gradient(135deg, #475569, #334155); }
 
-    /* Validation Pill */
-    .sg8knsa2_status_bar {
+    /* Validation Status Bar */
+    .sg8knsa2-status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
       background: #ecfdf5;
       color: #065f46;
-      padding: 8px 14px;
+      padding: 10px 14px;
       border-radius: 10px;
       font-size: 1.08rem;
       font-weight: 700;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       border-left: 4px solid #059669;
     }
 
-    /* View Tabs */
-    .sg8knsa2_view_tabs {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 10px;
-    }
-
-    .sg8knsa2_tab_btn {
-      font-family: inherit;
-      font-size: 1.18rem;
-      font-weight: 700;
-      padding: 11px 12px;
-      border: none;
-      border-radius: 10px;
-      background: #f1f5f9;
-      color: #334155;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .sg8knsa2_tab_btn.sg8knsa2_active {
-      background: #7c3aed;
-      color: #ffffff;
-      box-shadow: 0 4px 12px rgba(124, 58, 237, 0.28);
-    }
-
-    /* Set Switcher Bar (when multiple sets generated) */
-    .sg8knsa2_set_bar {
+    /* Set Switcher Bar (when multiple sets > 1) */
+    .sg8knsa2-set-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 14px;
     }
 
-    .sg8knsa2_set_chip {
+    .sg8knsa2-set-pill {
       font-family: inherit;
       font-size: 1.08rem;
       font-weight: 700;
       padding: 7px 14px;
       border-radius: 999px;
-      border: none;
-      background: #e2e8f0;
-      color: #1e293b;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: #334155;
       cursor: pointer;
     }
 
-    .sg8knsa2_set_chip.sg8knsa2_active {
+    .sg8knsa2-set-pill.sg8knsa2-active {
       background: #ea580c;
       color: #ffffff;
+      border-color: #ea580c;
     }
 
-    /* Printable Paper Output Surface */
-    .sg8knsa2_paper_wrap {
+    /* View Tabs */
+    .sg8knsa2-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+    }
+
+    .sg8knsa2-tab {
+      font-family: inherit;
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 11px 12px;
+      border: none;
+      border-radius: 10px;
+      background: #e2e8f0;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sg8knsa2-tab.sg8knsa2-active {
+      background: #6d28d9;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.28);
+    }
+
+    /* Teacher Question Editor Drawer */
+    .sg8knsa2-editor-box {
+      display: none;
+      background: #fff7ed;
+      border: 1.5px solid #fdba74;
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .sg8knsa2-editor-box.sg8knsa2-open {
+      display: block;
+    }
+
+    .sg8knsa2-editor-row {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .sg8knsa2-editor-row label {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #9a3412;
+      margin-bottom: 4px;
+    }
+
+    .sg8knsa2-editor-row textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 1.1rem;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      resize: vertical;
+      min-height: 54px;
+    }
+
+    /* Printable Paper Preview Surface */
+    .sg8knsa2-paper {
       background: #ffffff;
       border-radius: 14px;
       padding: 24px 26px;
-      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.08);
-      position: relative;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
       color: #000000;
+      position: relative;
     }
 
-    .sg8knsa2_paper_header {
+    .sg8knsa2-paper-top {
       text-align: center;
       border-bottom: 2px solid #0f172a;
       padding-bottom: 10px;
       margin-bottom: 12px;
     }
 
-    .sg8knsa2_logo_row {
+    .sg8knsa2-logo-row {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -320,44 +333,43 @@
       margin-bottom: 4px;
     }
 
-    .sg8knsa2_logo_svg {
+    .sg8knsa2-logo-svg {
       width: 44px;
       height: 44px;
       flex-shrink: 0;
     }
 
-    .sg8knsa2_board_title {
-      font-size: 1.38rem;
+    .sg8knsa2-board-title {
+      font-size: 1.32rem;
       font-weight: 800;
-      margin: 0 0 2px 0;
+      margin: 0;
       color: #000000;
     }
 
-    .sg8knsa2_school_title {
-      font-size: 1.25rem;
+    .sg8knsa2-school-name {
+      font-size: 1.22rem;
       font-weight: 700;
-      margin: 0 0 6px 0;
+      margin: 3px 0 6px 0;
       color: #111827;
     }
 
-    .sg8knsa2_meta_grid {
+    .sg8knsa2-meta-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 5px 12px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px 12px;
       text-align: left;
-      font-size: 1.14rem;
-      font-weight: 700;
-      margin-top: 8px;
+      font-size: 1.12rem;
+      font-weight: 600;
       padding-top: 6px;
       border-top: 1px dashed #64748b;
     }
 
-    .sg8knsa2_student_box {
+    .sg8knsa2-student-strip {
       display: grid;
       grid-template-columns: 2fr 1.2fr 1fr;
-      gap: 8px;
+      gap: 8px 12px;
       margin-top: 8px;
-      padding: 7px 10px;
+      padding: 8px 10px;
       background: #f8fafc;
       border: 1px solid #94a3b8;
       border-radius: 6px;
@@ -366,16 +378,15 @@
       text-align: left;
     }
 
-    .sg8knsa2_instructions {
+    .sg8knsa2-instructions {
       background: #f8fafc;
-      padding: 7px 12px;
+      padding: 8px 12px;
       border-radius: 8px;
       margin-bottom: 12px;
-      font-size: 1.1rem;
-      color: #1e293b;
+      font-size: 1.08rem;
     }
 
-    .sg8knsa2_section_head {
+    .sg8knsa2-sec-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
@@ -383,31 +394,31 @@
       background: #f1f5f9;
       padding: 7px 12px;
       border-left: 4px solid #1e293b;
-      margin: 14px 0 8px 0;
+      margin: 15px 0 9px 0;
       font-size: 1.18rem;
       font-weight: 800;
       color: #000000;
     }
 
-    .sg8knsa2_sec_marks {
+    .sg8knsa2-sec-marks {
       white-space: nowrap;
       font-size: 1.12rem;
     }
 
-    .sg8knsa2_q_item {
-      margin-bottom: 10px;
+    .sg8knsa2-q-item {
+      margin-bottom: 11px;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
-    .sg8knsa2_q_text {
+    .sg8knsa2-q-text {
       font-size: 1.18rem;
       font-weight: 600;
       margin: 0 0 4px 0;
-      color: #000000;
+      white-space: pre-line;
     }
 
-    .sg8knsa2_options_grid {
+    .sg8knsa2-opts {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 4px 16px;
@@ -416,50 +427,47 @@
       margin-top: 3px;
     }
 
-    .sg8knsa2_or_badge {
-      display: block;
-      text-align: center;
-      font-weight: 800;
-      font-size: 1.1rem;
-      margin: 4px 0;
-      color: #334155;
-    }
-
-    .sg8knsa2_choice_text {
-      padding-left: 20px;
-      font-size: 1.16rem;
-      font-weight: 600;
-      white-space: pre-line;
-    }
-
-    .sg8knsa2_passage_box {
+    .sg8knsa2-passage {
       background: #f8fafc;
       border-left: 3px solid #475569;
       padding: 9px 12px;
-      margin: 6px 0 6px 14px;
+      margin: 6px 0 7px 16px;
       font-size: 1.14rem;
       text-align: justify;
     }
 
-    .sg8knsa2_sub_q {
+    .sg8knsa2-subq {
       padding-left: 20px;
       margin-top: 4px;
       font-size: 1.15rem;
       font-weight: 600;
     }
 
-    /* Writing Lines for Answer Sheet Mode */
-    .sg8knsa2_lines_wrap {
+    .sg8knsa2-or-block {
+      padding-left: 20px;
+      margin-top: 4px;
+    }
+
+    .sg8knsa2-or-tag {
+      font-weight: 800;
+      margin: 4px 0;
+      color: #1e293b;
+      text-align: center;
+      max-width: 240px;
+    }
+
+    /* Writing Lines for Question + Answer Paper */
+    .sg8knsa2-lines {
       margin: 3px 0 5px 18px;
     }
 
-    .sg8knsa2_ans_line {
+    .sg8knsa2-line {
       height: 29px;
       border-bottom: 1px dotted #334155;
       width: 100%;
     }
 
-    .sg8knsa2_ans_inline {
+    .sg8knsa2-inline-ans {
       display: flex;
       align-items: flex-end;
       gap: 8px;
@@ -468,38 +476,45 @@
       font-weight: 600;
     }
 
-    .sg8knsa2_ans_inline_rule {
+    .sg8knsa2-inline-rule {
       flex: 1;
       border-bottom: 1px dotted #334155;
-      height: 21px;
+      height: 22px;
     }
 
     /* Answer Key Styling */
-    .sg8knsa2_ak_item {
+    .sg8knsa2-ak-card {
       padding: 8px 12px;
       margin-bottom: 8px;
       background: #f8fafc;
       border-left: 4px solid #059669;
       border-radius: 6px;
-      font-size: 1.16rem;
+      font-size: 1.15rem;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
-    .sg8knsa2_ak_q {
+    .sg8knsa2-ak-q {
       font-weight: 700;
       color: #0f172a;
       margin-bottom: 3px;
     }
 
-    .sg8knsa2_ak_a {
+    .sg8knsa2-ak-a {
       color: #065f46;
       font-weight: 600;
       white-space: pre-line;
     }
 
     /* Blueprint Tables */
-    .sg8knsa2_table_wrap {
+    .sg8knsa2-bp-heading {
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 14px 0 8px 0;
+    }
+
+    .sg8knsa2-table-wrap {
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
       margin-bottom: 18px;
@@ -507,86 +522,38 @@
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
     }
 
-    .sg8knsa2_table {
+    .sg8knsa2-table {
       width: 100%;
       border-collapse: collapse;
       min-width: 540px;
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       background: #ffffff;
     }
 
-    .sg8knsa2_table th,
-    .sg8knsa2_table td {
+    .sg8knsa2-table th,
+    .sg8knsa2-table td {
       border: 1px solid #cbd5e1;
-      padding: 7px 9px;
+      padding: 7px 10px;
       text-align: left;
     }
 
-    .sg8knsa2_table th {
+    .sg8knsa2-table th {
       background: #1e293b;
       color: #ffffff;
       font-weight: 700;
     }
 
-    .sg8knsa2_table tr:nth-child(even) td {
+    .sg8knsa2-table tr:nth-child(even) td {
       background: #f8fafc;
     }
 
-    .sg8knsa2_table tr.sg8knsa2_total_row td {
+    .sg8knsa2-table tr.sg8knsa2-total td {
       background: #e2e8f0;
       font-weight: 800;
       color: #0f172a;
     }
 
-    .sg8knsa2_bp_title {
-      font-size: 1.22rem;
-      font-weight: 800;
-      color: #0f172a;
-      margin: 14px 0 8px 0;
-    }
-
-    /* Teacher Question Editor Drawer */
-    .sg8knsa2_editor_box {
-      display: none;
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 18px;
-      box-shadow: 0 6px 20px rgba(79, 70, 229, 0.14);
-      border: 2px solid #7c3aed;
-    }
-
-    .sg8knsa2_editor_box.sg8knsa2_open {
-      display: block;
-    }
-
-    .sg8knsa2_editor_item {
-      padding: 10px;
-      border-radius: 10px;
-      background: #f8fafc;
-      margin-bottom: 10px;
-    }
-
-    .sg8knsa2_editor_item label {
-      display: block;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #4f46e5;
-      margin-bottom: 4px;
-    }
-
-    .sg8knsa2_editor_item textarea {
-      width: 100%;
-      font-family: inherit;
-      font-size: 1.12rem;
-      padding: 8px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      min-height: 58px;
-      resize: vertical;
-    }
-
-    .sg8knsa2_watermark_preview {
+    .sg8knsa2-watermark-preview {
       text-align: right;
       font-size: 0.95rem;
       color: #94a3b8;
@@ -595,8 +562,8 @@
       letter-spacing: 0.5px;
     }
 
-    /* Interlinks Footer Card */
-    .sg8knsa2_links_card {
+    /* Interlinks Card */
+    .sg8knsa2-links-card {
       background: #ffffff;
       border-radius: 16px;
       padding: 22px 24px;
@@ -604,24 +571,24 @@
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
     }
 
-    .sg8knsa2_links_title {
+    .sg8knsa2-links-title {
       font-size: 1.32rem;
       font-weight: 800;
-      color: #4f46e5;
+      color: #1d4ed8;
       margin: 0 0 14px 0;
     }
 
-    .sg8knsa2_links_grid {
+    .sg8knsa2-links-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 10px;
     }
 
-    .sg8knsa2_link_item {
+    .sg8knsa2-link-item {
       display: block;
       text-decoration: none;
-      background: #f5f3ff;
-      color: #4338ca;
+      background: #f0f9ff;
+      color: #0369a1;
       padding: 12px 14px;
       border-radius: 10px;
       font-size: 1.12rem;
@@ -629,12 +596,12 @@
       transition: background 0.2s ease, transform 0.15s ease;
     }
 
-    .sg8knsa2_link_item:hover {
-      background: #ede9fe;
+    .sg8knsa2-link-item:hover {
+      background: #e0f2fe;
       transform: translateY(-1px);
     }
 
-    .sg8knsa2_link_sub {
+    .sg8knsa2-link-sub {
       display: block;
       font-size: 0.98rem;
       font-weight: 600;
@@ -642,13 +609,18 @@
       margin-top: 2px;
     }
 
-    @media (max-width: 640px) {
-      #sg8knsa2_root { padding: 10px 8px 28px; }
-      .sg8knsa2_marks_tabs { grid-template-columns: 1fr; }
-      .sg8knsa2_meta_grid { grid-template-columns: 1fr; }
-      .sg8knsa2_student_box { grid-template-columns: 1fr; }
-      .sg8knsa2_options_grid { grid-template-columns: 1fr; }
-      .sg8knsa2_paper_wrap { padding: 16px 14px; }
+    @media (max-width: 680px) {
+      #sg8knsa2-root {
+        padding: 10px 8px 28px;
+      }
+      .sg8knsa2-meta-grid,
+      .sg8knsa2-student-strip,
+      .sg8knsa2-opts {
+        grid-template-columns: 1fr;
+      }
+      .sg8knsa2-paper {
+        padding: 16px 14px;
+      }
     }
 
     /* Direct Print Fallback CSS (No border, 5mm margin, clean A4) */
@@ -663,45 +635,48 @@
         padding: 0 !important;
         background: #ffffff !important;
       }
-      #sg8knsa2_root {
+      #sg8knsa2-root {
         background: #ffffff !important;
         padding: 0 !important;
         margin: 0 !important;
-        font-size: 10.5pt !important;
+        font-size: 10pt !important;
         line-height: 1.32 !important;
       }
-      .sg8knsa2_no_print {
+      .sg8knsa2-no-print {
         display: none !important;
         visibility: hidden !important;
         height: 0 !important;
         overflow: hidden !important;
       }
-      .sg8knsa2_container { max-width: 100% !important; margin: 0 !important; }
-      .sg8knsa2_paper_wrap {
+      .sg8knsa2-container {
+        max-width: 100% !important;
+        margin: 0 !important;
+      }
+      .sg8knsa2-paper {
         box-shadow: none !important;
         border: none !important;
         border-radius: 0 !important;
         padding: 0 !important;
         margin: 0 !important;
       }
-      .sg8knsa2_section_head {
+      .sg8knsa2-sec-head {
         background: #f3f4f6 !important;
-        border-left: 3pt solid #000000 !important;
-        padding: 3px 8px !important;
+        border-left: 2.8pt solid #000000 !important;
+        padding: 3px 7px !important;
         margin: 7px 0 5px 0 !important;
-        font-size: 10.2pt !important;
+        font-size: 10pt !important;
         break-after: avoid !important;
       }
-      .sg8knsa2_q_item {
+      .sg8knsa2-q-item {
         margin-bottom: 5px !important;
         break-inside: avoid !important;
         page-break-inside: avoid !important;
       }
-      .sg8knsa2_ans_line {
+      .sg8knsa2-line {
         height: 8.5mm !important;
         border-bottom: 0.6pt dotted #000000 !important;
       }
-      .sg8knsa2_watermark_preview {
+      .sg8knsa2-watermark-preview {
         position: fixed !important;
         bottom: 1.5mm !important;
         right: 3mm !important;
@@ -713,180 +688,166 @@
   </style>
 </head>
 <body>
-  <div id="sg8knsa2_root">
-    <div class="sg8knsa2_container">
+  <div id="sg8knsa2-root">
+    <div class="sg8knsa2-container">
 
-      <!-- Marathi Description at the Start (Hidden in PDF Print) -->
-      <header class="sg8knsa2_intro_card sg8knsa2_no_print">
-        <div class="sg8knsa2_brand_bar">SMARTGURUJI — EDUCATIONAL TOOL</div>
-        <h1 class="sg8knsa2_intro_title">इयत्ता 8वी द्वितीय भाषा कन्नड (ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ) — SA-2 प्रश्नपत्रिका जनरेटर 2026-27</h1>
-        <p class="sg8knsa2_intro_desc">
-          कर्नाटक राज्य अभ्यासक्रम (DSERT / KTBS) इयत्ता 8वी द्वितीय भाषा कन्नडच्या अधिकृत पाठ्यपुस्तकावर, मार्च 2026 नमुना प्रश्नपत्रिकेवर आणि अचूक पाठनिहाय गुणविभागणीवर (Chapterwise Weightage) आधारित हे ऑनलाइन <strong>SA-2 प्रश्नपत्रिका जनरेटर टूल</strong> शिक्षक व विद्यार्थ्यांसाठी तयार केले आहे. या टूलच्या मदतीने तुम्ही फक्त एका क्लिकमध्ये <strong>50 गुणांची (24 प्रश्न — 11 विभाग)</strong> तसेच 30 व 40 गुणांची संपूर्ण कन्नड प्रश्नपत्रिका, प्रश्न व उत्तरपत्रिका, स्वतंत्र उत्तरसूची (Answer Key) आणि संपूर्ण ब्लूप्रिंट तयार करून कोणत्याही ब्राउझरवर स्वच्छ A4 PDF स्वरूपात डाउनलोड किंवा प्रिंट करू शकता.
+      <!-- Kannada Tool Description Header (Hidden in Print) -->
+      <header class="sg8knsa2-hero sg8knsa2-no-print">
+        <div class="sg8knsa2-brand-tag">SMARTGURUJI • KARNATAKA STATE SYLLABUS</div>
+        <h1 class="sg8knsa2-hero-title">8ನೇ ತರಗತಿ ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ — SA-2 ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ (2026-27)</h1>
+        <p class="sg8knsa2-hero-desc">
+          ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪಠ್ಯಕ್ರಮದ 8ನೇ ತರಗತಿ <strong>ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ (ತಿಳಿ ಕನ್ನಡ)</strong> ಪಠ್ಯಪುಸ್ತಕ, ಅಧಿಕೃತ SA-2 ಮಾದರಿ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಹಾಗೂ ಘಟಕವಾರು ಅಂಕ ಹಂಚಿಕೆ (Chapterwise Weightage) ಆಧರಿಸಿ ಈ ಆನ್‌ಲೈನ್ <strong>ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್</strong> ಅನ್ನು ಶಿಕ್ಷಕರು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ. ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ <strong>24 ಪ್ರಶ್ನೆಗಳು ಮತ್ತು 50 ಅಂಕಗಳ</strong> (11 ವಿಭಾಗಗಳು: I ರಿಂದ XI) ಹೊಸ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ, ಉತ್ತರ ಬರೆಯುವ ಸಾಲುಗಳ ಸಹಿತ ಪ್ರಶ್ನೆ-ಉತ್ತರ ಪತ್ರಿಕೆ, ಪ್ರತ್ಯೇಕ ಉತ್ತರ ಸೂಚಿ ಹಾಗೂ ಸಂಪೂರ್ಣ ನೀಲನಕ್ಷೆಯನ್ನು (Blueprint) ತಯಾರಿಸಿ Samsung ಸೇರಿದಂತೆ ಎಲ್ಲಾ ಬ್ರೌಸರ್‌ಗಳಲ್ಲಿ ಸ್ವಚ್ಛ A4 PDF ರೂಪದಲ್ಲಿ ಮುದ್ರಿಸಬಹುದು.
         </p>
-        <div class="sg8knsa2_intro_badges">
-          <span class="sg8knsa2_badge">24 प्रश्न • 50 गुण • 11 विभाग (I ते XI)</span>
-          <span class="sg8knsa2_badge">अधिकृत घटकनिहाय भारांश</span>
-          <span class="sg8knsa2_badge">1, 2, 3, 5 सेट्स व शिक्षक संपादन</span>
-          <span class="sg8knsa2_badge">Samsung व सर्व ब्राउझर PDF सपोर्ट</span>
+        <div class="sg8knsa2-badges">
+          <span class="sg8knsa2-badge">24 ಪ್ರಶ್ನೆಗಳು • 50 ಅಂಕಗಳು</span>
+          <span class="sg8knsa2-badge">ಸಮಯ: 2 ಗಂಟೆಗಳು</span>
+          <span class="sg8knsa2-badge">ಗದ್ಯ 15 • ಪದ್ಯ 15 • ಪೂರಕ 3 • ಅಪಠಿತ 3 • ವ್ಯಾಕರಣ 14</span>
+          <span class="sg8knsa2-badge">ಆಫ್‌ಲೈನ್ &amp; ಮೊಬೈಲ್ ಸ್ನೇಹಿ</span>
         </div>
       </header>
 
-      <!-- Kannada Generator Control Panel (Hidden in PDF Print) -->
-      <section class="sg8knsa2_panel sg8knsa2_no_print" aria-label="ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ನಿಯಂತ್ರಣ ಫಲಕ">
-        <div class="sg8knsa2_label_head">1. ಅಂಕಗಳ ಆಯ್ಕೆ (Marks Selection):</div>
-        <div class="sg8knsa2_marks_tabs" role="tablist">
-          <button type="button" class="sg8knsa2_mark_btn" data-marks="30">
-            30 ಅಂಕಗಳು (15 ಪ್ರಶ್ನೆಗಳು)
-            <small>ಸಮಯ: 60 ನಿಮಿಷಗಳು</small>
-          </button>
-          <button type="button" class="sg8knsa2_mark_btn" data-marks="40">
-            40 ಅಂಕಗಳು (19 ಪ್ರಶ್ನೆಗಳು)
-            <small>ಸಮಯ: 90 ನಿಮಿಷಗಳು</small>
-          </button>
-          <button type="button" class="sg8knsa2_mark_btn sg8knsa2_active" data-marks="50">
-            50 ಅಂಕಗಳು (24 ಪ್ರಶ್ನೆಗಳು)
-            <small>ಸಮಯ: 2 ಗಂಟೆಗಳು (ಅಧಿಕೃತ ಮಾದರಿ)</small>
-          </button>
-        </div>
+      <!-- Generator Control Panel (Hidden in Print) -->
+      <section class="sg8knsa2-panel sg8knsa2-no-print" aria-label="ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ನಿಯಂತ್ರಣ ಫಲಕ">
+        <h2 class="sg8knsa2-panel-title">1. ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ವಿವರಗಳು ಮತ್ತು ಆಯ್ಕೆಗಳು</h2>
 
-        <div class="sg8knsa2_label_head">2. ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ವಿವರಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು:</div>
-        <div class="sg8knsa2_form_grid">
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_school">ಶಾಲೆಯ ಹೆಸರು</label>
-            <input type="text" id="sg8knsa2_school" value="ಸರ್ಕಾರಿ ಮರಾಠಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ / ಪ್ರೌಢಶಾಲೆ" />
+        <div class="sg8knsa2-grid">
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-school">ಶಾಲೆಯ ಹೆಸರು</label>
+            <input type="text" id="sg8knsa2-school" value="ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ / ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ" />
           </div>
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_student">ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು</label>
-            <input type="text" id="sg8knsa2_student" value="________________________" />
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-student">ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು</label>
+            <input type="text" id="sg8knsa2-student" placeholder="ಖಾಲಿ ಬಿಟ್ಟರೆ ಬರೆಯಲು ಗೆರೆ ಬರುತ್ತದೆ" />
           </div>
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_regno">ನೋಂದಣಿ ಸಂಖ್ಯೆ</label>
-            <input type="text" id="sg8knsa2_regno" value="____________" />
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-regno">ನೋಂದಣಿ ಸಂಖ್ಯೆ</label>
+            <input type="text" id="sg8knsa2-regno" placeholder="ಉದಾ: 801" />
           </div>
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_date">ದಿನಾಂಕ</label>
-            <input type="text" id="sg8knsa2_date" value="___ / ___ / 2027" />
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-date">ದಿನಾಂಕ</label>
+            <input type="text" id="sg8knsa2-date" value="___ / ___ / 2027" />
           </div>
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_sets">ಸೆಟ್‌ಗಳ ಸಂಖ್ಯೆ</label>
-            <select id="sg8knsa2_sets">
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-sets">ಸೆಟ್‌ಗಳ ಸಂಖ್ಯೆ (Sets)</label>
+            <select id="sg8knsa2-sets">
               <option value="1" selected>1 ಸೆಟ್</option>
               <option value="2">2 ಸೆಟ್‌ಗಳು</option>
               <option value="3">3 ಸೆಟ್‌ಗಳು</option>
               <option value="5">5 ಸೆಟ್‌ಗಳು</option>
             </select>
           </div>
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_diff">ಪ್ರಶ್ನೆಗಳ ಕಠಿಣತೆ</label>
-            <select id="sg8knsa2_diff">
-              <option value="ಮಿಶ್ರಿತ" selected>ಮಿಶ್ರಿತ</option>
-              <option value="ಸರಳ">ಸರಳ</option>
-              <option value="ಮಧ್ಯಮ">ಮಧ್ಯಮ</option>
-              <option value="ಕಠಿಣ">ಕಠಿಣ</option>
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-diff">ಪ್ರಶ್ನೆಗಳ ಕಠಿಣತೆ (Difficulty)</label>
+            <select id="sg8knsa2-diff">
+              <option value="mixed" selected>ಮಿಶ್ರಿತ</option>
+              <option value="easy">ಸರಳ</option>
+              <option value="medium">ಮಧ್ಯಮ</option>
+              <option value="hard">ಕಠಿಣ</option>
             </select>
           </div>
-          <div class="sg8knsa2_field">
-            <label for="sg8knsa2_mode">ಪ್ರಶ್ನೆ ರಚನಾ ವಿಧಾನ</label>
-            <select id="sg8knsa2_mode">
-              <option value="ಅಧ್ಯಾಯವಾರು" selected>ಅಧ್ಯಾಯವಾರು ಪ್ರಶ್ನೆಗಳು</option>
-              <option value="ಯಾದೃಚ್ಛಿಕ">ಯಾದೃಚ್ಛಿಕ ಪ್ರಶ್ನೆಗಳು</option>
-              <option value="ಸಂಪಾದಿಸಿದ">ಶಿಕ್ಷಕರು ಸಂಪಾದಿಸಿದ ಪ್ರಶ್ನೆಗಳು</option>
+          <div class="sg8knsa2-field">
+            <label for="sg8knsa2-mode">ಪ್ರಶ್ನೆ ಆಯ್ಕೆ ವಿಧಾನ (Mode)</label>
+            <select id="sg8knsa2-mode">
+              <option value="random" selected>ಯಾದೃಚ್ಛಿಕ ಪ್ರಶ್ನೆಗಳು</option>
+              <option value="chapter">ಅಧ್ಯಾಯವಾರು ಪ್ರಶ್ನೆಗಳು</option>
+              <option value="edited">ಶಿಕ್ಷಕರು ಸಂಪಾದಿಸಿದ ಪ್ರಶ್ನೆಗಳು</option>
             </select>
           </div>
         </div>
 
-        <div class="sg8knsa2_toggles">
-          <label class="sg8knsa2_toggle_item">
-            <input type="checkbox" id="sg8knsa2_chk_logo" checked />
-            ಶಾಲೆಯ ಲೋಗೋ ತೋರಿಸಿ
-          </label>
-          <label class="sg8knsa2_toggle_item">
-            <input type="checkbox" id="sg8knsa2_chk_ak" checked />
+        <div class="sg8knsa2-toggles">
+          <label class="sg8knsa2-toggle-item">
+            <input type="checkbox" id="sg8knsa2-toggle-ak" checked />
             ಉತ್ತರ ಸೂಚಿ ಸಕ್ರಿಯಗೊಳಿಸಿ
           </label>
+          <label class="sg8knsa2-toggle-item">
+            <input type="checkbox" id="sg8knsa2-toggle-logo" checked />
+            ಶಾಲಾ ಲೋಗೋ ತೋರಿಸಿ
+          </label>
         </div>
 
-        <div class="sg8knsa2_btn_grid">
-          <button type="button" id="sg8knsa2_btn_new" class="sg8knsa2_btn sg8knsa2_btn_green">ಹೊಸ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ರಚಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_set" class="sg8knsa2_btn sg8knsa2_btn_blue">ಮತ್ತೊಂದು ಸೆಟ್ ರಚಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_edit" class="sg8knsa2_btn sg8knsa2_btn_purple">ಪ್ರಶ್ನೆಗಳನ್ನು ಸಂಪಾದಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_ak" class="sg8knsa2_btn sg8knsa2_btn_orange">ಉತ್ತರ ಸೂಚಿ ರಚಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_print" class="sg8knsa2_btn sg8knsa2_btn_red">ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಮುದ್ರಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_pdf" class="sg8knsa2_btn sg8knsa2_btn_red">PDF ಆಗಿ ಉಳಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_reset" class="sg8knsa2_btn sg8knsa2_btn_slate">ಎಲ್ಲವನ್ನು ಮರುಹೊಂದಿಸಿ</button>
+        <div class="sg8knsa2-btn-row">
+          <button type="button" id="sg8knsa2-btn-new" class="sg8knsa2-btn sg8knsa2-btn-blue">ಹೊಸ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ರಚಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-set" class="sg8knsa2-btn sg8knsa2-btn-purple">ಮತ್ತೊಂದು ಸೆಟ್ ರಚಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-edit" class="sg8knsa2-btn sg8knsa2-btn-orange">ಪ್ರಶ್ನೆಗಳನ್ನು ಸಂಪಾದಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-ak" class="sg8knsa2-btn sg8knsa2-btn-green">ಉತ್ತರ ಸೂಚಿ ರಚಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-print" class="sg8knsa2-btn sg8knsa2-btn-red">ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಮುದ್ರಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-pdf" class="sg8knsa2-btn sg8knsa2-btn-red">PDF ಆಗಿ ಉಳಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-reset" class="sg8knsa2-btn sg8knsa2-btn-slate">ಎಲ್ಲವನ್ನು ಮರುಹೊಂದಿಸಿ</button>
         </div>
 
-        <div id="sg8knsa2_status" class="sg8knsa2_status_bar"></div>
-
-        <div id="sg8knsa2_set_bar" class="sg8knsa2_set_bar" style="display:none;"></div>
-
-        <div class="sg8knsa2_label_head">3. ವೀಕ್ಷಣೆ ಆಯ್ಕೆಮಾಡಿ (Select View):</div>
-        <div class="sg8knsa2_view_tabs" role="tablist">
-          <button type="button" class="sg8knsa2_tab_btn sg8knsa2_active" data-view="qp">ಕೇವಲ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ</button>
-          <button type="button" class="sg8knsa2_tab_btn" data-view="qca">ಪ್ರಶ್ನೆ ಮತ್ತು ಉತ್ತರ ಪತ್ರಿಕೆ</button>
-          <button type="button" class="sg8knsa2_tab_btn" data-view="ak">ಉತ್ತರ ಸೂಚಿ</button>
-          <button type="button" class="sg8knsa2_tab_btn" data-view="bp">ಬ್ಲೂಪ್ರಿಂಟ್ (ನೀಲನಕ್ಷೆ)</button>
+        <div id="sg8knsa2-status" class="sg8knsa2-status-bar">
+          <!-- Validation message rendered by JS -->
         </div>
-      </section>
 
-      <!-- Teacher Question Editor Panel (Hidden in PDF Print) -->
-      <section id="sg8knsa2_editor" class="sg8knsa2_editor_box sg8knsa2_no_print" aria-label="ಶಿಕ್ಷಕರ ಪ್ರಶ್ನೆ ಸಂಪಾದಕ">
-        <div class="sg8knsa2_label_head">ಶಿಕ್ಷಕರ ಪ್ರಶ್ನೆ ಸಂಪಾದಕ — ಪ್ರಸ್ತುತ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯ ಪ್ರಶ್ನೆಗಳನ್ನು ಬದಲಾಯಿಸಿ:</div>
-        <div id="sg8knsa2_editor_list"></div>
-        <div class="sg8knsa2_btn_grid" style="margin-top:12px;">
-          <button type="button" id="sg8knsa2_btn_save_edit" class="sg8knsa2_btn sg8knsa2_btn_green">ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ</button>
-          <button type="button" id="sg8knsa2_btn_close_edit" class="sg8knsa2_btn sg8knsa2_btn_slate">ಸಂಪಾದಕ ಮುಚ್ಚಿ</button>
+        <div id="sg8knsa2-set-switcher" class="sg8knsa2-set-bar" style="display:none;"></div>
+
+        <div class="sg8knsa2-tabs" role="tablist">
+          <button type="button" class="sg8knsa2-tab sg8knsa2-active" data-view="qp">ಕೇವಲ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ</button>
+          <button type="button" class="sg8knsa2-tab" data-view="qca">ಪ್ರಶ್ನೆ ಮತ್ತು ಉತ್ತರ ಪತ್ರಿಕೆ</button>
+          <button type="button" class="sg8knsa2-tab" data-view="ak" id="sg8knsa2-tab-ak">ಉತ್ತರ ಸೂಚಿ</button>
+          <button type="button" class="sg8knsa2-tab" data-view="bp">ನೀಲನಕ್ಷೆ (Blueprint)</button>
         </div>
       </section>
 
-      <!-- Main Printable Examination Sheet -->
-      <main id="sg8knsa2_paper_output" class="sg8knsa2_paper_wrap" aria-live="polite">
-        <!-- Rendered dynamically by JavaScript -->
+      <!-- Teacher Question Editor Drawer (Hidden in Print) -->
+      <section id="sg8knsa2-editor" class="sg8knsa2-editor-box sg8knsa2-no-print" aria-label="ಶಿಕ್ಷಕರ ಪ್ರಶ್ನೆ ಸಂಪಾದಕ">
+        <h2 class="sg8knsa2-panel-title" style="color:#9a3412;">ಪ್ರಸ್ತುತ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯ ಪ್ರಶ್ನೆಗಳನ್ನು ಸಂಪಾದಿಸಿ</h2>
+        <div id="sg8knsa2-editor-list"></div>
+        <div class="sg8knsa2-btn-row" style="margin-top:12px; margin-bottom:0;">
+          <button type="button" id="sg8knsa2-btn-save-edit" class="sg8knsa2-btn sg8knsa2-btn-green">ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ</button>
+          <button type="button" id="sg8knsa2-btn-close-edit" class="sg8knsa2-btn sg8knsa2-btn-slate">ಮುಚ್ಚಿ</button>
+        </div>
+      </section>
+
+      <!-- Main Printable Examination Paper / Answer Key / Blueprint Output -->
+      <main id="sg8knsa2-output" class="sg8knsa2-paper" aria-live="polite">
+        <!-- Rendered dynamically by JS -->
       </main>
 
-      <!-- Interlinks Section at the End (Hidden in PDF Print) -->
-      <aside class="sg8knsa2_links_card sg8knsa2_no_print" aria-label="उपयुक्त शैक्षणिक लिंक्स">
-        <h2 class="sg8knsa2_links_title">SA-2 परीक्षा 2025-26 व इयत्ता 8वी तयारीसाठी उपयुक्त माहिती व लिंक्स</h2>
-        <div class="sg8knsa2_links_grid">
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/04/sa-2-exam-march-2026-answer-sheet-class-6-science.html" target="_blank" rel="noopener">
-            SA-2 Exam मार्च 2026 — इयत्ता 6वी विज्ञान Answer Key
-            <span class="sg8knsa2_link_sub">Class 6 Science Answer Sheet</span>
+      <!-- Interlinks Footer Card (Hidden in Print) -->
+      <aside class="sg8knsa2-links-card sg8knsa2-no-print" aria-label="ಉಪಯುಕ್ತ ಶೈಕ್ಷಣಿಕ ಲಿಂಕ್‌ಗಳು">
+        <h2 class="sg8knsa2-links-title">SA-2 ಪರೀಕ್ಷೆ 2025-26 &amp; 2026-27 ತಯಾರಿಗಾಗಿ ಉಪಯುಕ್ತ ಮಾಹಿತಿ ಮತ್ತು ಲಿಂಕ್‌ಗಳು</h2>
+        <div class="sg8knsa2-links-grid">
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/04/sa-2-exam-march-2026-answer-sheet-class-6-science.html" target="_blank" rel="noopener">
+            SA-2 Exam March 2026 — 6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ Answer Key
+            <span class="sg8knsa2-link-sub">Class 6 Science SA-2 Answer Sheet</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/04/sa-2-exam-2026-answer-sheet-class-7-science.html" target="_blank" rel="noopener">
-            SA-2 Exam 2026 — इयत्ता 7वी विज्ञान Answer Key
-            <span class="sg8knsa2_link_sub">Class 7 Science Answer Sheet</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/04/sa-2-exam-2026-answer-sheet-class-7-science.html" target="_blank" rel="noopener">
+            SA-2 Exam 2026 — 7ನೇ ತರಗತಿ ವಿಜ್ಞಾನ Answer Key
+            <span class="sg8knsa2-link-sub">Class 7 Science SA-2 Answer Sheet</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/04/class-8th-science-sa-2-exam-march-2026-model-answer-key-analysi.html" target="_blank" rel="noopener">
-            SA-2 Exam मार्च 2026 — इयत्ता 8वी विज्ञान Answer Key
-            <span class="sg8knsa2_link_sub">Class 8 Science Model Answer Key</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/04/class-8th-science-sa-2-exam-march-2026-model-answer-key-analysi.html" target="_blank" rel="noopener">
+            SA-2 Exam March 2026 — 8ನೇ ತರಗತಿ ವಿಜ್ಞಾನ Model Answer Key
+            <span class="sg8knsa2-link-sub">Class 8 Science SA-2 Key &amp; Analysis</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/02/sa-2-2025-26-model-qp-1-8th-science.html" target="_blank" rel="noopener">
-            इयत्ता 8वी विज्ञान SA-2 नमूना प्रश्नपत्रिका - 1
-            <span class="sg8knsa2_link_sub">जून ते मार्च वार्षिक अभ्यासक्रमावर आधारित</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/02/sa-2-2025-26-model-qp-1-8th-science.html" target="_blank" rel="noopener">
+            8ನೇ ತರಗತಿ ವಿಜ್ಞಾನ SA-2 ಮಾದರಿ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ - 1
+            <span class="sg8knsa2-link-sub">ವಾರ್ಷಿಕ ಪಠ್ಯಕ್ರಮ ಆಧಾರಿತ (2025-26)</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/02/sa-2-2025-26-model-qp-2-8th-science.html" target="_blank" rel="noopener">
-            इयत्ता 8वी विज्ञान SA-2 नमूना प्रश्नपत्रिका - 2
-            <span class="sg8knsa2_link_sub">जून ते मार्च वार्षिक अभ्यासक्रमावर आधारित</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/02/sa-2-2025-26-model-qp-2-8th-science.html" target="_blank" rel="noopener">
+            8ನೇ ತರಗತಿ ವಿಜ್ಞಾನ SA-2 ಮಾದರಿ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ - 2
+            <span class="sg8knsa2-link-sub">ವಾರ್ಷಿಕ ಪಠ್ಯಕ್ರಮ ಆಧಾರಿತ (2025-26)</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/02/dsert-sa-2-model-questions-papers-blueprints-answer-key.html" target="_blank" rel="noopener">
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/02/dsert-sa-2-model-questions-papers-blueprints-answer-key.html" target="_blank" rel="noopener">
             DSERT SA-2 Model Question Papers, Blueprints &amp; Answer Key
-            <span class="sg8knsa2_link_sub">सर्व वर्गाच्या नमुना प्रश्नपत्रिका</span>
+            <span class="sg8knsa2-link-sub">ಎಲ್ಲಾ ತರಗತಿಗಳ ಮಾದರಿ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2026/03/class-8-social-science-sa-2-key-answer-march-2026.html" target="_blank" rel="noopener">
-            इयत्ता 8वी समाज विज्ञान SA-2 Key Answer (मार्च 2026)
-            <span class="sg8knsa2_link_sub">Class 8 Social Science SA-2 Key</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2026/03/class-8-social-science-sa-2-key-answer-march-2026.html" target="_blank" rel="noopener">
+            8ನೇ ತರಗತಿ ಸಮಾಜ ವಿಜ್ಞಾನ SA-2 Key Answer (March 2026)
+            <span class="sg8knsa2-link-sub">Class 8 Social Science SA-2 Key</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://www.smartguruji.net/2025/06/8TH-MARATHI-TEXTBOOK-SOLUTIONS.html?m=1" target="_blank" rel="noopener">
-            इयत्ता 8वी मराठी भाग-1 व 2 नमुना प्रश्नोत्तरे
-            <span class="sg8knsa2_link_sub">8th Marathi Textbook Solutions</span>
+          <a class="sg8knsa2-link-item" href="https://www.smartguruji.net/2025/06/8TH-MARATHI-TEXTBOOK-SOLUTIONS.html?m=1" target="_blank" rel="noopener">
+            8ನೇ ತರಗತಿ ಮರಾಠಿ ಭಾಗ-1 ಮತ್ತು 2 ಪ್ರಶ್ನೋತ್ತರಗಳು
+            <span class="sg8knsa2-link-sub">8th Marathi Textbook Solutions</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2023/11/karnataka-state-8th-class-kannada-2nd.html" target="_blank" rel="noopener">
-            इयत्ता 8वी कन्नड (SL) भाग-1 व 2 प्रश्नोत्तरे
-            <span class="sg8knsa2_link_sub">Karnataka State 8th Class Kannada SL</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2023/11/karnataka-state-8th-class-kannada-2nd.html" target="_blank" rel="noopener">
+            8ನೇ ತರಗತಿ ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ ಭಾಗ-1 ಮತ್ತು 2 ಪ್ರಶ್ನೋತ್ತರಗಳು
+            <span class="sg8knsa2-link-sub">8th Class Kannada Second Language Solutions</span>
           </a>
-          <a class="sg8knsa2_link_item" href="https://smartguruji.in/2023/12/navigating-karnataka-state-syllabus-8th.html" target="_blank" rel="noopener">
-            इयत्ता 8वी इंग्रजी (TL) भाग-1 प्रश्नोत्तरे
-            <span class="sg8knsa2_link_sub">Class 8 Third Language English Part-1</span>
+          <a class="sg8knsa2-link-item" href="https://smartguruji.in/2023/12/navigating-karnataka-state-syllabus-8th.html" target="_blank" rel="noopener">
+            8ನೇ ತರಗತಿ ಇಂಗ್ಲಿಷ್ (TL) ಭಾಗ-1 ಪ್ರಶ್ನೋತ್ತರಗಳು
+            <span class="sg8knsa2-link-sub">8th Third Language English Part-1</span>
           </a>
         </div>
       </aside>
@@ -899,407 +860,402 @@
       'use strict';
 
       /* =====================================================================
-         VERIFIED QUESTION BANK — CLASS 8 SECOND LANGUAGE KANNADA (TILI KANNADA)
-         Strictly aligned with Official Textbook, SA-2 MQP 2026 & Weightage Chart
+         VERIFIED QUESTION BANK — CLASS 8 SECOND LANGUAGE KANNADA (ತಿಳಿ ಕನ್ನಡ)
+         Strictly aligned with:
+         - 8th Second Language Kannada Textbook (8th-language-kannada-2.pdf)
+         - Official SA-2 Model Question Paper 2026 (24 Qs, 50 Marks, Sec I–XI)
+         - Official Chapterwise Weightage Chart 2026
          ===================================================================== */
+
+      var SCHOOL_LOGO_SVG =
+        '<svg class="sg8knsa2-logo-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+        '<circle cx="32" cy="32" r="29" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>' +
+        '<circle cx="32" cy="32" r="24" fill="none" stroke="#1e293b" stroke-width="1"/>' +
+        '<path d="M16 39 Q32 32 48 39 L48 22 Q32 16 16 22 Z" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>' +
+        '<line x1="32" y1="19" x2="32" y2="36" stroke="#1e293b" stroke-width="1.6"/>' +
+        '<text x="32" y="51" font-size="9" font-weight="800" text-anchor="middle" fill="#1e293b" font-family="Noto Sans Kannada, sans-serif">ವಿದ್ಯಾ</text>' +
+        '</svg>';
+
       var BANK = {
-        /* Section I: ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು (MCQ) — 3 × 1 = 3 Marks (ವ್ಯಾಕರಣಾಂಶಗಳು) */
-        mcq: [
+        /* SECTION I: 3 × 1 = 3 Marks (ವ್ಯಾಕರಣಾಂಶಗಳು — ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು) */
+        sec1_mcq: [
           {
-            id: 'mc1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಸರಳ',
-            q: 'ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿರುವ ವರ್ಗೀಯ ವ್ಯಂಜನಾಕ್ಷರಗಳ ಸಂಖ್ಯೆ.',
+            id: 'mcq1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'easy',
+            q: 'ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿರುವ ವರ್ಗೀಯ ವ್ಯಂಜನಾಕ್ಷರಗಳ ಸಂಖ್ಯೆ:',
             opts: ['ಅ) 9', 'ಆ) 10', 'ಇ) 13', 'ಈ) 25'],
             ans: 'ಈ) 25'
           },
           {
-            id: 'mc2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಸರಳ',
-            q: '‘ಮಾತಿಲ್ಲ’ ಪದವು ಈ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ.',
+            id: 'mcq2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'medium',
+            q: '‘ಮಾತಿಲ್ಲ’ ಪದವು ಈ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ:',
             opts: ['ಅ) ಆಗಮ ಸಂಧಿ', 'ಆ) ಆದೇಶ ಸಂಧಿ', 'ಇ) ಲೋಪ ಸಂಧಿ', 'ಈ) ಗುಣ ಸಂಧಿ'],
             ans: 'ಇ) ಲೋಪ ಸಂಧಿ (ಮಾತು + ಇಲ್ಲ)'
           },
           {
-            id: 'mc3', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಸರಳ',
-            q: 'ತೃತೀಯಾ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವಿದು.',
+            id: 'mcq3', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'easy',
+            q: 'ತೃತೀಯಾ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವಿದು:',
             opts: ['ಅ) ಇಂದ', 'ಆ) ಅಲ್ಲಿ', 'ಇ) ಅನ್ನು', 'ಈ) ಗೆ'],
             ans: 'ಅ) ಇಂದ'
           },
           {
-            id: 'mc4', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಸರಳ',
-            q: 'ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿರುವ ಒಟ್ಟು ಸ್ವರಾಕ್ಷರಗಳ ಸಂಖ್ಯೆ.',
-            opts: ['ಅ) 13', 'ಆ) 15', 'ಇ) 34', 'ಈ) 49'],
-            ans: 'ಅ) 13'
+            id: 'mcq4', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'easy',
+            q: 'ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿರುವ ಒಟ್ಟು ಸ್ವರಾಕ್ಷರಗಳ ಸಂಖ್ಯೆ:',
+            opts: ['ಅ) 10', 'ಆ) 13', 'ಇ) 15', 'ಈ) 34'],
+            ans: 'ಆ) 13'
           },
           {
-            id: 'mc5', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಮಧ್ಯಮ',
-            q: '‘ಮಳೆಗಾಲ’ ಪದವು ಈ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ.',
-            opts: ['ಅ) ಲೋಪ ಸಂಧಿ', 'ಆ) ಆಗಮ ಸಂಧಿ', 'ಇ) ಆದೇಶ ಸಂಧಿ', 'ಈ) ವೃದ್ಧಿ ಸಂಧಿ'],
+            id: 'mcq5', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'medium',
+            q: '‘ಮಳೆಗಾಲ’ ಪದವು ಈ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ:',
+            opts: ['ಅ) ಲೋಪ ಸಂಧಿ', 'ಆ) ಆಗಮ ಸಂಧಿ', 'ಇ) ಆದೇಶ ಸಂಧಿ', 'ಈ) ಸವರ್ಣದೀರ್ಘ ಸಂಧಿ'],
             ans: 'ಇ) ಆದೇಶ ಸಂಧಿ (ಮಳೆ + ಕಾಲ)'
           },
           {
-            id: 'mc6', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಮಧ್ಯಮ',
-            q: 'ಸಪ್ತಮೀ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವಿದು.',
-            opts: ['ಅ) ಉ', 'ಆ) ಅನ್ನು', 'ಇ) ಅಲ್ಲಿ', 'ಈ) ಇಂದ'],
-            ans: 'ಇ) ಅಲ್ಲಿ'
+            id: 'mcq6', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'easy',
+            q: 'ಸಪ್ತಮೀ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವಿದು:',
+            opts: ['ಅ) ಉ', 'ಆ) ಅನ್ನು', 'ಇ) ದೆಸೆಯಿಂದ', 'ಈ) ಅಲ್ಲಿ'],
+            ans: 'ಈ) ಅಲ್ಲಿ'
           },
           {
-            id: 'mc7', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಸರಳ',
-            q: '‘ಹೊಸದು + ಹೊಸದು = ಹೊಚ್ಚಹೊಸದು’ — ಇದು ಯಾವ ವ್ಯಾಕರಣಾಂಶಕ್ಕೆ ಉದಾಹರಣೆ?',
-            opts: ['ಅ) ಜೋಡುನುಡಿ', 'ಆ) ದ್ವಿರುಕ್ತಿ', 'ಇ) ನುಡಿಗಟ್ಟು', 'ಈ) ತತ್ಸಮ'],
-            ans: 'ಆ) ದ್ವಿರುಕ್ತಿ'
-          },
-          {
-            id: 'mc8', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಮಧ್ಯಮ',
-            q: '‘ಮರ’ ಎಂಬ ಪದವು ಯಾವ ಲಿಂಗಕ್ಕೆ ಸೇರುತ್ತದೆ?',
-            opts: ['ಅ) ಪುಲ್ಲಿಂಗ', 'ಆ) ಸ್ತ್ರೀಲಿಂಗ', 'ಇ) ನಪುಂಸಕಲಿಂಗ', 'ಈ) ಯಾವುದೂ ಅಲ್ಲ'],
-            ans: 'ಇ) ನಪುಂಸಕಲಿಂಗ'
-          },
-          {
-            id: 'mc9', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'ಕಠಿಣ',
-            q: '‘ಶಾಲೆಯಿಂದ’ ಪದದಲ್ಲಿರುವ ಆಗಮ ಸಂಧಿಯ ವಿಧ.',
+            id: 'mcq7', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'medium',
+            q: '‘ಶಾಲೆಯಿಂದ’ ಪದದಲ್ಲಿರುವ ಸಂಧಿ:',
             opts: ['ಅ) ಯಕಾರಾಗಮ ಸಂಧಿ', 'ಆ) ವಕಾರಾಗಮ ಸಂಧಿ', 'ಇ) ಲೋಪ ಸಂಧಿ', 'ಈ) ಆದೇಶ ಸಂಧಿ'],
             ans: 'ಅ) ಯಕಾರಾಗಮ ಸಂಧಿ (ಶಾಲೆ + ಇಂದ)'
+          },
+          {
+            id: 'mcq8', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'easy',
+            q: 'ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿರುವ ಅವರ್ಗೀಯ ವ್ಯಂಜನಗಳ ಸಂಖ್ಯೆ:',
+            opts: ['ಅ) 2', 'ಆ) 6', 'ಇ) 9', 'ಈ) 25'],
+            ans: 'ಇ) 9'
+          },
+          {
+            id: 'mcq9', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'hard',
+            q: '‘ಆಕಾಶ’ ಪದದ ತದ್ಭವ ರೂಪ:',
+            opts: ['ಅ) ಅಗಸ', 'ಆ) ಗಗನ', 'ಇ) ಮುಗಿಲು', 'ಈ) ಬಾನು'],
+            ans: 'ಅ) ಅಗಸ'
+          },
+          {
+            id: 'mcq10', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', diff: 'medium',
+            q: '‘ಸಿಹಿಕಹಿ’ ಎಂಬುದು ಇದಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ:',
+            opts: ['ಅ) ದ್ವಿರುಕ್ತಿ', 'ಆ) ಜೋಡುನುಡಿ', 'ಇ) ನುಡಿಗಟ್ಟು', 'ಈ) ಸರ್ವನಾಮ'],
+            ans: 'ಆ) ಜೋಡುನುಡಿ'
           }
         ],
 
-        /* Section II: ಒಂದು ವಾಕ್ಯದ ಉತ್ತರಗಳು — 7 × 1 = 7 Marks
-           Official 50M Blueprint slots:
-           Prose (3): ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ (1M), ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ (1M), ಒಂದು ಮರದ ಬೆಲೆ (1M)
-           Poetry (3): ಹಾರಿದ ಹಕ್ಕಿಗಳು (1M), ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ (1M), ನನ್ನ ಹಾಗೆಯೆ (1M)
-           Supplementary (1): ಒಗಟು (1M) */
-        vsaByChapter: {
-          'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ': [
-            {
-              id: 'v_sb1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ', diff: 'ಸರಳ',
-              q: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಇವರ ತಂದೆ-ತಾಯಿಯವರ ಹೆಸರೇನು?',
-              ans: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಇವರ ತಂದೆ ಸುಬ್ಬ ಮತ್ತು ತಾಯಿ ದೇವಿ.'
-            },
-            {
-              id: 'v_sb2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ', diff: 'ಸರಳ',
-              q: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರು ಯಾವ ಬುಡಕಟ್ಟು ಜನಾಂಗಕ್ಕೆ ಸೇರಿದ ಮಹಿಳೆ?',
-              ans: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರು ಹಾಲಕ್ಕಿ ಒಕ್ಕಲು ಬುಡಕಟ್ಟು ಜನಾಂಗಕ್ಕೆ ಸೇರಿದ ಮಹಿಳೆ.'
-            },
-            {
-              id: 'v_sb3', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ', diff: 'ಮಧ್ಯಮ',
-              q: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರಿಗೆ 2007 ರಲ್ಲಿ ದೊರೆತ ಅತ್ಯುನ್ನತ ಪ್ರಶಸ್ತಿ ಯಾವುದು?',
-              ans: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರಿಗೆ 2007 ರಲ್ಲಿ ‘ನಾಡೋಜ’ ಪ್ರಶಸ್ತಿ ದೊರೆಯಿತು.'
-            }
-          ],
-          'ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ': [
-            {
-              id: 'v_em1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ', diff: 'ಸರಳ',
-              q: 'ಭಾರತಿ ಪ್ರಭುರವರು ಯಾರು?',
-              ans: 'ಭಾರತಿ ಪ್ರಭುರವರು ಕನ್ನಡದ ಪ್ರಸಿದ್ಧ ಲೇಖಕಿ ಹಾಗೂ ‘ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ’ ಪಾಠದ ಕೃತಿಕಾರರು.'
-            },
-            {
-              id: 'v_em2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ', diff: 'ಮಧ್ಯಮ',
-              q: 'ಬೇರೆಯವರನ್ನು ದೂರುವ ಬದಲು ನಾವು ಏನು ಮಾಡಬೇಕು?',
-              ans: 'ಬೇರೆಯವರನ್ನು ದೂರುವ ಬದಲು ನಮ್ಮಿಂದ ಸಾಧ್ಯವಾದ ಒಳ್ಳೆಯ ಕೆಲಸವನ್ನು ನಾವೇ ಮಾಡಬೇಕು.'
-            }
-          ],
-          'ಒಂದು ಮರದ ಬೆಲೆ': [
-            {
-              id: 'v_om1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಒಂದು ಮರದ ಬೆಲೆ', diff: 'ಸರಳ',
-              q: 'ಪಾಲ್ ಕೆಲನ್ ಮಾಡಿದ ಅಪರಾಧವೇನು?',
-              ans: 'ಪಾಲ್ ಕೆಲನ್ ಅಮೆರಿಕದ ಹೌಸ್ಟನ್‌ನಲ್ಲಿ ಐನೂರು ವರ್ಷ ಹಳೆಯದಾದ ಮರಕ್ಕೆ ಸಸ್ಯನಾಶಕ ಬಳಸಿ ಕೊಂದ ಅಪರಾಧ ಮಾಡಿದನು.'
-            },
-            {
-              id: 'v_om2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಒಂದು ಮರದ ಬೆಲೆ', diff: 'ಮಧ್ಯಮ',
-              q: 'ಪಾಲ್ ಕೆಲನ್‌ಗೆ ಅಮೆರಿಕದ ನ್ಯಾಯಾಲಯ ಯಾವ ಶಿಕ್ಷೆ ನೀಡಿತು?',
-              ans: 'ಪಾಲ್ ಕೆಲನ್‌ಗೆ ಒಂಬತ್ತು ವರ್ಷಗಳ ಸಜೆ ಮತ್ತು ಇಪ್ಪತ್ತು ಸಾವಿರ ಡಾಲರ್ ದಂಡ ವಿಧಿಸಿತು.'
-            },
-            {
-              id: 'v_om3', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಒಂದು ಮರದ ಬೆಲೆ', diff: 'ಸರಳ',
-              q: '‘ಒಂದು ಮರದ ಬೆಲೆ’ ಲೇಖನದ ಲೇಖಕರು ಯಾರು?',
-              ans: 'ಡಾ. ಹಾ. ಮಾ. ನಾಯಕ ಅವರು ‘ಒಂದು ಮರದ ಬೆಲೆ’ ಲೇಖನದ ಲೇಖಕರು.'
-            }
-          ],
-          'ಹಾರಿದ ಹಕ್ಕಿಗಳು': [
-            {
-              id: 'v_hh1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಾರಿದ ಹಕ್ಕಿಗಳು', diff: 'ಸರಳ',
-              q: 'ಕವಿಯವರ ಪ್ರಕಾರ ಉದ್ಯಾನದ ಗಿಡಗಳು ಹೇಗೆ ಬೆಳೆದು ನಿಂತಿದ್ದವು?',
-              ans: 'ಉದ್ಯಾನದ ಗಿಡಗಳು ಹೂವು-ಹಣ್ಣುಗಳಿಂದ ಸಮೃದ್ಧವಾಗಿ ತುಂಬಿ ಬೆಳೆದು ನಿಂತಿದ್ದವು.'
-            },
-            {
-              id: 'v_hh2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಾರಿದ ಹಕ್ಕಿಗಳು', diff: 'ಮಧ್ಯಮ',
-              q: '‘ಹಾರಿದ ಹಕ್ಕಿಗಳು’ ಪದ್ಯದ ಕವಿ ಯಾರು?',
-              ans: 'ಆರ್. ವಿ. ಭಂಡಾರಿ ಅವರು ‘ಹಾರಿದ ಹಕ್ಕಿಗಳು’ ಪದ್ಯದ ಕವಿ.'
-            }
-          ],
-          'ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ': [
-            {
-              id: 'v_jj1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ', diff: 'ಸರಳ',
-              q: 'ಜನಪದರು ಸಂಸಾರವನ್ನು ಯಾವುದಕ್ಕೆ ಹೋಲಿಸಿದ್ದಾರೆ?',
-              ans: 'ಜನಪದರು ಸಂಸಾರವನ್ನು ಸಾಗರಕ್ಕೆ (ದೀಪದ ಬೆಳಕಿನಲ್ಲಿ ಸಾಗುವ ಬದುಕಿಗೆ) ಹೋಲಿಸಿದ್ದಾರೆ.'
-            },
-            {
-              id: 'v_jj2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ', diff: 'ಮಧ್ಯಮ',
-              q: '‘ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ’ ಜನಪದ ಗೀತೆಯ ಮುಖ್ಯ ಸಂದೇಶವೇನು?',
-              ans: 'ಎಲ್ಲರಿಗೂ ದಾರಿದೀಪವಾಗಿ, ಪ್ರೀತಿ ಮತ್ತು ಬೆಳಕನ್ನು ಹಂಚುತ್ತಾ ಬದುಕಬೇಕು ಎಂಬುದೇ ಇದರ ಸಂದೇಶ.'
-            }
-          ],
-          'ನನ್ನ ಹಾಗೆಯೆ': [
-            {
-              id: 'v_nh1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ನನ್ನ ಹಾಗೆಯೆ', diff: 'ಸರಳ',
-              q: 'ಬಾಹುಬಲಿಯನ್ನು ಕಂಡು ಮಗುವು ಅಜ್ಜನನ್ನು ಏನೆಂದು ಕೇಳಿತು?',
-              ans: 'ಬಾಹುಬಲಿಯು ನನ್ನ ಹಾಗೆಯೆ ಬಟ್ಟೆ ಧರಿಸದೆ ನಿಂತಿದ್ದಾನಲ್ಲವೇ ಎಂದು ಮಗುವು ಅಜ್ಜನನ್ನು ಕೇಳಿತು.'
-            },
-            {
-              id: 'v_nh2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ನನ್ನ ಹಾಗೆಯೆ', diff: 'ಮಧ್ಯಮ',
-              q: '‘ನನ್ನ ಹಾಗೆಯೆ’ ಪದ್ಯದ ಕವಿ ಯಾರು?',
-              ans: 'ಸು. ರಂ. ಎಕ್ಕುಂಡಿ ಅವರು ‘ನನ್ನ ಹಾಗೆಯೆ’ ಪದ್ಯದ ಕವಿ.'
-            }
-          ],
-          'ಒಗಟು': [
-            {
-              id: 'v_og1', cat: 'ಪೂರಕ ಓದು', ch: 'ಒಗಟು', diff: 'ಸರಳ',
-              q: 'ಒಗಟುಗಳಿಗೆ ಇರುವ ಇತರ ಹೆಸರುಗಳು ಯಾವುವು?',
-              ans: 'ಒಗಟುಗಳಿಗೆ ಒಡಪು, ಬೆಡಗಿನ ಮಾತು, ಚುಟುಕ, ಒಗಟೆ ಎಂಬ ಇತರ ಹೆಸರುಗಳಿವೆ.'
-            },
-            {
-              id: 'v_og2', cat: 'ಪೂರಕ ಓದು', ch: 'ಒಗಟು', diff: 'ಸರಳ',
-              q: '“ಕಟ್ಟಾಡೆ ಕುಟ್ಟಾಡೆ ಕಟ್ಟಿದ್ರೆ ಚೂಡಾಡೆ” — ಈ ಒಗಟಿನ ಉತ್ತರವೇನು?',
-              ans: 'ಅರಿಶಿನದ ಗಿಡ / ಹೂವಿನ ಗಿಡ.'
-            }
-          ]
-        },
-
-        /* Section III: ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ — 5 × 2 = 10 Marks
-           Official 50M Blueprint slots:
-           Prose (3): ಕನಸು ಮತ್ತು ಸಂದೇಶ (2M), ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ (2M), ಪರಿವರ್ತನೆ (2M)
-           Poetry (1): ಮಳೆ ಬರಲಿ (2M)
-           Supplementary (1): ವಚನಗಳು (2M) */
-        sa2ByChapter: {
-          'ಕನಸು ಮತ್ತು ಸಂದೇಶ': [
-            {
-              id: 's_ks1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಕನಸು ಮತ್ತು ಸಂದೇಶ', diff: 'ಸರಳ',
-              q: 'ಕಲಾಂ ರವರು ಕನಸಿನಲ್ಲಿ ಕಂಡ ಪ್ರದೇಶ ಯಾವ ರೀತಿ ಇತ್ತು?',
-              ans: 'ಕಲಾಂ ರವರು ತಮ್ಮ ಕನಸಿನಲ್ಲಿ ತಮ್ಮನ್ನು ಒಂದು ಮರುಭೂಮಿಯಲ್ಲಿ ಕಂಡರು. ಸುತ್ತಲೂ ದೂರ ದಿಗಂತದವರೆಗೂ ಬರೀ ಮರಳು ತುಂಬಿತ್ತು. ಆಗಸದಲ್ಲಿ ಪೂರ್ಣಚಂದ್ರನು ಬೆಳಗುತ್ತಿದ್ದು, ಮರಳುಗಾಡಿನುದ್ದಕ್ಕೂ ಹಾಲು ಬೆಳದಿಂಗಳು ಹರಡಿತ್ತು.'
-            },
-            {
-              id: 's_ks2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಕನಸು ಮತ್ತು ಸಂದೇಶ', diff: 'ಮಧ್ಯಮ',
-              q: 'ಕಲಾಂ ಅವರ ಕನಸಿನಲ್ಲಿ ಕಂಡ ಐವರು ಮಹಾಪುರುಷರು ಯಾರು ಮತ್ತು ಅಶೋಕನು ನೀಡಿದ ಸಂದೇಶವೇನು?',
-              ans: 'ಮಹಾತ್ಮಾ ಗಾಂಧಿ, ಆಲ್ಬರ್ಟ್ ಐನ್‌ಸ್ಟೀನ್, ಚಕ್ರವರ್ತಿ ಅಶೋಕ, ಅಬ್ರಹಾಂ ಲಿಂಕನ್ ಮತ್ತು ಖಲೀಫ ಉಮರ್ ಕಾಣಿಸಿಕೊಂಡರು. ಅಹಿಂಸಾ ಧರ್ಮ ಹಾಗೂ ಶಾಂತಿ ನೆಮ್ಮದಿಯ ಸಾಮ್ರಾಜ್ಯ ನಿರ್ಮಾಣವೇ ನಿಜವಾದ ಗೆಲುವು ಎಂದು ಅಶೋಕನು ಸಂದೇಶ ನೀಡಿದನು.'
-            }
-          ],
-          'ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ': [
-            {
-              id: 's_gb1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ', diff: 'ಸರಳ',
-              q: 'ಹರಿಶ್ಚಂದ್ರ ನಾಟಕ ಗಾಂಧೀಜಿಯವರಿಗೆ ಹೇಗೆ ಸ್ಫೂರ್ತಿ ತುಂಬಿತು?',
-              ans: 'ಹರಿಶ್ಚಂದ್ರ ನಾಟಕವನ್ನು ನೋಡಿದ ಮೇಲೆ ಗಾಂಧೀಜಿಯವರ ಮನಸ್ಸು ಸತ್ಯದ ಕಡೆಗೆ ಸೆಳೆಯಿತು. ಎಲ್ಲರೂ ಹರಿಶ್ಚಂದ್ರನಂತೆ ಸತ್ಯಸಂಧರಾಗಿರಬೇಕು ಎಂಬ ಭಾವನೆ ಅವರಲ್ಲಿ ಮೂಡಿತು. ಸತ್ಯಕ್ಕಾಗಿ ಎಷ್ಟೇ ಕಷ್ಟ ಬಂದರೂ ಸತ್ಯವನ್ನು ಬಿಡಬಾರದು ಎಂಬ ಸ್ಫೂರ್ತಿಯನ್ನು ಅದು ತುಂಬಿತು.'
-            },
-            {
-              id: 's_gb2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ', diff: 'ಮಧ್ಯಮ',
-              q: 'ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉಪಾಧ್ಯಾಯರು ಸೂಚಿಸಿದರೂ ಗಾಂಧೀಜಿ ಕಾಪಿ ಮಾಡಲಿಲ್ಲ ಏಕೆ?',
-              ans: 'ಇನ್‌ಸ್ಪೆಕ್ಟರ್ ಮಿ. ಗೈಲ್ಸ್ ಕೊಟ್ಟ ‘ಕೆಟಲ್’ ಪದವನ್ನು ಗಾಂಧೀಜಿ ತಪ್ಪಾಗಿ ಬರೆದರು. ಉಪಾಧ್ಯಾಯರು ಕಾಪಿ ಮಾಡಲು ಸೂಚಿಸಿದರೂ, ವಿದ್ಯಾರ್ಥಿಗಳು ಕಾಪಿ ಮಾಡದಂತೆ ನೋಡಿಕೊಳ್ಳುವುದೇ ಶಿಕ್ಷಕರ ಕೆಲಸವೆಂದು ನಂಬಿದ್ದ ಗಾಂಧೀಜಿ ಕಾಪಿ ಮಾಡಲು ಒಪ್ಪಲಿಲ್ಲ.'
-            }
-          ],
-          'ಪರಿವರ್ತನೆ': [
-            {
-              id: 's_pv1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಪರಿವರ್ತನೆ', diff: 'ಮಧ್ಯಮ',
-              q: 'ತಾರಾನಾಥರ ವ್ಯಕ್ತಿತ್ವದ ವಿಶೇಷತೆಗಳನ್ನು ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಬರೆಯಿರಿ.',
-              ans: 'ಪಂಡಿತ ತಾರಾನಾಥರು ಮಹಾಜ್ಞಾನಿಗಳು, ದಯಾಳುಗಳು, ಪರೋಪಕಾರಿಗಳು ಹಾಗೂ ಬಡವರ ಬಂಧುಗಳಾಗಿದ್ದರು. ಜಾತಿ-ಮತ ಭೇದವಿಲ್ಲದೆ ಬಡಮಕ್ಕಳಿಗೆ ವಿದ್ಯೆ ನೀಡಲು ಆಶ್ರಮ ಕಟ್ಟಿದರು. ವಾಚ್ ಕದ್ದ ಬಾಲಕನನ್ನು ಕ್ಷಮಿಸಿ ಅವನ ಮನಸ್ಸನ್ನು ಪರಿವರ್ತಿಸಿದ ಕರುಣಾಮಯಿ ವ್ಯಕ್ತಿತ್ವ ಅವರದಾಗಿತ್ತು.'
-            },
-            {
-              id: 's_pv2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಪರಿವರ್ತನೆ', diff: 'ಮಧ್ಯಮ',
-              q: 'ಗಣೇಕಲ್ ಶಿವಯ್ಯನವರ ಸಂಗೀತ ಕೇಳಿದ ನಂತರ ಕಳ್ಳರು ಏನು ಮಾಡಿದರು?',
-              ans: 'ಗಣೇಕಲ್ ಶಿವಯ್ಯನವರ ಮಧುರ ಪಿಟೀಲು ಹಾಗೂ ಸಂಗೀತಕ್ಕೆ ಮೈಮರೆತ ಕಳ್ಳರು ಎಚ್ಚೆತ್ತುಕೊಂಡರು. ತಾವು ಕದ್ದ ಹಣವನ್ನು ತಾತನ ಮುಂದೆ ಇಟ್ಟು, ಅವರ ಪಾದಕ್ಕೆರಗಿ “ನಿಮ್ಮ ಆಶೀರ್ವಾದವಷ್ಟೇ ಸಾಕು” ಎಂದು ಕಳ್ಳತನವನ್ನು ಬಿಟ್ಟು ಸನ್ಮಾರ್ಗಕ್ಕೆ ಮರಳಿದರು.'
-            }
-          ],
-          'ಮಳೆ ಬರಲಿ': [
-            {
-              id: 's_mb1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಮಳೆ ಬರಲಿ', diff: 'ಸರಳ',
-              q: 'ವಿಪರೀತ ಮಳೆಯಿಂದ ಬಡವರ ಮನೆಗಳಿಗೆ ಹೇಗೆ ಹಾನಿಯಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಬರೆಯಿರಿ.',
-              ans: 'ವಿಪರೀತ ಮಳೆಯಿಂದ ಬಡವರ ಗುಡಿಸಲು ಹಾಗೂ ಮಣ್ಣಿನ ಮನೆಗಳ ಚಾವಣಿ ಸೋರುತ್ತದೆ. ಮನೆಯೊಳಗೆ ನೀರು ನುಗ್ಗಿ ಗೋಡೆಗಳು ಕುಸಿಯುವ ಭೀತಿ ಉಂಟಾಗುತ್ತದೆ. ದಿನನಿತ್ಯದ ಕೂಲಿ ಕೆಲಸವಿಲ್ಲದೆ ಬಡವರು ಆಹಾರ ಮತ್ತು ವಸತಿಗೆ ತೀವ್ರ ತೊಂದರೆ ಅನುಭವಿಸುತ್ತಾರೆ.'
-            },
-            {
-              id: 's_mb2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಮಳೆ ಬರಲಿ', diff: 'ಮಧ್ಯಮ',
-              q: '‘ಮಳೆ ಬರಲಿ’ ಪದ್ಯದಲ್ಲಿ ಕವಯಿತ್ರಿ ಸವಿತಾ ನಾಗಭೂಷಣ ಅವರು ಮಳೆಯನ್ನು ಹೇಗೆ ಪ್ರಾರ್ಥಿಸುತ್ತಾರೆ?',
-              ans: 'ಬಡವರ ಮನೆಗಳಿಗೆ ಹಾನಿಯಾಗದಂತೆ, ರೈತರ ಬೆಳೆಗಳಿಗೆ ಹಿತವಾಗುವಂತೆ ಹಾಗೂ ಭೂಮಿಗೆ ತಂಪು ನೀಡುವಂತೆ ಹದವಾಗಿ ಮಳೆ ಬರಲಿ ಎಂದು ಕವಯಿತ್ರಿ ಪ್ರಾರ್ಥಿಸುತ್ತಾರೆ.'
-            }
-          ],
-          'ವಚನಗಳು': [
-            {
-              id: 's_vc1', cat: 'ಪೂರಕ ಓದು', ch: 'ವಚನಗಳು', diff: 'ಸರಳ',
-              q: 'ಬಸವಣ್ಣನವರ ದೃಷ್ಟಿಯಲ್ಲಿ ನಮ್ಮ ನುಡಿ ಹೇಗಿರಬೇಕು?',
-              ans: 'ಬಸವಣ್ಣನವರ ದೃಷ್ಟಿಯಲ್ಲಿ ನಮ್ಮ ನುಡಿಯು ಮುತ್ತಿನ ಹಾರದಂತೆ, ಮಾಣಿಕ್ಯದ ದೀಪ್ತಿಯಂತೆ ಮತ್ತು ಸ್ಫಟಿಕದ ಶಲಾಕೆಯಂತೆ ಶುದ್ಧವೂ ಹಿತವೂ ಆಗಿರಬೇಕು. ನುಡಿದಂತೆ ನಡೆಯುವ ಸತ್ಯನಿಷ್ಠೆ ನಮ್ಮಲ್ಲಿರಬೇಕು.'
-            },
-            {
-              id: 's_vc2', cat: 'ಪೂರಕ ಓದು', ch: 'ವಚನಗಳು', diff: 'ಮಧ್ಯಮ',
-              q: 'ವಚನಕಾರರು ಸಮಾಜಕ್ಕೆ ನೀಡಿದ ಪ್ರಮುಖ ಮೌಲ್ಯಗಳು ಯಾವುವು?',
-              ans: 'ಕಾಯಕವೇ ಕೈಲಾಸ, ದಯವೇ ಧರ್ಮದ ಮೂಲ, ಆಚಾರವೇ ಸ್ವರ್ಗ, ಅನಾಚಾರವೇ ನರಕ ಮತ್ತು ಜಾತಿಭೇದವಿಲ್ಲದ ಸಮಾನತೆ — ಇವು ವಚನಕಾರರು ಸಮಾಜಕ್ಕೆ ನೀಡಿದ ಪ್ರಮುಖ ಮೌಲ್ಯಗಳಾಗಿವೆ.'
-            }
-          ]
-        },
-
-        /* Section IV: ಕವಿ/ಸಾಹಿತಿ ಪರಿಚಯ — 1 × 3 = 3 Marks (ಪದ್ಯಭಾಗ — ಹಕ್ಕಿಗಳು) */
-        authorIntro: [
+        /* SECTION II: 7 × 1 = 7 Marks — Exact 7 chapters as per Weightage Chart */
+        sec2_slots: [
+          // Slot 4: ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ (ಗದ್ಯಭಾಗ - 1M)
           {
-            id: 'au1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಕ್ಕಿಗಳು', diff: 'ಮಧ್ಯಮ',
-            q: 'ಡಾ. ಸಿದ್ಧಲಿಂಗಯ್ಯ (ಕವಿ ಪರಿಚಯ: ಜನ್ಮಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ).',
-            ans: 'ಜನ್ಮಸ್ಥಳ ಮತ್ತು ಕಾಲ: ಡಾ. ಸಿದ್ಧಲಿಂಗಯ್ಯನವರು 1954 ರಲ್ಲಿ ರಾಮನಗರ ಜಿಲ್ಲೆಯ ಮಾಗಡಿ ತಾಲ್ಲೂಕಿನ ಮಂಚನಬೆಲೆಯಲ್ಲಿ ಜನಿಸಿದರು.\nಕೃತಿಗಳು: ಹೊಲೆಮಾದಿಗರ ಹಾಡು, ಸಾವಿರಾರು ನದಿಗಳು, ಕಪ್ಪು ಕಾಡಿನ ಹಾಡು, ಊರುಕೇರಿ (ಆತ್ಮಕಥೆ), ಗ್ರಾಮದೇವತೆಗಳು.\nಪ್ರಶಸ್ತಿಗಳು: ಕರ್ನಾಟಕ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ, ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ, ನಾಡೋಜ, ಪಂಪ ಪ್ರಶಸ್ತಿ.'
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ',
+            pool: [
+              { id: 's2_1a', diff: 'easy', q: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಇವರ ತಂದೆ-ತಾಯಿಯವರ ಹೆಸರೇನು?', ans: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಇವರ ತಂದೆ ಸುಬ್ಬ ಮತ್ತು ತಾಯಿ ದೇವಿ.' },
+              { id: 's2_1b', diff: 'easy', q: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಯಾವ ಒಕ್ಕಲು ಜನಾಂಗಕ್ಕೆ ಸೇರಿದ ಮಹಿಳೆ?', ans: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರು ಹಾಲಕ್ಕಿ ಒಕ್ಕಲು ಜನಾಂಗಕ್ಕೆ ಸೇರಿದ ಮಹಿಳೆ.' },
+              { id: 's2_1c', diff: 'medium', q: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರಿಗೆ ದೊರೆತ ಅತ್ಯುನ್ನತ ನಾಡಿನ ಪ್ರಶಸ್ತಿ ಯಾವುದು?', ans: 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ ಅವರಿಗೆ 2007ರಲ್ಲಿ ‘ನಾಡೋಜ’ ಪ್ರಶಸ್ತಿ (ಹಾಗೂ ಜಾನಪದಶ್ರೀ / ಪದ್ಮಶ್ರೀ) ದೊರೆತಿದೆ.' }
+            ]
           },
+          // Slot 5: ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ (ಗದ್ಯಭಾಗ - 1M)
           {
-            id: 'au2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಕ್ಕಿಗಳು', diff: 'ಮಧ್ಯಮ',
-            q: 'ರಾಷ್ಟ್ರಕವಿ ಡಾ. ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪ (ಜನ್ಮಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ).',
-            ans: 'ಜನ್ಮಸ್ಥಳ ಮತ್ತು ಕಾಲ: ಡಾ. ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪನವರು 1926 ರಲ್ಲಿ ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಶಿಕಾರಿಪುರ ತಾಲ್ಲೂಕಿನ ಈಸೂರು ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು.\nಕೃತಿಗಳು: ಸಾಮಗಾನ, ದೀಪದ ಹೆಜ್ಜೆ, ಅನಾವರಣ, ಗೋಡೆ, ಕಾವ್ಯಾರ್ಥ ಚಿಂತನ, ಮಾಸ್ಕೋದಲ್ಲಿ ಇಪ್ಪತ್ತೆರಡು ದಿನಗಳು.\nಪ್ರಶಸ್ತಿಗಳು: ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ, ಪಂಪ ಪ್ರಶಸ್ತಿ, ನೃಪತುಂಗ ಪ್ರಶಸ್ತಿ ಮತ್ತು ‘ರಾಷ್ಟ್ರಕವಿ’ ಬಿರುದು.'
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ',
+            pool: [
+              { id: 's2_2a', diff: 'easy', q: 'ಭಾರತಿ ಪ್ರಭುರವರು ಯಾರು?', ans: 'ಭಾರತಿ ಪ್ರಭುರವರು ಸಮಾಜಸೇವಕಿ ಹಾಗೂ ಪರಿಸರ ಮತ್ತು ಜನಜಾಗೃತಿ ಕಾರ್ಯಕರ್ತೆಯಾಗಿದ್ದಾರೆ.' },
+              { id: 's2_2b', diff: 'medium', q: '‘ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ’ ಪಾಠದ ಮುಖ್ಯ ಆಶಯವೇನು?', ans: 'ಸಮಸ್ಯೆಗಳ ಬಗ್ಗೆ ಬರೀ ದೂರುವ ಬದಲು ನಮ್ಮ ಕೈಲಾದ ಪರಿಹಾರ ಕಾರ್ಯ ಮಾಡಬೇಕು ಎಂಬುದು ಈ ಪಾಠದ ಆಶಯವಾಗಿದೆ.' }
+            ]
           },
+          // Slot 6: ಒಂದು ಮರದ ಬೆಲೆ (ಗದ್ಯಭಾಗ - 1M)
           {
-            id: 'au3', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಕ್ಕಿಗಳು', diff: 'ಮಧ್ಯಮ',
-            q: 'ಡಾ. ಹಾ. ಮಾ. ನಾಯಕ (ಜನ್ಮಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ).',
-            ans: 'ಜನ್ಮಸ್ಥಳ ಮತ್ತು ಕಾಲ: ಹಾರೋಗದ್ದೆ ಮಾನಪ್ಪ ನಾಯಕ ಅವರು 1931 ರಲ್ಲಿ ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ತೀರ್ಥಹಳ್ಳಿ ತಾಲ್ಲೂಕಿನ ಹಾರೋಗದ್ದೆಯಲ್ಲಿ ಜನಿಸಿದರು.\nಕೃತಿಗಳು: ಸಂಪ್ರತಿ, ಸಂಪದ, ಸಂವಾದ, ಬಾಳ್ನೋಟಗಳು, ಅಕ್ಕಮಹಾದೇವಿ, ರವೀಂದ್ರನಾಥ ಠಾಕೂರ್.\nಪ್ರಶಸ್ತಿಗಳು: ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ, ಕರ್ನಾಟಕ ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ, ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ.'
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಒಂದು ಮರದ ಬೆಲೆ',
+            pool: [
+              { id: 's2_3a', diff: 'easy', q: 'ಪಾಲ್ ಕೆಲನ್ ಮಾಡಿದ ಅಪರಾಧವೇನು?', ans: 'ಪಾಲ್ ಕೆಲನ್ ಎಂಬಾತನು ಐನೂರು ವರ್ಷಗಳಷ್ಟು ಹಳೆಯದಾದ ಮರದ ಬುಡದಲ್ಲಿ ಸಸ್ಯನಾಶಕ ಸುರಿದು ಮರವನ್ನು ಕೊಂದ ಅಪರಾಧ ಮಾಡಿದನು.' },
+              { id: 's2_3b', diff: 'medium', q: 'ಪಾಲ್ ಕೆಲನ್‌ಗೆ ಅಮೆರಿಕದ ನ್ಯಾಯಾಲಯ ಯಾವ ಶಿಕ್ಷೆ ನೀಡಿತು?', ans: 'ಅಮೆರಿಕದ ಜಿಲ್ಲಾ ನ್ಯಾಯಾಲಯವು ಅವನಿಗೆ ಒಂಬತ್ತು ವರ್ಷಗಳ ಸಜೆ ಮತ್ತು ಇಪ್ಪತ್ತು ಸಾವಿರ ಡಾಲರ್ ದಂಡ ವಿಧಿಸಿತು.' },
+              { id: 's2_3c', diff: 'medium', q: '‘ವೃಕ್ಷೋ ರಕ್ಷತಿ ರಕ್ಷಿತಃ’ ಎಂಬ ಮಾತಿನ ಅರ್ಥವೇನು?', ans: 'ನಾವು ಮರಗಳನ್ನು ರಕ್ಷಿಸಿದರೆ, ಮರಗಳು ನಮ್ಮನ್ನು ರಕ್ಷಿಸುತ್ತವೆ ಎಂಬುದು ಇದರ ಅರ್ಥವಾಗಿದೆ.' }
+            ]
+          },
+          // Slot 7: ಹಾರಿದ ಹಕ್ಕಿಗಳು (ಪದ್ಯಭಾಗ - 1M)
+          {
+            cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಾರಿದ ಹಕ್ಕಿಗಳು',
+            pool: [
+              { id: 's2_4a', diff: 'easy', q: 'ಕವಿಯವರ ಪ್ರಕಾರ ಉದ್ಯಾನದ ಗಿಡಗಳು ಹೇಗೆ ಬೆಳೆದು ನಿಂತಿದ್ದವು?', ans: 'ಉದ್ಯಾನದ ತುಂಬಾ ಗಿಡಗಳು ಹೂವು-ಹಣ್ಣುಗಳಿಂದ ಸಮೃದ್ಧವಾಗಿ ಬೆಳೆದು ನಿಂತಿದ್ದವು.' },
+              { id: 's2_4b', diff: 'medium', q: '‘ಹಾರಿದ ಹಕ್ಕಿಗಳು’ ಪದ್ಯದ ಕವಿ ಯಾರು?', ans: '‘ಹಾರಿದ ಹಕ್ಕಿಗಳು’ ಪದ್ಯದ ಕವಿ ಆರ್. ವಿ. ಭಂಡಾರಿ.' }
+            ]
+          },
+          // Slot 8: ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ (ಪದ್ಯಭಾಗ - 1M)
+          {
+            cat: 'ಪದ್ಯಭಾಗ', ch: 'ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ',
+            pool: [
+              { id: 's2_5a', diff: 'easy', q: 'ಜನಪದರು ಸಂಸಾರವನ್ನು ಯಾವುದಕ್ಕೆ ಹೋಲಿಸಿದ್ದಾರೆ?', ans: 'ಜನಪದರು ಸಂಸಾರವನ್ನು ಸಾಗರಕ್ಕೆ / ಜ್ಯೋತಿಗೆ (ಬೆಳಕಿಗೆ) ಹೋಲಿಸಿದ್ದಾರೆ.' },
+              { id: 's2_5b', diff: 'medium', q: '‘ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ’ ಪದ್ಯವು ಯಾವ ಸಾಹಿತ್ಯ ಪ್ರಕಾರಕ್ಕೆ ಸೇರಿದೆ?', ans: 'ಇದು ಜನಪದ ಗೀತೆ ಪ್ರಕಾರಕ್ಕೆ ಸೇರಿದೆ.' }
+            ]
+          },
+          // Slot 9: ನನ್ನ ಹಾಗೆಯೆ (ಪದ್ಯಭಾಗ - 1M)
+          {
+            cat: 'ಪದ್ಯಭಾಗ', ch: 'ನನ್ನ ಹಾಗೆಯೆ',
+            pool: [
+              { id: 's2_6a', diff: 'easy', q: 'ಬಾಹುಬಲಿಯನ್ನು ಕಂಡು ಮಗುವು ಅಜ್ಜನನ್ನು ಏನೆಂದು ಕೇಳಿತು?', ans: 'ಬಾಹುಬಲಿಯು ನನ್ನ ಹಾಗೆಯೇ ಬಟ್ಟೆಯಿಲ್ಲದೆ ನಿಂತಿದ್ದಾನಲ್ಲವೇ ಎಂದು ಮಗುವು ಅಜ್ಜನನ್ನು ಕೇಳಿತು.' },
+              { id: 's2_6b', diff: 'medium', q: '‘ನನ್ನ ಹಾಗೆಯೆ’ ಪದ್ಯದ ಕವಿ ಯಾರು?', ans: '‘ನನ್ನ ಹಾಗೆಯೆ’ ಪದ್ಯದ ಕವಿ ಸು. ರಂ. ಎಕ್ಕುಂಡಿ.' }
+            ]
+          },
+          // Slot 10: ಒಗಟು (ಪೂರಕ ಓದು - 1M)
+          {
+            cat: 'ಪೂರಕ ಓದು', ch: 'ಒಗಟು',
+            pool: [
+              { id: 's2_7a', diff: 'easy', q: 'ಒಗಟುಗಳಿಗೆ ಇರುವ ಇತರ ಹೆಸರುಗಳು ಯಾವುವು?', ans: 'ಒಗಟುಗಳಿಗೆ ಒಡಪು, ಮುಂಡಿಗೆ, ಬೆಡಗು, ಚತುರೋಕ್ತಿ ಎಂಬ ಇತರ ಹೆಸರುಗಳಿವೆ.' },
+              { id: 's2_7b', diff: 'medium', q: 'ಒಗಟುಗಳು ಯಾವ ಸಾಹಿತ್ಯದ ಭಾಗವಾಗಿವೆ?', ans: 'ಒಗಟುಗಳು ಜನಪದ ಸಾಹಿತ್ಯದ ಪ್ರಮುಖ ಭಾಗವಾಗಿವೆ.' }
+            ]
           }
         ],
 
-        /* Section V: ಗಾದೆ ಮಾತು ವಿಸ್ತರಣೆ — 1 × 3 = 3 Marks (Internal choice: 2 options, answer ONE) */
-        proverbs: [
+        /* SECTION III: 5 × 2 = 10 Marks — Exact 5 chapters as per Weightage Chart */
+        sec3_slots: [
+          // Slot 11: ಕನಸು ಮತ್ತು ಸಂದೇಶ (ಗದ್ಯಭಾಗ - 2M)
           {
-            id: 'pr1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಗಾದೆ', diff: 'ಸರಳ',
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಕನಸು ಮತ್ತು ಸಂದೇಶ',
+            pool: [
+              {
+                id: 's3_1a', diff: 'medium',
+                q: 'ಕಲಾಂ ರವರು ಕನಸಿನಲ್ಲಿ ಕಂಡ ಪ್ರದೇಶ ಯಾವ ರೀತಿ ಇತ್ತು?',
+                ans: 'ಕಲಾಂ ರವರು ಕನಸಿನಲ್ಲಿ ತಮ್ಮನ್ನು ಒಂದು ಮರುಭೂಮಿಯಲ್ಲಿ ಕಂಡರು. ಸುತ್ತಲೂ ದೂರ ದಿಗಂತದವರೆಗೂ ಬರೀ ಮರಳು ಹರಡಿತ್ತು. ಆಗಸದಲ್ಲಿ ಪೂರ್ಣಚಂದ್ರನಿದ್ದು, ಮರಳುಗಾಡಿನುದ್ದಕ್ಕೂ ಹಾಲು ಬೆಳದಿಂಗಳು ಚೆಲ್ಲಿತ್ತು. ಹಿತವಾದ ಗಾಳಿ ಬೀಸುತ್ತಿತ್ತು.'
+              },
+              {
+                id: 's3_1b', diff: 'medium',
+                q: 'ಕಲಾಂ ರವರು ಕನಸಿನಲ್ಲಿ ಕಂಡ ಐವರು ಮಹಾಪುರುಷರು ಯಾರು? ಕಲಾಂ ಅವರ ಕನಸಿನ ಸಂದೇಶವೇನು?',
+                ans: 'ಮಹಾತ್ಮಾ ಗಾಂಧಿ, ಆಲ್ಬರ್ಟ್ ಐನ್‌ಸ್ಟೀನ್, ಚಕ್ರವರ್ತಿ ಅಶೋಕ, ಅಬ್ರಹಾಂ ಲಿಂಕನ್ ಮತ್ತು ಖಲೀಫ ಉಮರ್ — ಇವರು ಐವರು ಮಹಾಪುರುಷರು. “ಕನಸುಗಳನ್ನು ಕಾಣಿರಿ, ಕನಸುಗಳು ಆಲೋಚನೆಗಳಾಗಿ ಪರಿವರ್ತನೆಗೊಂಡು ಕಾರ್ಯರೂಪಕ್ಕಿಳಿಯುತ್ತವೆ” ಎಂಬುದು ಕಲಾಂ ಅವರ ಸಂದೇಶವಾಗಿದೆ.'
+              }
+            ]
+          },
+          // Slot 12: ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ (ಗದ್ಯಭಾಗ - 2M)
+          {
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ',
+            pool: [
+              {
+                id: 's3_2a', diff: 'medium',
+                q: 'ಹರಿಶ್ಚಂದ್ರ ನಾಟಕ ಗಾಂಧೀಜಿಯವರಿಗೆ ಹೇಗೆ ಸ್ಫೂರ್ತಿ ತುಂಬಿತು?',
+                ans: 'ಹರಿಶ್ಚಂದ್ರ ನಾಟಕವು ಗಾಂಧೀಜಿಯವರ ಮನಸ್ಸನ್ನು ಸೂರೆಗೊಂಡಿತು. “ಎಲ್ಲರೂ ಹರಿಶ್ಚಂದ್ರನಂತೆ ಸತ್ಯಸಂಧರಾಗಿರಬಾರದೇ?” ಎಂಬ ಪ್ರಶ್ನೆ ಅವರ ಅಂತರಂಗದಲ್ಲಿ ಮೂಡಿತು. ಸತ್ಯಕ್ಕಾಗಿ ಹರಿಶ್ಚಂದ್ರನು ಅನುಭವಿಸಿದ ಕಷ್ಟಗಳನ್ನು ನೆನೆದು ಅವರು ಸತ್ಯವನ್ನೇ ಅನುಸರಿಸುವ ದೃಢ ನಿರ್ಧಾರ ಮಾಡಿದರು.'
+              },
+              {
+                id: 's3_2b', diff: 'easy',
+                q: 'ಗಾಂಧೀಜಿಯವರಿಗೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಕಾಪಿ ಮಾಡುವಂತೆ ಉಪಾಧ್ಯಾಯರು ಸೂಚಿಸಿದಾಗ ಅವರು ಏನು ಮಾಡಿದರು?',
+                ans: 'ಇನ್‌ಸ್ಪೆಕ್ಟರ್ ಗೈಲ್ಸ್ ನೀಡಿದ ‘Kettle’ ಪದವನ್ನು ಗಾಂಧೀಜಿ ತಪ್ಪಾಗಿ ಬರೆದಿದ್ದರು. ಪಕ್ಕದ ಹುಡುಗನ ಸ್ಲೇಟ್ ನೋಡಿ ತಿದ್ದಿಕೊಳ್ಳಲು ಉಪಾಧ್ಯಾಯರು ಸನ್ನೆ ಮಾಡಿದರೂ, ಕಾಪಿ ಮಾಡುವುದು ತಪ್ಪು ಎಂದು ತಿಳಿದಿದ್ದ ಗಾಂಧೀಜಿ ಕಾಪಿ ಮಾಡಲಿಲ್ಲ.'
+              }
+            ]
+          },
+          // Slot 13: ಪರಿವರ್ತನೆ (ಗದ್ಯಭಾಗ - 2M)
+          {
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಪರಿವರ್ತನೆ',
+            pool: [
+              {
+                id: 's3_3a', diff: 'medium',
+                q: 'ತಾರಾನಾಥರ ವ್ಯಕ್ತಿತ್ವದ ವಿಶೇಷತೆಗಳನ್ನು ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಬರೆಯಿರಿ.',
+                ans: 'ಪಂಡಿತ ತಾರಾನಾಥರು ಮಹಾಜ್ಞಾನಿಗಳು, ಸಂಗೀತ ಪಂಡಿತರು, ದಯಾಳುಗಳು ಮತ್ತು ಪರೋಪಕಾರಿಗಳಾಗಿದ್ದರು. ಬಡವರ ಉದ್ಧಾರಕ್ಕಾಗಿ ಆಶ್ರಮ ಕಟ್ಟಿ ಬಡಮಕ್ಕಳಿಗೆ ಶಿಕ್ಷಣ ನೀಡಿದರು. ತಮ್ಮ ವಾಚನ್ನು ಕದ್ದ ಬಾಲಕನನ್ನು ಪೊಲೀಸರಿಗೆ ಒಪ್ಪಿಸದೆ ಕ್ಷಮಿಸಿ ಸನ್ಮಾರ್ಗಕ್ಕೆ ತಂದರು.'
+              },
+              {
+                id: 's3_3b', diff: 'medium',
+                q: 'ಗಣೇಕಲ್ ಶಿವಯ್ಯನವರು ಕಳ್ಳರ ಮನಸ್ಸನ್ನು ಹೇಗೆ ಪರಿವರ್ತಿಸಿದರು?',
+                ans: 'ದಾರಿಯಲ್ಲಿ ಎದುರಾದ ಕಳ್ಳರಿಗೆ ಹೆದರದ ಶಿವಯ್ಯನವರು ಅರ್ಧ ತಾಸು ತಮ್ಮ ಪಿಟೀಲು ಸಂಗೀತ ಕೇಳುವಂತೆ ಕೇಳಿಕೊಂಡರು. ಅವರ ಮಧುರ ಸಂಗೀತಕ್ಕೆ ಮೈಮರೆತ ಕಳ್ಳರು ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟು, ಕಳ್ಳತನ ಬಿಟ್ಟು ವ್ಯಾಪಾರ ಮಾಡಿ ಸನ್ಮಾರ್ಗದಲ್ಲಿ ನಡೆಯಲು ನಿರ್ಧರಿಸಿದರು.'
+              }
+            ]
+          },
+          // Slot 14: ಮಳೆ ಬರಲಿ (ಪದ್ಯಭಾಗ - 2M)
+          {
+            cat: 'ಪದ್ಯಭಾಗ', ch: 'ಮಳೆ ಬರಲಿ',
+            pool: [
+              {
+                id: 's3_4a', diff: 'medium',
+                q: 'ವಿಪರೀತ ಮಳೆಯಿಂದ ಬಡವರ ಮನೆಗಳಿಗೆ ಹೇಗೆ ಹಾನಿಯಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಮ್ಮ ಮಾತುಗಳಲ್ಲಿ ಬರೆಯಿರಿ.',
+                ans: 'ವಿಪರೀತ ಮಳೆ ಬಂದಾಗ ಬಡವರ ಗುಡಿಸಲುಗಳು ಹಾಗೂ ಮಣ್ಣಿನ ಮನೆಗಳು ಸೋರತೊಡಗುತ್ತವೆ. ಗೋಡೆಗಳು ಕುಸಿದು ಬೀಳುವ ಭೀತಿ ಉಂಟಾಗುತ್ತದೆ. ಮನೆಯೊಳಗೆ ನೀರು ನುಗ್ಗಿ ದವಸಧಾನ್ಯ, ಬಟ್ಟೆಬರೆ ನಷ್ಟವಾಗಿ ಬಡವರು ತೀವ್ರ ಸಂಕಷ್ಟ ಅನುಭವಿಸುತ್ತಾರೆ.'
+              },
+              {
+                id: 's3_4b', diff: 'easy',
+                q: '‘ಮಳೆ ಬರಲಿ’ ಪದ್ಯದ ಕವಯತ್ರಿ ಯಾರು? ಮಳೆ ಹೇಗೆ ಬರಬೇಕೆಂದು ಅವರು ಆಶಿಸುತ್ತಾರೆ?',
+                ans: '‘ಮಳೆ ಬರಲಿ’ ಪದ್ಯದ ಕವಯತ್ರಿ ಸವಿತಾ ನಾಗಭೂಷಣ. ಬಡವರ ಮನೆಗೆ ಹಾನಿಯಾಗದಂತೆ, ಭೂಮಿಯು ತಂಪಾಗಿ ರೈತರಿಗೆ ಹಿತವಾಗುವಂತೆ ಹದವಾಗಿ ಮಳೆ ಬರಬೇಕೆಂದು ಅವರು ಆಶಿಸುತ್ತಾರೆ.'
+              }
+            ]
+          },
+          // Slot 15: ವಚನಗಳು (ಪೂರಕ ಓದು - 2M)
+          {
+            cat: 'ಪೂರಕ ಓದು', ch: 'ವಚನಗಳು',
+            pool: [
+              {
+                id: 's3_5a', diff: 'medium',
+                q: 'ಬಸವಣ್ಣನವರ ದೃಷ್ಟಿಯಲ್ಲಿ ನಮ್ಮ ನುಡಿ ಹೇಗಿರಬೇಕು?',
+                ans: 'ಬಸವಣ್ಣನವರ ದೃಷ್ಟಿಯಲ್ಲಿ ನಮ್ಮ ನುಡಿಯು ಮುತ್ತಿನ ಹಾರದಂತೆ, ಮಾಣಿಕ್ಯದ ದೀಪ್ತಿಯಂತೆ ಮತ್ತು ಸ್ಫಟಿಕದ ಶಲಾಕೆಯಂತೆ ಶುದ್ಧವಾಗಿರಬೇಕು. ನುಡಿದಂತೆ ನಡೆದು ಲಿಂಗವು ಮೆಚ್ಚಿ ಅಹುದಹುದು ಎನ್ನುವಂತಿರಬೇಕು.'
+              },
+              {
+                id: 's3_5b', diff: 'easy',
+                q: 'ವಚನಕಾರರು ಸಮಾಜಕ್ಕೆ ನೀಡಿದ ಪ್ರಮುಖ ಸಂದೇಶಗಳಾವುವು?',
+                ans: 'ಕಾಯಕವೇ ಕೈಲಾಸ, ದಯವೇ ಧರ್ಮದ ಮೂಲ, ಸತ್ಯ ಶುದ್ಧ ನಡೆ-ನುಡಿ ಹಾಗೂ ಜಾತಿಭೇದವಿಲ್ಲದ ಸಮಾನ ಸಮಾಜದ ನಿರ್ಮಾಣ — ಇವು ವಚನಕಾರರು ನೀಡಿದ ಪ್ರಮುಖ ಸಂದೇಶಗಳಾಗಿವೆ.'
+              }
+            ]
+          }
+        ],
+
+        /* SECTION IV: 1 × 3 = 3 Marks — Poet/Author Introduction (ಹಕ್ಕಿಗಳು - 3M) */
+        sec4_poet: [
+          {
+            id: 'p1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಕ್ಕಿಗಳು', diff: 'medium',
+            q: 'ಡಾ. ಸಿದ್ದಲಿಂಗಯ್ಯ (ಕವಿ/ಸಾಹಿತಿಯ ಜನ್ಮ ಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ಕುರಿತು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ)',
+            ans: '• ಜನನ ಮತ್ತು ಸ್ಥಳ: ಡಾ. ಸಿದ್ದಲಿಂಗಯ್ಯನವರು 1954ರಲ್ಲಿ ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಜಿಲ್ಲೆಯ ಮಾಗಡಿ ತಾಲ್ಲೂಕಿನ ಮಂಚನಬೆಲೆ ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು.\n• ಪ್ರಮುಖ ಕೃತಿಗಳು: ಹೊಲೆಮಾದಿಗರ ಹಾಡು, ಸಾವಿರಾರು ನದಿಗಳು, ಕಪ್ಪು ಕಾಡಿನ ಹಾಡು, ಊರುಕೇರಿ (ಆತ್ಮಕಥೆ), ಗ್ರಾಮದೇವತೆಗಳು.\n• ಪ್ರಶಸ್ತಿಗಳು: ಕರ್ನಾಟಕ ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ, ಪಂಪ ಪ್ರಶಸ್ತಿ, ನಾಡೋಜ ಗೌರವ, ಕರ್ನಾಟಕ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ.'
+          },
+          {
+            id: 'p2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಕ್ಕಿಗಳು', diff: 'medium',
+            q: 'ರಾಷ್ಟ್ರಕವಿ ಡಾ. ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪ (ಜನ್ಮ ಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ಕುರಿತು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ)',
+            ans: '• ಜನನ ಮತ್ತು ಸ್ಥಳ: 1926ರಲ್ಲಿ ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಶಿಕಾರಿಪುರ ತಾಲ್ಲೂಕಿನ ಈಸೂರು ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು (ನಿಧನ: 2013).\n• ಪ್ರಮುಖ ಕೃತಿಗಳು: ದೀಪದ ಹೆಜ್ಜೆ, ಸಾಮಗಾನ, ಕಾರ್ತೀಕ, ಗೋಡೆ, ಅನಾವರಣ, ಕಾವ್ಯಾರ್ಥ ಚಿಂತನ, ಮಾಸ್ಕೋದಲ್ಲಿ ಇಪ್ಪತ್ತೆರಡು ದಿನಗಳು.\n• ಪ್ರಶಸ್ತಿಗಳು: ರಾಷ್ಟ್ರಕವಿ ಬಿರುದು, ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ, ಪಂಪ ಪ್ರಶಸ್ತಿ, ನೃಪತುಂಗ ಪ್ರಶಸ್ತಿ.'
+          },
+          {
+            id: 'p3', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಹಕ್ಕಿಗಳು', diff: 'easy',
+            q: 'ಡಾ. ನಿರುಪಮಾ (ಜನ್ಮ ಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ಕುರಿತು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ)',
+            ans: '• ಜನನ ಮತ್ತು ಸ್ಥಳ: 1933ರಲ್ಲಿ ತುಮಕೂರು ಜಿಲ್ಲೆಯ ಕೊರಟಗೆರೆ ತಾಲ್ಲೂಕಿನ ಹೊಳವನಹಳ್ಳಿಯಲ್ಲಿ ಜನಿಸಿದರು.\n• ಪ್ರಮುಖ ಕೃತಿಗಳು: ಶತಮಾನದ ಮಕ್ಕಳ ಸಾಹಿತ್ಯ, ಅಮೃತಕಲಶ, ರಣಹದ್ದು, ಪರಿತ್ಯಕ್ತೆ, ಸದೋದಿತಾ.\n• ಪ್ರಶಸ್ತಿಗಳು: ಕರ್ನಾಟಕ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ, ಅತ್ತಿಮಬ್ಬೆ ಪ್ರಶಸ್ತಿ, ಯೂನಿಸೆಫ್ ಪ್ರಶಸ್ತಿ, ಆರ್ಯಭಟ ಪ್ರಶಸ್ತಿ.'
+          }
+        ],
+
+        /* SECTION V: 1 × 3 = 3 Marks — Proverb Expansion (ವ್ಯಾಕರಣಾಂಶಗಳು - ಗಾದೆ, Internal Choice: 2 options) */
+        sec5_proverb: [
+          {
+            id: 'pr1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಗಾದೆ', diff: 'easy',
             opt1: 'ಹಾಸಿಗೆ ಇದ್ದಷ್ಟು ಕಾಲು ಚಾಚು',
             opt2: 'ಕೈ ಕೆಸರಾದರೆ ಬಾಯಿ ಮೊಸರು',
-            ans: '1) ಹಾಸಿಗೆ ಇದ್ದಷ್ಟು ಕಾಲು ಚಾಚು: ಗಾದೆಗಳು ವೇದಗಳಿಗೆ ಸಮಾನ. ನಮ್ಮ ಆದಾಯ ಮತ್ತು ಶಕ್ತಿಗೆ ತಕ್ಕಂತೆ ಖರ್ಚು ಮಾಡಬೇಕು. ಮಿತಿಮೀರಿ ಆಸೆಪಟ್ಟು ಸಾಲ ಮಾಡಿದರೆ ಬದುಕು ದುಸ್ತರವಾಗುತ್ತದೆ. ಇರುವುದರಲ್ಲೇ ತೃಪ್ತಿಪಟ್ಟು ವಿವೇಕದಿಂದ ಬದುಕಬೇಕು ಎಂಬುದೇ ಈ ಗಾದೆಯ ಆಶಯ.\n2) ಕೈ ಕೆಸರಾದರೆ ಬಾಯಿ ಮೊಸರು: ಕಷ್ಟಪಟ್ಟು ದುಡಿದರೆ ಮಾತ್ರ ಸುಖದ ಫಲ ಸಿಗುತ್ತದೆ. ರೈತನು ಮಣ್ಣಿನಲ್ಲಿ ಬೆವರು ಸುರಿಸಿ ದುಡಿದಾಗಲೇ ಉತ್ತಮ ಬೆಳೆ ಬರುತ್ತದೆ. ಸೋಮಾರಿತನ ಬಿಟ್ಟು ಶ್ರಮಪಟ್ಟು ದುಡಿದರೆ ಜೀವನದಲ್ಲಿ ಯಶಸ್ಸು ಖಂಡಿತ.'
+            ans: '• ಹಾಸಿಗೆ ಇದ್ದಷ್ಟು ಕಾಲು ಚಾಚು: ಗಾದೆಗಳು ವೇದಗಳಿಗೆ ಸಮಾನ. ನಮ್ಮ ಆದಾಯ, ಶಕ್ತಿ ಮತ್ತು ಮಿತಿಗೆ ತಕ್ಕಂತೆ ಖರ್ಚು ಮಾಡಬೇಕು; ಅತಿಯಾಸೆ ಪಟ್ಟು ಸಾಲ ಮಾಡಬಾರದು ಎಂಬುದು ಇದರ ಸಂದೇಶ.\n• ಕೈ ಕೆಸರಾದರೆ ಬಾಯಿ ಮೊಸರು: ಕಷ್ಟಪಟ್ಟು ದುಡಿದರೆ ಮಾತ್ರ ಸುಖ ಮತ್ತು ಫಲ ಸಿಗುತ್ತದೆ. ಸೋಮಾರಿತನ ಬಿಟ್ಟು ಶ್ರಮಪಟ್ಟು ಕೆಲಸ ಮಾಡುವವರಿಗೆ ಯಶಸ್ಸು ಖಚಿತ.'
           },
           {
-            id: 'pr2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಗಾದೆ', diff: 'ಮಧ್ಯಮ',
-            opt1: 'ಗಿಡವಾಗಿ ಬಗ್ಗದ್ದು ಮರವಾಗಿ ಬಗ್ಗೀತೆ?',
-            opt2: 'ಮಾತೇ ಮುತ್ತು, ಮಾತೇ ಮೃತ್ಯು',
-            ans: '1) ಗಿಡವಾಗಿ ಬಗ್ಗದ್ದು ಮರವಾಗಿ ಬಗ್ಗೀತೆ?: ಬಾಲ್ಯದಲ್ಲಿಯೇ ಮಕ್ಕಳಿಗೆ ಒಳ್ಳೆಯ ಸಂಸ್ಕಾರ, ಶಿಸ್ತು ಮತ್ತು ವಿದ್ಯೆಯನ್ನು ಕಲಿಸಬೇಕು. ಚಿಕ್ಕವಯಸ್ಸಿನಲ್ಲಿ ತಪ್ಪುಗಳನ್ನು ತಿದ್ದದಿದ್ದರೆ ದೊಡ್ಡವರಾದ ಮೇಲೆ ಅವರನ್ನು ತಿದ್ದುವುದು ಅಸಾಧ್ಯ ಎಂಬ ನೀತಿಯನ್ನು ಈ ಗಾದೆ ಸಾರುತ್ತದೆ.\n2) ಮಾತೇ ಮುತ್ತು, ಮಾತೇ ಮೃತ್ಯು: ನಾವು ಆಡುವ ಮಾತು ಹಿತವಾಗಿಯೂ ಮೃದುವಾಗಿಯೂ ಇದ್ದರೆ ಅದು ಮುತ್ತಿನಂತೆ ಬೆಲೆಬಾಳುತ್ತದೆ ಮತ್ತು ಸ್ನೇಹ ಬೆಳೆಸುತ್ತದೆ. ಅದೇ ಕಠೋರವಾದ ಮಾತು ಜಗಳ ಹಾಗೂ ವಿನಾಶಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.'
+            id: 'pr2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಗಾದೆ', diff: 'medium',
+            opt1: 'ಮಾತೇ ಮುತ್ತು ಮಾತೇ ಮೃತ್ಯು',
+            opt2: 'ಗಿಡವಾಗಿ ಬಗ್ಗದ್ದು ಮರವಾಗಿ ಬಗ್ಗೀತೆ',
+            ans: '• ಮಾತೇ ಮುತ್ತು ಮಾತೇ ಮೃತ್ಯು: ಹಿತಮಿತವಾಗಿ, ವಿನಯದಿಂದ ಆಡುವ ಮಾತು ಸ್ನೇಹವನ್ನು ತರುತ್ತದೆ; ಕಠೋರವಾದ ಮಾತು ದ್ವೇಷ ಹಾಗೂ ವಿನಾಶಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.\n• ಗಿಡವಾಗಿ ಬಗ್ಗದ್ದು ಮರವಾಗಿ ಬಗ್ಗೀತೆ: ಬಾಲ್ಯದಲ್ಲಿಯೇ ಒಳ್ಳೆಯ ಸಂಸ್ಕಾರ ಮತ್ತು ಶಿಸ್ತನ್ನು ಕಲಿಯಬೇಕು; ದೊಡ್ಡವರಾದ ಮೇಲೆ ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ತಿದ್ದುವುದು ಕಷ್ಟ.'
           },
           {
-            id: 'pr3', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಗಾದೆ', diff: 'ಸರಳ',
-            opt1: 'ಹನಿ ಹನಿ ಕೂಡಿದರೆ ಹಳ್ಳ',
-            opt2: 'ವಿದ್ಯೆಗೆ ವಿನಯವೇ ಭೂಷಣ',
-            ans: '1) ಹನಿ ಹನಿ ಕೂಡಿದರೆ ಹಳ್ಳ: ಸಣ್ಣ ಸಣ್ಣ ಉಳಿತಾಯ ಹಾಗೂ ನಿರಂತರ ಪ್ರಯತ್ನದಿಂದ ದೊಡ್ಡ ಸಾಧನೆ ಮಾಡಬಹುದು. ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವೇ ಅಭ್ಯಾಸ ಮಾಡಿದರೆ ದೊಡ್ಡ ಜ್ಞಾನ ಸಂಪಾದಿಸಬಹುದು.\n2) ವಿದ್ಯೆಗೆ ವಿನಯವೇ ಭೂಷಣ: ಎಷ್ಟೇ ವಿದ್ಯೆ ಕಲಿತರೂ ಅಹಂಕಾರ ಪಡಬಾರದು. ವಿನಯ, ಸೌಜನ್ಯ ಮತ್ತು ಹಿರಿಯರಿಗೆ ಗೌರವ ನೀಡುವುದೇ ನಿಜವಾದ ವಿದ್ಯಾವಂತನ ಲಕ್ಷಣ.'
+            id: 'pr3', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಗಾದೆ', diff: 'easy',
+            opt1: 'ಆರೋಗ್ಯವೇ ಭಾಗ್ಯ',
+            opt2: 'ಹನಿಹನಿ ಕೂಡಿದರೆ ಹಳ್ಳ, ತೆನೆತೆನೆ ಗೂಡಿದರೆ ಬಳ್ಳ',
+            ans: '• ಆರೋಗ್ಯವೇ ಭಾಗ್ಯ: ಎಷ್ಟೇ ಸಂಪತ್ತು ಇದ್ದರೂ ಆರೋಗ್ಯವಿಲ್ಲದಿದ್ದರೆ ಪ್ರಯೋಜನವಿಲ್ಲ. ಉತ್ತಮ ಆಹಾರ, ವ್ಯಾಯಾಮ ಮತ್ತು ಸ್ವಚ್ಛತೆಯಿಂದ ಆರೋಗ್ಯ ಕಾಪಾಡಿಕೊಳ್ಳಬೇಕು.\n• ಹನಿಹನಿ ಕೂಡಿದರೆ ಹಳ್ಳ: ಸಣ್ಣ ಸಣ್ಣ ಉಳಿತಾಯ ಮತ್ತು ಪ್ರಯತ್ನಗಳು ಒಟ್ಟುಗೂಡಿ ದೊಡ್ಡ ಸಾಧನೆಗೆ ಕಾರಣವಾಗುತ್ತವೆ.'
           }
         ],
 
-        /* Section VI: ಸಂದರ್ಭದೊಡನೆ ಸ್ವಾರಸ್ಯ — 2 × 3 = 6 Marks
-           Official 50M Blueprint slots: ಬುದ್ಧನ ಸಲಹೆ (3M) & ಎಮ್ಮ ಮನೆಯಂಗಳದಿ (3M) */
-        contextByChapter: {
-          'ಬುದ್ಧನ ಸಲಹೆ': [
-            {
-              id: 'cx_b1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಬುದ್ಧನ ಸಲಹೆ', diff: 'ಸರಳ',
-              q: '“ಮನುಷ್ಯನ ರಕ್ತ ನದಿ ನೀರಿಗಿಂತ ಬೆಲೆಯುಳ್ಳದ್ದು.”',
-              ans: 'ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ಡಾ. ನಿರುಪಮಾ ಅವರು ಬರೆದ ‘ಬುದ್ಧನ ಸಲಹೆ’ ಎಂಬ ಗದ್ಯಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\nಸಂದರ್ಭ: ವತ್ಸ ಮತ್ತು ಮಗಧ ರಾಜ್ಯದವರು ಗಂಗಾನದಿಯ ನೀರಿಗಾಗಿ ಯುದ್ಧಕ್ಕೆ ಸಿದ್ಧರಾದಾಗ ಬುದ್ಧನು “ನದಿ ನೀರು, ಮಾನವ ರಕ್ತ ಇವೆರಡರಲ್ಲಿ ಯಾವುದು ಹೆಚ್ಚು ಬೆಲೆಯುಳ್ಳದ್ದು?” ಎಂದು ಕೇಳಿದಾಗ ಎರಡೂ ಕಡೆಯವರು ಈ ಮಾತನ್ನು ಹೇಳಿದರು.\nಸ್ವಾರಸ್ಯ: ಪ್ರಾಕೃತಿಕ ಸಂಪತ್ತನ್ನು ಹಂಚಿಕೊಂಡು ಶಾಂತಿಯಿಂದ ಬದುಕಬೇಕೇ ಹೊರತು ರಕ್ತಪಾತ ಮಾಡಬಾರದು ಎಂಬುದು ಇದರ ಸ್ವಾರಸ್ಯ.'
-            },
-            {
-              id: 'cx_b2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಬುದ್ಧನ ಸಲಹೆ', diff: 'ಮಧ್ಯಮ',
-              q: '“ಪ್ರಕೃತಿ ಜೀವಿಗಳಿಗೆ ವರವೇ ಹೊರತು ಶಾಪವಲ್ಲ.”',
-              ans: 'ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ಡಾ. ನಿರುಪಮಾ ಅವರ ‘ಬುದ್ಧನ ಸಲಹೆ’ ಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\nಸಂದರ್ಭ: ಯುದ್ಧದಿಂದ ದೂರ ಸರಿಯುವಂತೆ ವತ್ಸ ಮತ್ತು ಮಗಧ ರಾಜ್ಯದ ರಾಜರಿಗೆ ಬುದ್ಧನು ಬೋಧಿಸುವ ಸಂದರ್ಭದಲ್ಲಿ ಈ ಮಾತನ್ನು ಹೇಳಿದನು.\nಸ್ವಾರಸ್ಯ: ನದಿ, ಗಾಳಿ, ಆಹಾರ ಎಲ್ಲವೂ ಎಲ್ಲ ಜೀವಿಗಳಿಗೂ ಸಮಾನವಾಗಿ ಸಿಗಬೇಕು; ಸ್ವಾರ್ಥದಿಂದ ದ್ವೇಷ ಬೆಳೆಸಿಕೊಳ್ಳಬಾರದು.'
-            }
-          ],
-          'ಎಮ್ಮ ಮನೆಯಂಗಳದಿ': [
-            {
-              id: 'cx_e1', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಎಮ್ಮ ಮನೆಯಂಗಳದಿ', diff: 'ಮಧ್ಯಮ',
-              q: '“ಮಳೆಗಾಲದಲ್ಲಿ ಅಂಗಳ ಅನಾಥ.”',
-              ans: 'ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ‘ಎಮ್ಮ ಮನೆಯಂಗಳದಿ’ ಎಂಬ ಗದ್ಯಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\nಸಂದರ್ಭ: ಬೇಸಿಗೆಯಲ್ಲಿ ಎಲ್ಲರ ಚಟುವಟಿಕೆಗಳಿಂದ ಕಳೆಗಟ್ಟಿದ್ದ ಮನೆಯ ಅಂಗಳವು ಮಳೆಗಾಲ ಶುರುವಾದಾಗ ಜನರಿಲ್ಲದೆ ಬಿಕೋ ಎನ್ನುವುದನ್ನು ಲೇಖಕರು ವರ್ಣಿಸುವ ಸಂದರ್ಭದಲ್ಲಿ ಈ ಮಾತು ಬಂದಿದೆ.\nಸ್ವಾರಸ್ಯ: ಹಳ್ಳಿಯ ಮನೆಯ ಅಂಗಳಕ್ಕೂ ಜನರ ಬದುಕಿಗೂ ಇರುವ ಆತ್ಮೀಯ ಸಂಬಂಧ ಇಲ್ಲಿ ಸುಂದರವಾಗಿ ಮೂಡಿಬಂದಿದೆ.'
-            },
-            {
-              id: 'cx_e2', cat: 'ಗದ್ಯಭಾಗ', ch: 'ಎಮ್ಮ ಮನೆಯಂಗಳದಿ', diff: 'ಮಧ್ಯಮ',
-              q: '“ಮನೆಯ ಅಂಗಳವು ಹಳ್ಳಿಯ ಬದುಕಿನ ಸಂಸ್ಕೃತಿಯ ಪ್ರತೀಕವಾಗಿದೆ.”',
-              ans: 'ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ‘ಎಮ್ಮ ಮನೆಯಂಗಳದಿ’ ಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\nಸಂದರ್ಭ: ಹಳ್ಳಿಯ ಮನೆಗಳ ಅಂಗಳದಲ್ಲಿ ನಡೆಯುವ ಧಾನ್ಯ ಒಣಗಿಸುವಿಕೆ, ಮಕ್ಕಳ ಆಟ, ಹಬ್ಬದ ರಂಗೋಲಿ ಮತ್ತು ಹಿರಿಯರ ಮಾತುಕತೆಗಳನ್ನು ಸ್ಮರಿಸುವಾಗ ಈ ಭಾವನೆ ವ್ಯಕ್ತವಾಗಿದೆ.\nಸ್ವಾರಸ್ಯ: ಅಂಗಳವು ಕುಟುಂಬ ಹಾಗೂ ಸಮುದಾಯವನ್ನು ಬೆಸೆಯುವ ಜೀವಂತ ತಾಣವಾಗಿದೆ.'
-            }
-          ]
-        },
-
-        /* Section VII: ಐದು ಅಥವಾ ಆರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ — 1 × 3 = 3 Marks (ಪದ್ಯಭಾಗ — ತೂಗಿತೂಗಿ ಮರಗಳೇ) */
-        la56: [
+        /* SECTION VI: 2 × 3 = 6 Marks — Explain with context (ಬುದ್ಧನ ಸಲಹೆ 3M & ಎಮ್ಮ ಮನೆಯಂಗಳದಿ 3M) */
+        sec6_slots: [
           {
-            id: 'l56_1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ತೂಗಿತೂಗಿ ಮರಗಳೇ', diff: 'ಮಧ್ಯಮ',
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಬುದ್ಧನ ಸಲಹೆ',
+            pool: [
+              {
+                id: 's6_1a', diff: 'medium',
+                q: '“ಮನುಷ್ಯನ ರಕ್ತ ನದಿ ನೀರಿಗಿಂತ ಬೆಲೆಯುಳ್ಳದ್ದು”',
+                ans: '• ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ಡಾ. ನಿರುಪಮಾ ಅವರು ಬರೆದ ‘ಬುದ್ಧನ ಸಲಹೆ’ ಎಂಬ ಗದ್ಯಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\n• ಸಂದರ್ಭ: ವತ್ಸ ಮತ್ತು ಮಗಧ ರಾಜ್ಯದವರು ಗಂಗಾನದಿಯ ನೀರಿಗಾಗಿ ಯುದ್ಧಕ್ಕೆ ಸಿದ್ಧರಾದಾಗ ಬುದ್ಧನು “ನದಿಯ ನೀರು ಮತ್ತು ಮಾನವನ ರಕ್ತ ಇವೆರಡರಲ್ಲಿ ಯಾವುದು ಹೆಚ್ಚು ಬೆಲೆಯುಳ್ಳದ್ದು?” ಎಂದು ಕೇಳಿದಾಗ ಎರಡೂ ಕಡೆಯವರು ಈ ಮಾತನ್ನು ಹೇಳಿದರು.\n• ಸ್ವಾರಸ್ಯ: ನೀರಿನಂತಹ ಪ್ರಾಕೃತಿಕ ಸಂಪನ್ಮೂಲವನ್ನು ಹಂಚಿಕೊಂಡು ಬದುಕಬೇಕೇ ಹೊರತು, ಅಮೂಲ್ಯವಾದ ಮಾನವ ರಕ್ತ ಹರಿಸಬಾರದು ಎಂಬ ಶಾಂತಿಯ ಸಂದೇಶ ಇಲ್ಲಿ ವ್ಯಕ್ತವಾಗಿದೆ.'
+              },
+              {
+                id: 's6_1b', diff: 'medium',
+                q: '“ಪ್ರಕೃತಿ ಜೀವಿಗಳಿಗೆ ವರವೇ ಹೊರತು ಶಾಪವಲ್ಲ.”',
+                ans: '• ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ಡಾ. ನಿರುಪಮಾ ಅವರ ‘ಬುದ್ಧನ ಸಲಹೆ’ ಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\n• ಸಂದರ್ಭ: ಯುದ್ಧಕ್ಕೆ ನಿಂತ ವತ್ಸ ಮತ್ತು ಮಗಧ ರಾಜ್ಯದ ರಾಜರಿಗೆ ಬುದ್ಧನು ವಿವೇಕ ಮತ್ತು ಶಾಂತಿಯ ಉಪದೇಶ ನೀಡುವ ಸಂದರ್ಭದಲ್ಲಿ ಈ ಮಾತನ್ನು ಹೇಳಿದನು.\n• ಸ್ವಾರಸ್ಯ: ಪ್ರಕೃತಿಯು ಎಲ್ಲ ಜೀವಿಗಳಿಗೂ ಸಮಾನವಾಗಿ ನೀರು, ಗಾಳಿ, ಆಹಾರ ನೀಡುತ್ತದೆ; ಅದನ್ನು ಪ್ರೀತಿಯಿಂದ ಹಂಚಿಕೊಂಡರೆ ಸುಖಶಾಂತಿ ಸಿಗುತ್ತದೆ.'
+              }
+            ]
+          },
+          {
+            cat: 'ಗದ್ಯಭಾಗ', ch: 'ಎಮ್ಮ ಮನೆಯಂಗಳದಿ',
+            pool: [
+              {
+                id: 's6_2a', diff: 'medium',
+                q: '“ಮಳೆಗಾಲದಲ್ಲಿ ಅಂಗಳ ಅನಾಥ”',
+                ans: '• ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ‘ಎಮ್ಮ ಮನೆಯಂಗಳದಿ’ ಎಂಬ ಗದ್ಯಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\n• ಸಂದರ್ಭ: ಬೇಸಿಗೆ ಮತ್ತು ಚಳಿಗಾಲದಲ್ಲಿ ಜನರ ಓಡಾಟ, ಆಟಪಾಠ ಹಾಗೂ ಚಟುವಟಿಕೆಗಳಿಂದ ತುಂಬಿರುತ್ತಿದ್ದ ಮನೆಯಂಗಳವು ಮಳೆಗಾಲ ಬಂದಾಗ ಬಿಕೋ ಎನ್ನುವ ಸ್ಥಿತಿಯನ್ನು ಲೇಖಕರು ವರ್ಣಿಸುವ ಸಂದರ್ಭದಲ್ಲಿ ಈ ಮಾತು ಬಂದಿದೆ.\n• ಸ್ವಾರಸ್ಯ: ಮಳೆಗಾಲದಲ್ಲಿ ಯಾರೂ ಹೊರಗೆ ಬಾರದೆ ಅಂಗಳವು ಒಂಟಿಯಾದಂತೆ ಕಾಣುವ ಭಾವನಾತ್ಮಕ ಚಿತ್ರಣ ಇಲ್ಲಿದೆ.'
+              },
+              {
+                id: 's6_2b', diff: 'hard',
+                q: '“ಮನೆಯಂಗಳವು ಗ್ರಾಮೀಣ ಬದುಕಿನ ಹೃದಯವಿದ್ದಂತೆ.”',
+                ans: '• ಆಯ್ಕೆ: ಈ ವಾಕ್ಯವನ್ನು ‘ಎಮ್ಮ ಮನೆಯಂಗಳದಿ’ ಪಾಠದಿಂದ ಆರಿಸಲಾಗಿದೆ.\n• ಸಂದರ್ಭ: ಹಳ್ಳಿಯ ಮನೆಯಂಗಳದಲ್ಲಿ ನಡೆಯುವ ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳು, ಹಬ್ಬಹರಿದಿನಗಳು ಮತ್ತು ಹಿರಿಯರ ಮಾತುಕತೆಗಳನ್ನು ಸ್ಮರಿಸುವಾಗ ಈ ಮಾತು ಬಂದಿದೆ.\n• ಸ್ವಾರಸ್ಯ: ಅಂಗಳವು ಕುಟುಂಬ ಮತ್ತು ನೆರೆಹೊರೆಯವರನ್ನು ಬೆಸೆಯುವ ಸಾಂಸ್ಕೃತಿಕ ವೇದಿಕೆ ಎಂಬುದು ಇಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿದೆ.'
+              }
+            ]
+          }
+        ],
+
+        /* SECTION VII: 1 × 3 = 3 Marks — Answer in 5–6 sentences (ತೂಗಿತೂಗಿ ಮರಗಳೇ - 3M) */
+        sec7_long56: [
+          {
+            id: 's7_1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ತೂಗಿತೂಗಿ ಮರಗಳೇ', diff: 'medium',
             q: 'ಪ್ರಕೃತಿಯಲ್ಲಿ ಮರಗಳು ನೀಡುವ ಸಂದೇಶವನ್ನು ‘ತೂಗಿತೂಗಿ ಮರಗಳೇ’ ಪದ್ಯವನ್ನು ಆಧರಿಸಿ ನೀವು ಮೆಚ್ಚುವ ಅಂಶಗಳೊಂದಿಗೆ ವರ್ಣಿಸಿ ಬರೆಯಿರಿ.',
-            ans: '‘ತೂಗಿತೂಗಿ ಮರಗಳೇ’ ಪದ್ಯದಲ್ಲಿ ಕವಿ ಎನ್. ಎಸ್. ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಭಟ್ಟ ಅವರು ಮರಗಳ ಪರೋಪಕಾರಿ ಗುಣವನ್ನು ಸುಂದರವಾಗಿ ವರ್ಣಿಸಿದ್ದಾರೆ. ಮರಗಳು ತಾವು ಬಿಸಿಲಿನಲ್ಲಿ ನಿಂತರೂ ದಾರಿಹೋಕರಿಗೆ ತಂಪಾದ ನೆರಳನ್ನು ನೀಡುತ್ತವೆ. ಕಲ್ಲು ಎಸೆದರೂ ಸಿಹಿಯಾದ ಹಣ್ಣುಗಳನ್ನು ಕೊಡುತ್ತವೆ. ಪಕ್ಷಿಗಳಿಗೆ ಗೂಡು ಕಟ್ಟಲು ಆಶ್ರಯ ನೀಡಿ, ಶುದ್ಧ ಗಾಳಿ ಮತ್ತು ಮಳೆಗೆ ಕಾರಣವಾಗುತ್ತವೆ. ಸ್ವಾರ್ಥವಿಲ್ಲದೆ ಎಲ್ಲರಿಗೂ ಒಳಿತನ್ನು ಮಾಡುವ ಮರಗಳ ತ್ಯಾಗಮಯಿ ಜೀವನ ನಮಗೆಲ್ಲರಿಗೂ ಆದರ್ಶಪ್ರಾಯವಾಗಿದೆ.'
+            ans: '• ‘ತೂಗಿತೂಗಿ ಮರಗಳೇ’ ಪದ್ಯವನ್ನು ಎನ್. ಎಸ್. ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಭಟ್ಟರು ರಚಿಸಿದ್ದಾರೆ.\n• ಮರಗಳು ತಾವು ಬಿಸಿಲಿನಲ್ಲಿ ನಿಂತರೂ ಇತರರಿಗೆ ತಂಪಾದ ನೆರಳನ್ನು ನೀಡುತ್ತವೆ.\n• ಪಶು-ಪಕ್ಷಿಗಳಿಗೆ ಆಶ್ರಯ, ಹಣ್ಣು-ಹೂವು ಮತ್ತು ಶುದ್ಧ ಗಾಳಿಯನ್ನು ನಿಸ್ವಾರ್ಥವಾಗಿ ಒದಗಿಸುತ್ತವೆ.\n• ಕಲ್ಲು ಬೀರಿದರೂ ಫಲವನ್ನೇ ಕೊಡುವ ಸಹನೆ ಮತ್ತು ಪರೋಪಕಾರ ಗುಣವನ್ನು ಮರಗಳಿಂದ ನಾವು ಕಲಿಯಬೇಕು.\n• ಪರಿಸರದ ಸಮತೋಲನ ಕಾಪಾಡಲು ಪ್ರತಿಯೊಬ್ಬರೂ ಮರಗಳನ್ನು ಬೆಳೆಸಿ ರಕ್ಷಿಸಬೇಕು ಎಂಬ ಸಂದೇಶ ಈ ಪದ್ಯದಲ್ಲಿದೆ.'
           },
           {
-            id: 'l56_2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ತೂಗಿತೂಗಿ ಮರಗಳೇ', diff: 'ಕಠಿಣ',
-            q: '‘ತೂಗಿತೂಗಿ ಮರಗಳೇ’ ಪದ್ಯದ ಆಶಯವನ್ನು ಮತ್ತು ಪರಿಸರ ಸಂರಕ್ಷಣೆಯಲ್ಲಿ ಮರಗಳ ಪಾತ್ರವನ್ನು ಐದು-ಆರು ವಾಕ್ಯಗಳಲ್ಲಿ ವಿವರಿಸಿ.',
-            ans: 'ಮರಗಳು ಭೂಮಿಯ ಹಸಿರು ಉಸಿರಾಗಿವೆ. ‘ತೂಗಿತೂಗಿ ಮರಗಳೇ’ ಪದ್ಯವು ಮರಗಳ ಸೌಂದರ್ಯ, ಸಹಿಷ್ಣುತೆ ಮತ್ತು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯನ್ನು ಎತ್ತಿ ತೋರಿಸುತ್ತದೆ. ಮರಗಳು ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಹೀರಿಕೊಂಡು ಆಮ್ಲಜನಕ ನೀಡುತ್ತವೆ, ಮಣ್ಣಿನ ಸವೆತ ತಡೆಯುತ್ತವೆ ಮತ್ತು ಜೀವವೈವಿಧ್ಯವನ್ನು ಕಾಪಾಡುತ್ತವೆ. ಆದ್ದರಿಂದ ಪ್ರತಿಯೊಬ್ಬರೂ ಗಿಡ ನೆಟ್ಟು ಬೆಳೆಸುವುದು ನಮ್ಮ ಕರ್ತವ್ಯವಾಗಿದೆ.'
+            id: 's7_2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ತೂಗಿತೂಗಿ ಮರಗಳೇ', diff: 'easy',
+            q: '‘ತೂಗಿತೂಗಿ ಮರಗಳೇ’ ಪದ್ಯದಲ್ಲಿ ಕವಿಯು ಮರಗಳ ಸೌಂದರ್ಯ ಮತ್ತು ಉಪಕಾರಗಳನ್ನು ಹೇಗೆ ಬಣ್ಣಿಸಿದ್ದಾರೆ?',
+            ans: '• ಗಾಳಿಗೆ ತಲೆದೂಗುತ್ತಾ ನಿಲ್ಲುವ ಮರಗಳು ಪ್ರಕೃತಿಗೆ ವಿಶೇಷ ಸೊಬಗನ್ನು ತರುತ್ತವೆ.\n• ಮರಗಳು ಮಳೆ ತರಲು ಸಹಕಾರಿಯಾಗಿವೆ ಮತ್ತು ಭೂಮಿಯ ತಾಪಮಾನವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ.\n• ಮನುಷ್ಯನಿಗೆ ಬೇಕಾದ ಆಮ್ಲಜನಕ, ಔಷಧಿ ಮತ್ತು ಆಹಾರವನ್ನು ನೀಡಿ ಬದುಕಿಗೆ ಆಧಾರವಾಗಿವೆ.\n• ಆದ್ದರಿಂದ ಮರಗಳನ್ನು ಕಡಿಯದೆ ಪ್ರೀತಿಯಿಂದ ಪೋಷಿಸುವುದು ನಮ್ಮ ಕರ್ತವ್ಯವಾಗಿದೆ.'
           }
         ],
 
-        /* Section VIII: ಅಪಠಿತ ಗದ್ಯ ಭಾಗ ಓದಿ ಉತ್ತರಿಸಿ — 1 × 3 = 3 Marks (1 + 2) */
-        passages: [
+        /* SECTION VIII: 1 × 3 = 3 Marks (1+2) — Unseen Passage (ಅಪಠಿತ ಗದ್ಯ - 3M) */
+        sec8_passage: [
           {
-            id: 'ps1', cat: 'ಅಪಠಿತ ಗದ್ಯ', ch: 'ಅಪಠಿತ ಗದ್ಯ', diff: 'ಸರಳ',
-            text: 'ದೈಹಿಕ ಶಿಕ್ಷಣದ ಪ್ರಧಾನ ಅಂಶವೇ ಆಟಗಳು. ಆಟಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಬೌದ್ಧಿಕ ಬೆಳವಣಿಗೆಯನ್ನು ಉತ್ತಮಪಡಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ. ಆಟಗಳ ಮುಖ್ಯ ಗುರಿಯೇ ಇದು. ಆಟಗಳಲ್ಲಿ ಅನೇಕ ಪ್ರಕಾರಗಳಿವೆ. ಆಟಗಳನ್ನು ಒಟ್ಟಾರೆಯಾಗಿ ಒಳಾಂಗಣ ಮತ್ತು ಹೊರಾಂಗಣ ಆಟಗಳು ಎಂದು ಎರಡು ವಿಭಾಗ ಮಾಡಿಕೊಳ್ಳಬಹುದಾಗಿದೆ. ಕೇರಂ, ಚದುರಂಗ, ಹುಲಿಮನೆ ಮುಂತಾದ ಆಟಗಳನ್ನು ಒಳಾಂಗಣ ಆಟಗಳೆಂದು ಕರೆಯುತ್ತಾರೆ. ಕಬ್ಬಡಿ, ಖೋ-ಖೋ, ವಾಲಿಬಾಲ್, ಕ್ರಿಕೆಟ್ ಮುಂತಾದ ಆಟಗಳನ್ನು ಹೊರಾಂಗಣ ಆಟಗಳು ಎನ್ನುತ್ತಾರೆ. ಪ್ರತಿ ಆಟಕ್ಕೂ ಅದರದ್ದೇ ಆದ ನಿಯಮಗಳಿರುತ್ತವೆ. ಆಟಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ಆರೋಗ್ಯಕರವಾದ ಸ್ಪರ್ಧಾತ್ಮಕ ಮನೋಭಾವನೆ, ಸಾಂಘಿಕ ಜೀವನ, ಸಹಕಾರ ಮುಂತಾದ ಮೌಲ್ಯಗಳು ವೃದ್ಧಿಯಾಗುತ್ತವೆ.',
+            id: 'ps1', cat: 'ಅಪಠಿತ ಗದ್ಯ', ch: 'ಅಪಠಿತ ಗದ್ಯ', diff: 'easy',
+            passage: 'ದೈಹಿಕ ಶಿಕ್ಷಣದ ಪ್ರಧಾನ ಅಂಶವೇ ಆಟಗಳು. ಆಟಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಬೌದ್ಧಿಕ ಬೆಳವಣಿಗೆಯನ್ನು ಉತ್ತಮಪಡಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ. ಆಟಗಳ ಮುಖ್ಯ ಗುರಿಯೇ ಇದು. ಆಟಗಳಲ್ಲಿ ಅನೇಕ ಪ್ರಕಾರಗಳಿವೆ. ಆಟಗಳನ್ನು ಒಟ್ಟಾರೆಯಾಗಿ ಒಳಾಂಗಣ ಮತ್ತು ಹೊರಾಂಗಣ ಆಟಗಳು ಎಂದು ಎರಡು ವಿಭಾಗ ಮಾಡಿಕೊಳ್ಳಬಹುದಾಗಿದೆ. ಕೇರಂ, ಚದುರಂಗ, ಹುಲಿಮನೆ ಮುಂತಾದ ಆಟಗಳನ್ನು ಒಳಾಂಗಣ ಆಟಗಳೆಂದು ಕರೆಯುತ್ತಾರೆ. ಕಬಡ್ಡಿ, ಖೋ-ಖೋ, ವಾಲಿಬಾಲ್, ಕ್ರಿಕೆಟ್ ಮುಂತಾದ ಆಟಗಳನ್ನು ಹೊರಾಂಗಣ ಆಟಗಳೆಂದು ಕರೆಯುತ್ತಾರೆ. ಪ್ರತಿ ಆಟಕ್ಕೂ ಅದರದ್ದೇ ಆದ ನಿಯಮಗಳಿರುತ್ತವೆ. ಆಟದಲ್ಲಿ ನಿಯಮ ಪಾಲನೆ ಮುಖ್ಯ. ಆಟಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ಆರೋಗ್ಯಕರವಾದ ಸ್ಪರ್ಧಾತ್ಮಕ ಮನೋಭಾವನೆ, ಸಾಂಘಿಕ ಜೀವನ, ಸಹಕಾರ ಮುಂತಾದ ಮೌಲ್ಯಗಳು ವೃದ್ಧಿಯಾಗುತ್ತವೆ. ಆಟಗಳಿಂದ ದೈಹಿಕ ಮತ್ತು ಮಾನಸಿಕ ಆರೋಗ್ಯ ವೃದ್ಧಿಯಾಗುತ್ತದೆ.',
             subq: [
               'ಅ) ಒಳಾಂಗಣ ಆಟಗಳಾವುವು? (1 ಅಂಕ)',
               'ಆ) ಆಟಗಳಿಂದ ಆಗುವ ಪ್ರಯೋಜನಗಳೇನು? (2 ಅಂಕ)'
             ],
-            ans: 'ಅ) ಕೇರಂ, ಚದುರಂಗ, ಹುಲಿಮನೆ ಮುಂತಾದವು ಒಳಾಂಗಣ ಆಟಗಳಾಗಿವೆ.\nಆ) ಆಟಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಬೌದ್ಧಿಕ ಬೆಳವಣಿಗೆಯಾಗುತ್ತದೆ. ಆರೋಗ್ಯಕರ ಸ್ಪರ್ಧಾತ್ಮಕ ಮನೋಭಾವ, ಸಾಂಘಿಕ ಜೀವನ, ಸಹಕಾರ ಮತ್ತು ಉತ್ತಮ ಆರೋಗ್ಯ ವೃದ್ಧಿಯಾಗುತ್ತದೆ.'
+            ans: 'ಅ) ಕೇರಂ, ಚದುರಂಗ, ಹುಲಿಮನೆ ಮುಂತಾದವು ಒಳಾಂಗಣ ಆಟಗಳಾಗಿವೆ.\nಆ) ಆಟಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಬೌದ್ಧಿಕ ಬೆಳವಣಿಗೆಯಾಗುತ್ತದೆ. ಆರೋಗ್ಯಕರ ಸ್ಪರ್ಧಾತ್ಮಕ ಮನೋಭಾವನೆ, ಸಾಂಘಿಕ ಜೀವನ, ಸಹಕಾರ ಮುಂತಾದ ಮೌಲ್ಯಗಳು ಹಾಗೂ ಆರೋಗ್ಯ ವೃದ್ಧಿಯಾಗುತ್ತದೆ.'
           },
           {
-            id: 'ps2', cat: 'ಅಪಠಿತ ಗದ್ಯ', ch: 'ಅಪಠಿತ ಗದ್ಯ', diff: 'ಸರಳ',
-            text: 'ಪುಸ್ತಕಗಳು ಮಾನವನ ಅತ್ಯುತ್ತಮ ಮಿತ್ರರು. ಒಳ್ಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ಜ್ಞಾನ ಹೆಚ್ಚುತ್ತದೆ ಮತ್ತು ವಿಚಾರಶಕ್ತಿ ಬೆಳೆಯುತ್ತದೆ. ಶಾಲಾ ಗ್ರಂಥಾಲಯಗಳಲ್ಲಿ ಕಥೆ, ಕವನ, ವಿಜ್ಞಾನ, ಇತಿಹಾಸ ಮತ್ತು ಮಹಾಪುರುಷರ ಜೀವನ ಚರಿತ್ರೆಗಳ ಪುಸ್ತಕಗಳು ಲಭ್ಯವಿರುತ್ತವೆ. ನಿತ್ಯವೂ ಓದುವ ಹವ್ಯಾಸವನ್ನು ಬೆಳೆಸಿಕೊಂಡ ವಿದ್ಯಾರ್ಥಿಗಳು ಭಾಷಾ ಪ್ರೌಢಿಮೆ ಹಾಗೂ ಉತ್ತಮ ಸಂಸ್ಕಾರವನ್ನು ಪಡೆಯುತ್ತಾರೆ. ಸಮಯವನ್ನು ವ್ಯರ್ಥ ಮಾಡದೆ ಓದಿನಲ್ಲಿ ತೊಡಗಿಸಿಕೊಳ್ಳುವುದು ಯಶಸ್ವಿ ಜೀವನದ ರಹಸ್ಯವಾಗಿದೆ.',
+            id: 'ps2', cat: 'ಅಪಠಿತ ಗದ್ಯ', ch: 'ಅಪಠಿತ ಗದ್ಯ', diff: 'easy',
+            passage: 'ಪುಸ್ತಕಗಳು ಮಾನವನ ನಿಜವಾದ ಮಿತ್ರರು. ಒಳ್ಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ನಮ್ಮ ಜ್ಞಾನ ಭಂಡಾರ ಹೆಚ್ಚುತ್ತದೆ ಮತ್ತು ಆಲೋಚನಾ ಶಕ್ತಿ ವೃದ್ಧಿಸುತ್ತದೆ. ಗ್ರಂಥಾಲಯವು ಜ್ಞಾನದ ದೇಗುಲವಿದ್ದಂತೆ. ಅಲ್ಲಿ ಕಥೆ, ಕವನ, ವಿಜ್ಞಾನ, ಇತಿಹಾಸ ಮತ್ತು ಮಹಾಪುರುಷರ ಜೀವನ ಚರಿತ್ರೆಗಳ ಪುಸ್ತಕಗಳು ಲಭ್ಯವಿರುತ್ತವೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ಪ್ರತಿದಿನ ಕನಿಷ್ಠ ಅರ್ಧ ಗಂಟೆಯಾದರೂ ಉತ್ತಮ ಪುಸ್ತಕಗಳನ್ನು ಓದುವ ಹವ್ಯಾಸ ಬೆಳೆಸಿಕೊಳ್ಳಬೇಕು. ಓದುವ ಹವ್ಯಾಸವು ನಮ್ಮ ಭಾಷಾ ಕೌಶಲ್ಯವನ್ನು ಸುಧಾರಿಸುತ್ತದೆ ಮತ್ತು ಉತ್ತಮ ವ್ಯಕ್ತಿತ್ವವನ್ನು ರೂಪಿಸುತ್ತದೆ.',
             subq: [
-              'ಅ) ಮಾನವನ ಅತ್ಯುತ್ತಮ ಮಿತ್ರರು ಯಾರು? (1 ಅಂಕ)',
-              'ಆ) ಒಳ್ಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ಆಗುವ ಲಾಭಗಳೇನು? (2 ಅಂಕ)'
+              'ಅ) ಮಾನವನ ನಿಜವಾದ ಮಿತ್ರರು ಯಾರು? (1 ಅಂಕ)',
+              'ಆ) ಒಳ್ಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ಆಗುವ ಪ್ರಯೋಜನಗಳೇನು? (2 ಅಂಕ)'
             ],
-            ans: 'ಅ) ಪುಸ್ತಕಗಳು ಮಾನವನ ಅತ್ಯುತ್ತಮ ಮಿತ್ರರು.\nಆ) ಒಳ್ಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ಜ್ಞಾನ ಹೆಚ್ಚುತ್ತದೆ, ವಿಚಾರಶಕ್ತಿ ಬೆಳೆಯುತ್ತದೆ, ಭಾಷಾ ಪ್ರೌಢಿಮೆ ಹಾಗೂ ಉತ್ತಮ ಸಂಸ್ಕಾರ ಲಭಿಸುತ್ತದೆ.'
+            ans: 'ಅ) ಪುಸ್ತಕಗಳು ಮಾನವನ ನಿಜವಾದ ಮಿತ್ರರು.\nಆ) ಒಳ್ಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ಜ್ಞಾನ ಭಂಡಾರ ಹೆಚ್ಚುತ್ತದೆ, ಆಲೋಚನಾ ಶಕ್ತಿ ವೃದ್ಧಿಸುತ್ತದೆ, ಭಾಷಾ ಕೌಶಲ್ಯ ಸುಧಾರಿಸುತ್ತದೆ ಮತ್ತು ಉತ್ತಮ ವ್ಯಕ್ತಿತ್ವ ರೂಪುಗೊಳ್ಳುತ್ತದೆ.'
           }
         ],
 
-        /* Section IX: ಪದ್ಯ ಭಾಗ ಪೂರ್ಣಗೊಳಿಸಿ — 1 × 4 = 4 Marks (ಪದ್ಯಭಾಗ — ಅನ್ವೇಷಣೆ; Internal choice: 2 options, answer ONE) */
-        poems: [
+        /* SECTION IX: 1 × 4 = 4 Marks — Complete the Poem (ಅನ್ವೇಷಣೆ - 4M, Internal Choice: 2 verified stanzas) */
+        sec9_poem: [
           {
-            id: 'pm1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಅನ್ವೇಷಣೆ', diff: 'ಸರಳ',
-            opt1: 'ಎಲ್ಲೋ ಹುಡುಕಿದೆ ___________________________________\n_______________________________________ ನಮ್ಮೊಳಗೆ ||',
-            opt2: 'ಹತ್ತಿರವಿದ್ರೂ, ______________________________________\n____________________________________ ಈ ಬದುಕಿನಲಿ ||',
-            ans: 'ಆಯ್ಕೆ 1 (ಅನ್ವೇಷಣೆ — ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪ):\nಎಲ್ಲೋ ಹುಡುಕಿದೆ ಇಲ್ಲದ ದೇವರ\nಕಲ್ಲು ಮಣ್ಣುಗಳ ಗುಡಿಯೊಳಗೆ |\nಇಲ್ಲೇ ಇರುವ ಪ್ರೀತಿ ಸ್ನೇಹಗಳ\nಗುರುತಿಸದಾದೆವು ನಮ್ಮೊಳಗೆ ||\n\nಆಯ್ಕೆ 2 (ಅನ್ವೇಷಣೆ):\nಹತ್ತಿರವಿದ್ರೂ ದೂರ ನಿಲ್ಲುವೆವು\nನಮ್ಮ ಅಹಮ್ಮಿನ ಕೋಟೆಯಲಿ |\nಎಷ್ಟು ಕಷ್ಟವೋ ಹೊಂದಿಕೆ ಎಂಬುದು\nನಾಲ್ಕು ದಿನದ ಈ ಬದುಕಿನಲಿ ||'
-          },
-          {
-            id: 'pm2', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಅನ್ವೇಷಣೆ', diff: 'ಮಧ್ಯಮ',
-            opt1: 'ಒಳಗಿನ ತಿಳಿಯನು ___________________________________\n_______________________________________ ನಾಲಗೆಗೆ ||',
-            opt2: 'ಎಲ್ಲೋ ಹುಡುಕಿದೆ ___________________________________\n_______________________________________ ನಮ್ಮೊಳಗೆ ||',
-            ans: 'ಆಯ್ಕೆ 1 (ಅನ್ವೇಷಣೆ — ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪ):\nಒಳಗಿನ ತಿಳಿಯನು ಕಲಕದೆ ಇದ್ದರೆ\nಅಮೃತದ ಸವಿಯಿದೆ ನಾಲಗೆಗೆ |\nಎಲ್ಲಿದೆ ನಂದನ ಎಲ್ಲಿದೆ ಬಂಧನ\nಎಲ್ಲಾ ಇವೆ ಈ ನಮ್ಮೊಳಗೆ ||\n\nಆಯ್ಕೆ 2:\nಎಲ್ಲೋ ಹುಡುಕಿದೆ ಇಲ್ಲದ ದೇವರ | ಕಲ್ಲು ಮಣ್ಣುಗಳ ಗುಡಿಯೊಳಗೆ | ಇಲ್ಲೇ ಇರುವ ಪ್ರೀತಿ ಸ್ನೇಹಗಳ | ಗುರುತಿಸದಾದೆವು ನಮ್ಮೊಳಗೆ ||'
+            id: 'pm1', cat: 'ಪದ್ಯಭಾಗ', ch: 'ಅನ್ವೇಷಣೆ', diff: 'medium',
+            opt1: 'ಎಲ್ಲೋ ಹುಡುಕಿದೆ ____________________________\n_____________________________________ ನಮ್ಮೊಳಗೆ ||',
+            opt2: 'ಹತ್ತಿರವಿದ್ದೂ ________________________________\n__________________________________ ಈ ಬದುಕಿನಲಿ ||',
+            ans: '• ಆಯ್ಕೆ 1 (ಅನ್ವೇಷಣೆ — ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ):\nಎಲ್ಲೋ ಹುಡುಕಿದೆ ಇಲ್ಲದ ದೇವರ\nಕಲ್ಲು ಮಣ್ಣುಗಳ ಗುಡಿಯೊಳಗೆ |\nಇಲ್ಲೇ ಇರುವ ಪ್ರೀತಿ ಸ್ನೇಹಗಳ\nಗುರುತಿಸದಾದೆವು ನಮ್ಮೊಳಗೆ ||\n\n• ಆಯ್ಕೆ 2 (ಅನ್ವೇಷಣೆ — ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ):\nಹತ್ತಿರವಿದ್ದೂ ದೂರ ನಿಲ್ಲುವೆವು\nನಮ್ಮ ಅಹಮ್ಮಿನ ಕೋಟೆಯಲಿ |\nಎಷ್ಟು ಕಷ್ಟವೋ ಹೊಂದಿಕೆ ಎಂಬುದು\nನಾಲ್ಕು ದಿನದ ಈ ಬದುಕಿನಲಿ ||'
           }
         ],
 
-        /* Section X: ಪ್ರಬಂಧ ಬರೆಯಿರಿ — 1 × 4 = 4 Marks (ವ್ಯಾಕರಣಾಂಶಗಳು; Internal choice: 2 options, answer ONE) */
-        essays: [
+        /* SECTION X: 1 × 4 = 4 Marks — Essay Writing (ವ್ಯಾಕರಣಾಂಶಗಳು - ಪ್ರಬಂಧ, Internal Choice) */
+        sec10_essay: [
           {
-            id: 'es1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪ್ರಬಂಧ', diff: 'ಸರಳ',
+            id: 'es1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪ್ರಬಂಧ', diff: 'easy',
             opt1: 'ಉತ್ತಮ ಹವ್ಯಾಸಗಳು',
             opt2: 'ಗ್ರಂಥಾಲಯದ ಮಹತ್ವ',
-            ans: 'ಮೌಲ್ಯಮಾಪನ ಅಂಶಗಳು (4 ಅಂಕ):\n• ಪೀಠಿಕೆ (1 ಅಂಕ): ವಿಷಯದ ಪರಿಚಯ.\n• ವಿಷಯ ವಿವರಣೆ (2 ಅಂಕ): ಉತ್ತಮ ಹವ್ಯಾಸಗಳಾದ ಓದುವಿಕೆ, ತೋಟಗಾರಿಕೆ, ವ್ಯಾಯಾಮದ ಮಹತ್ವ ಅಥವಾ ಗ್ರಂಥಾಲಯದ ಉಪಯೋಗಗಳು.\n• ಉಪಸಂಹಾರ (1 ಅಂಕ): ಸಂದೇಶ ಮತ್ತು ಶುದ್ಧ ಬರವಣಿಗೆ.'
+            ans: 'ಮೌಲ್ಯಮಾಪನ ಅಂಶಗಳು (4 ಅಂಕ):\n• ಪೀಠಿಕೆ / ವಿಷಯ ಪ್ರವೇಶ — 1 ಅಂಕ\n• ವಿಷಯ ವಿವರಣೆ (ಹವ್ಯಾಸಗಳ ವಿಧಗಳು / ಗ್ರಂಥಾಲಯದ ಉಪಯೋಗಗಳು) — 2 ಅಂಕ\n• ಉಪಸಂಹಾರ ಮತ್ತು ಶುದ್ಧ ಭಾಷಾ ಶೈಲಿ — 1 ಅಂಕ'
           },
           {
-            id: 'es2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪ್ರಬಂಧ', diff: 'ಮಧ್ಯಮ',
-            opt1: 'ಪರಿಸರ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಮರಗಳ ಮಹತ್ವ',
+            id: 'es2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪ್ರಬಂಧ', diff: 'medium',
+            opt1: 'ಪರಿಸರ ಸಂರಕ್ಷಣೆ',
+            opt2: 'ಸ್ವಚ್ಛ ಭಾರತ ಅಭಿಯಾನ',
+            ans: 'ಮೌಲ್ಯಮಾಪನ ಅಂಶಗಳು (4 ಅಂಕ):\n• ಪೀಠಿಕೆ (ಪರಿಸರ / ಸ್ವಚ್ಛತೆಯ ಮಹತ್ವ) — 1 ಅಂಕ\n• ವಿಷಯ ವಿವರಣೆ (ಮಾಲಿನ್ಯ ಕಾರಣಗಳು, ಮರ ಬೆಳೆಸುವುದು / ಸ್ವಚ್ಛತಾ ಕ್ರಮಗಳು) — 2 ಅಂಕ\n• ಉಪಸಂಹಾರ ಮತ್ತು ಶುದ್ಧ ಭಾಷಾ ಬಳಕೆ — 1 ಅಂಕ'
+          },
+          {
+            id: 'es3', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪ್ರಬಂಧ', diff: 'easy',
+            opt1: 'ವಿದ್ಯಾರ್ಥಿ ಜೀವನದಲ್ಲಿ ಶಿಸ್ತಿನ ಮಹತ್ವ',
             opt2: 'ರಾಷ್ಟ್ರೀಯ ಹಬ್ಬಗಳು',
-            ans: 'ಮೌಲ್ಯಮಾಪನ ಅಂಶಗಳು (4 ಅಂಕ):\n• ಪೀಠಿಕೆ (1 ಅಂಕ): ಪರಿಸರ / ರಾಷ್ಟ್ರೀಯ ಹಬ್ಬಗಳ ಮಹತ್ವ.\n• ವಿಷಯ ವಿವರಣೆ (2 ಅಂಕ): ಅರಣ್ಯ ನಾಶದ ದುಷ್ಪರಿಣಾಮ, ವೃಕ್ಷಾರೋಪಣೆಯ ಅಗತ್ಯ ಅಥವಾ ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆ, ಗಣರಾಜ್ಯೋತ್ಸವದ ಮಹತ್ವ.\n• ಉಪಸಂಹಾರ (1 ಅಂಕ): ನಾಗರಿಕರ ಕರ್ತವ್ಯ ಮತ್ತು ಶುದ್ಧ ಭಾಷೆ.'
-          },
-          {
-            id: 'es3', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪ್ರಬಂಧ', diff: 'ಸರಳ',
-            opt1: 'ಸ್ವಚ್ಛ ಭಾರತ ಅಭಿಯಾನ',
-            opt2: 'ಕ್ರೀಡೆಗಳ ಮಹತ್ವ',
-            ans: 'ಮೌಲ್ಯಮಾಪನ ಅಂಶಗಳು (4 ಅಂಕ):\n• ಪೀಠಿಕೆ (1 ಅಂಕ): ವಿಷಯದ ಅರ್ಥ ಮತ್ತು ಉದ್ದೇಶ.\n• ವಿಷಯ ವಿವರಣೆ (2 ಅಂಕ): ಸ್ವಚ್ಛತೆಯಿಂದ ಆರೋಗ್ಯ ಅಥವಾ ಕ್ರೀಡೆಗಳಿಂದ ದೈಹಿಕ-ಮಾನಸಿಕ ಬೆಳವಣಿಗೆ.\n• ಉಪಸಂಹಾರ (1 ಅಂಕ): ವಿದ್ಯಾರ್ಥಿಗಳ ಪಾತ್ರ.'
+            ans: 'ಮೌಲ್ಯಮಾಪನ ಅಂಶಗಳು (4 ಅಂಕ):\n• ಪೀಠಿಕೆ — 1 ಅಂಕ\n• ವಿಷಯ ವಿವರಣೆ (ಉದಾಹರಣೆಗಳೊಂದಿಗೆ) — 2 ಅಂಕ\n• ಉಪಸಂಹಾರ ಮತ್ತು ಅಂದವಾದ ಬರವಣಿಗೆ — 1 ಅಂಕ'
           }
         ],
 
-        /* Section XI: ಪತ್ರಲೇಖನ — 1 × 4 = 4 Marks (ವ್ಯಾಕರಣಾಂಶಗಳು; Internal choice: 2 options, answer ONE) */
-        letters: [
+        /* SECTION XI: 1 × 4 = 4 Marks — Letter Writing (ವ್ಯಾಕರಣಾಂಶಗಳು - ಪತ್ರಲೇಖನ, Internal Choice) */
+        sec11_letter: [
           {
-            id: 'lt1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪತ್ರಲೇಖನ', diff: 'ಸರಳ',
+            id: 'lt1', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪತ್ರಲೇಖನ', diff: 'easy',
             opt1: 'ಸೂಕ್ತ ಕಾರಣ ನೀಡಿ ಎರಡು ದಿನ ರಜೆ ಕೋರಿ ನಿಮ್ಮ ತರಗತಿ ಶಿಕ್ಷಕರಿಗೆ ರಜಾ ಪತ್ರ ಬರೆಯಿರಿ.',
             opt2: 'ನಿಮ್ಮ ವ್ಯಾಸಂಗದ ಪ್ರಗತಿಯ ಕುರಿತು ನಿಮ್ಮ ತಂದೆ ಅಥವಾ ತಾಯಿಗೆ ಪತ್ರವನ್ನು ಬರೆಯಿರಿ.',
-            ans: 'ಪತ್ರಲೇಖನ ಅಂಕ ವಿಭಜನೆ (4 ಅಂಕ):\n• ಇಂದ, ಗೆ ವಿಳಾಸ ಮತ್ತು ದಿನಾಂಕ (1 ಅಂಕ)\n• ಸಂಬೋಧನೆ ಮತ್ತು ವಿಷಯ (1 ಅಂಕ)\n• ಪತ್ರದ ಒಡಲು — ಸ್ಪಷ್ಟ ಹಾಗೂ ಶುದ್ಧ ಬರವಣಿಗೆ (1.5 ಅಂಕ)\n• ಇಂತಿ ನಿಮ್ಮ ವಿಧೇಯ ವಿದ್ಯಾರ್ಥಿ / ಪ್ರೀತಿಯ ಮಗ-ಮಗಳು, ಸಹಿ (0.5 ಅಂಕ).'
+            ans: 'ಪತ್ರಲೇಖನ ಮೌಲ್ಯಮಾಪನ ವಿನ್ಯಾಸ (4 ಅಂಕ):\n• ಇಂದ / ಗೆ ವಿಳಾಸ ಮತ್ತು ದಿನಾಂಕ — 1 ಅಂಕ\n• ಸಂಬೋಧನೆ ಮತ್ತು ವಿಷಯ — 1 ಅಂಕ\n• ಪತ್ರದ ಒಡಲು (ಮುಖ್ಯ ವಿಷಯ) — 1.5 ಅಂಕ\n• ವಂದನೆಗಳು ಮತ್ತು ಇಂತಿ ನಿಮ್ಮ ವಿಧೇಯ / ಪ್ರೀತಿಯ — 0.5 ಅಂಕ'
           },
           {
-            id: 'lt2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪತ್ರಲೇಖನ', diff: 'ಮಧ್ಯಮ',
-            opt1: 'ನಿಮ್ಮ ಶಾಲೆಯಲ್ಲಿ ನಡೆದ ವಾರ್ಷಿಕೋತ್ಸವದ ಬಗ್ಗೆ ನಿಮ್ಮ ಗೆಳೆಯ / ಗೆಳತಿಗೆ ಪತ್ರ ಬರೆಯಿರಿ.',
-            opt2: 'ಶಾಲಾ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಹೊಸ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ತರಿಸಿಕೊಡುವಂತೆ ಕೋರಿ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಗೆ ಪತ್ರ ಬರೆಯಿರಿ.',
-            ans: 'ಪತ್ರಲೇಖನ ಅಂಕ ವಿಭಜನೆ (4 ಅಂಕ):\n• ಸ್ಥಳ, ದಿನಾಂಕ ಹಾಗೂ ವಿಳಾಸ (1 ಅಂಕ)\n• ಸಂಬೋಧನೆ / ವಿಷಯ (1 ಅಂಕ)\n• ವಿಷಯ ವಿವರಣೆ (1.5 ಅಂಕ)\n• ಮುಕ್ತಾಯ ಮತ್ತು ಸಹಿ (0.5 ಅಂಕ).'
+            id: 'lt2', cat: 'ವ್ಯಾಕರಣಾಂಶಗಳು', ch: 'ಪತ್ರಲೇಖನ', diff: 'medium',
+            opt1: 'ನಿಮ್ಮ ಶಾಲೆಯ ವಾರ್ಷಿಕೋತ್ಸವ ಸಮಾರಂಭವನ್ನು ವರ್ಣಿಸಿ ನಿಮ್ಮ ಸ್ನೇಹಿತರಿಗೆ ಪತ್ರ ಬರೆಯಿರಿ.',
+            opt2: 'ಶಾಲೆಯ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಹೊಸ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ತರಿಸಿಕೊಡುವಂತೆ ಕೋರಿ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಗೆ ಮನವಿ ಪತ್ರ ಬರೆಯಿರಿ.',
+            ans: 'ಪತ್ರಲೇಖನ ಮೌಲ್ಯಮಾಪನ ವಿನ್ಯಾಸ (4 ಅಂಕ):\n• ವಿಳಾಸ, ಸ್ಥಳ ಮತ್ತು ದಿನಾಂಕ — 1 ಅಂಕ\n• ಸಂಬೋಧನೆ / ವಿಷಯ — 1 ಅಂಕ\n• ಮುಖ್ಯ ವಿಷಯ ವಿವರಣೆ — 1.5 ಅಂಕ\n• ಸಮಾಪ್ತಿ ಮತ್ತು ಸಹಿ — 0.5 ಅಂಕ'
           }
         ]
       };
 
       /* =====================================================================
-         STATE & OFFICIAL BLUEPRINT ENGINE (50M Default, plus 40M & 30M)
+         APPLICATION STATE
          ===================================================================== */
       var state = {
-        marks: 50,
-        view: 'qp',
         sets: [],
-        activeSetIdx: 0
+        activeSetIdx: 0,
+        view: 'qp',
+        enableAK: true,
+        enableLogo: true
       };
 
       function shuffle(arr) {
@@ -1313,100 +1269,121 @@
         return copy;
       }
 
-      function filterDiff(arr, diff) {
-        if (!diff || diff === 'ಮಿಶ್ರಿತ') return arr;
-        var matched = arr.filter(function (x) { return x.diff === diff; });
-        return matched.length > 0 ? matched : arr;
+      function filterByDiff(arr, diff) {
+        if (diff === 'mixed') return arr;
+        var filtered = arr.filter(function (x) { return x.diff === diff; });
+        return filtered.length > 0 ? filtered : arr;
       }
 
-      function pickOne(arr, diff, offset) {
-        var list = shuffle(filterDiff(arr, diff));
-        return JSON.parse(JSON.stringify(list[offset % list.length]));
-      }
-
-      function pickMany(arr, count, diff) {
-        var primary = shuffle(filterDiff(arr, diff));
-        var picked = [];
-        for (var i = 0; i < primary.length && picked.length < count; i++) {
-          picked.push(JSON.parse(JSON.stringify(primary[i])));
+      function pickOne(arr, diff, mode, seedIdx) {
+        var pool = filterByDiff(arr, diff);
+        if (mode === 'chapter') {
+          return JSON.parse(JSON.stringify(pool[seedIdx % pool.length]));
         }
-        if (picked.length < count) {
-          var rest = shuffle(arr);
-          for (var j = 0; j < rest.length && picked.length < count; j++) {
-            var exists = picked.some(function (p) { return p.id === rest[j].id; });
-            if (!exists) picked.push(JSON.parse(JSON.stringify(rest[j])));
-          }
-        }
-        return picked;
+        var sh = shuffle(pool);
+        return JSON.parse(JSON.stringify(sh[0]));
       }
 
-      function buildSinglePaper(marks, diff, setOffset) {
-        var vsaChaptersAll = [
-          'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ', 'ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ', 'ಒಂದು ಮರದ ಬೆಲೆ',
-          'ಹಾರಿದ ಹಕ್ಕಿಗಳು', 'ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ', 'ನನ್ನ ಹಾಗೆಯೆ', 'ಒಗಟು'
-        ];
-        var sa2ChaptersAll = [
-          'ಕನಸು ಮತ್ತು ಸಂದೇಶ', 'ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ', 'ಪರಿವರ್ತನೆ', 'ಮಳೆ ಬರಲಿ', 'ವಚನಗಳು'
-        ];
-        var ctxChaptersAll = ['ಬುದ್ಧನ ಸಲಹೆ', 'ಎಮ್ಮ ಮನೆಯಂಗಳದಿ'];
+      function pickMany(arr, count, diff, mode, seedIdx) {
+        var pool = filterByDiff(arr, diff);
+        if (pool.length < count) pool = arr;
+        var list = mode === 'chapter' ? pool.slice() : shuffle(pool);
+        var out = [];
+        for (var i = 0; i < count; i++) {
+          out.push(JSON.parse(JSON.stringify(list[(i + (mode === 'chapter' ? seedIdx : 0)) % list.length])));
+        }
+        return out;
+      }
 
-        // Counts by marks selection
-        var cfg = {
-          50: { time: '2 ಗಂಟೆಗಳು', mcq: 3, vsa: 7, sa2: 5, au: 1, pr: 1, ctx: 2, l56: 1, ps: 1, pm: 1, es: 1, lt: 1 },
-          40: { time: '90 ನಿಮಿಷಗಳು', mcq: 3, vsa: 5, sa2: 4, au: 1, pr: 1, ctx: 1, l56: 1, ps: 1, pm: 1, es: 1, lt: 0 },
-          30: { time: '60 ನಿಮಿಷಗಳು', mcq: 3, vsa: 4, sa2: 3, au: 1, pr: 1, ctx: 1, l56: 0, ps: 1, pm: 1, es: 0, lt: 0 }
-        }[marks];
+      function buildSinglePaper(setNumber) {
+        var diff = document.getElementById('sg8knsa2-diff').value;
+        var mode = document.getElementById('sg8knsa2-mode').value;
+        var idx = setNumber - 1;
 
-        var s1 = pickMany(BANK.mcq, cfg.mcq, diff);
-        var s2 = vsaChaptersAll.slice(0, cfg.vsa).map(function (ch) {
-          return pickOne(BANK.vsaByChapter[ch], diff, setOffset);
+        var sec1 = pickMany(BANK.sec1_mcq, 3, diff, mode, idx);
+        var sec2 = BANK.sec2_slots.map(function (slot) {
+          var chosen = pickOne(slot.pool, diff, mode, idx);
+          chosen.cat = slot.cat;
+          chosen.ch = slot.ch;
+          return chosen;
         });
-        var s3 = sa2ChaptersAll.slice(0, cfg.sa2).map(function (ch) {
-          return pickOne(BANK.sa2ByChapter[ch], diff, setOffset);
+        var sec3 = BANK.sec3_slots.map(function (slot) {
+          var chosen = pickOne(slot.pool, diff, mode, idx);
+          chosen.cat = slot.cat;
+          chosen.ch = slot.ch;
+          return chosen;
         });
-        var s4 = cfg.au ? [pickOne(BANK.authorIntro, diff, setOffset)] : [];
-        var s5 = cfg.pr ? [pickOne(BANK.proverbs, diff, setOffset)] : [];
-        var s6 = ctxChaptersAll.slice(0, cfg.ctx).map(function (ch) {
-          return pickOne(BANK.contextByChapter[ch], diff, setOffset);
+        var sec4 = [pickOne(BANK.sec4_poet, diff, mode, idx)];
+        var sec5 = [pickOne(BANK.sec5_proverb, diff, mode, idx)];
+        var sec6 = BANK.sec6_slots.map(function (slot) {
+          var chosen = pickOne(slot.pool, diff, mode, idx);
+          chosen.cat = slot.cat;
+          chosen.ch = slot.ch;
+          return chosen;
         });
-        var s7 = cfg.l56 ? [pickOne(BANK.la56, diff, setOffset)] : [];
-        var s8 = cfg.ps ? [pickOne(BANK.passages, diff, setOffset)] : [];
-        var s9 = cfg.pm ? [pickOne(BANK.poems, diff, setOffset)] : [];
-        var s10 = cfg.es ? [pickOne(BANK.essays, diff, setOffset)] : [];
-        var s11 = cfg.lt ? [pickOne(BANK.letters, diff, setOffset)] : [];
+        var sec7 = [pickOne(BANK.sec7_long56, diff, mode, idx)];
+        var sec8 = [pickOne(BANK.sec8_passage, diff, mode, idx)];
+        var sec9 = [pickOne(BANK.sec9_poem, diff, mode, idx)];
+        var sec10 = [pickOne(BANK.sec10_essay, diff, mode, idx)];
+        var sec11 = [pickOne(BANK.sec11_letter, diff, mode, idx)];
 
         return {
-          marks: marks,
-          time: cfg.time,
-          s1: s1, s2: s2, s3: s3, s4: s4, s5: s5,
-          s6: s6, s7: s7, s8: s8, s9: s9, s10: s10, s11: s11
+          setNo: setNumber,
+          sec1: sec1,
+          sec2: sec2,
+          sec3: sec3,
+          sec4: sec4,
+          sec5: sec5,
+          sec6: sec6,
+          sec7: sec7,
+          sec8: sec8,
+          sec9: sec9,
+          sec10: sec10,
+          sec11: sec11
         };
       }
 
-      function computeTotals(p) {
-        var totalQ =
-          p.s1.length + p.s2.length + p.s3.length + p.s4.length + p.s5.length +
-          p.s6.length + p.s7.length + p.s8.length + p.s9.length + p.s10.length + p.s11.length;
-        var totalM =
-          p.s1.length * 1 + p.s2.length * 1 + p.s3.length * 2 + p.s4.length * 3 + p.s5.length * 3 +
-          p.s6.length * 3 + p.s7.length * 3 + p.s8.length * 3 + p.s9.length * 4 + p.s10.length * 4 + p.s11.length * 4;
-        return { totalQ: totalQ, totalM: totalM };
+      function validatePaper(paper) {
+        var qCount =
+          paper.sec1.length + paper.sec2.length + paper.sec3.length +
+          paper.sec4.length + paper.sec5.length + paper.sec6.length +
+          paper.sec7.length + paper.sec8.length + paper.sec9.length +
+          paper.sec10.length + paper.sec11.length;
+
+        var totalMarks =
+          (paper.sec1.length * 1) + (paper.sec2.length * 1) + (paper.sec3.length * 2) +
+          (paper.sec4.length * 3) + (paper.sec5.length * 3) + (paper.sec6.length * 3) +
+          (paper.sec7.length * 3) + (paper.sec8.length * 3) + (paper.sec9.length * 4) +
+          (paper.sec10.length * 4) + (paper.sec11.length * 4);
+
+        return {
+          valid: qCount === 24 && totalMarks === 50,
+          qCount: qCount,
+          totalMarks: totalMarks
+        };
       }
 
       function generateSets() {
-        var count = parseInt(document.getElementById('sg8knsa2_sets').value, 10) || 1;
-        var diff = document.getElementById('sg8knsa2_diff').value;
+        var numSets = parseInt(document.getElementById('sg8knsa2-sets').value, 10) || 1;
         state.sets = [];
-        for (var i = 0; i < count; i++) {
-          state.sets.push(buildSinglePaper(state.marks, diff, i));
+        for (var s = 1; s <= numSets; s++) {
+          state.sets.push(buildSinglePaper(s));
         }
         state.activeSetIdx = 0;
-        renderSetBar();
+        renderSetSwitcher();
         render();
       }
 
-      function renderSetBar() {
-        var bar = document.getElementById('sg8knsa2_set_bar');
+      function addAnotherSet() {
+        var nextNo = state.sets.length + 1;
+        state.sets.push(buildSinglePaper(nextNo));
+        state.activeSetIdx = state.sets.length - 1;
+        renderSetSwitcher();
+        render();
+      }
+
+      function renderSetSwitcher() {
+        var bar = document.getElementById('sg8knsa2-set-switcher');
         if (state.sets.length <= 1) {
           bar.style.display = 'none';
           bar.innerHTML = '';
@@ -1414,15 +1391,16 @@
         }
         bar.style.display = 'flex';
         var html = '';
-        state.sets.forEach(function (_, idx) {
-          var cls = idx === state.activeSetIdx ? 'sg8knsa2_set_chip sg8knsa2_active' : 'sg8knsa2_set_chip';
-          html += '<button type="button" class="' + cls + '" data-set="' + idx + '">ಸೆಟ್ - ' + (idx + 1) + '</button>';
+        state.sets.forEach(function (st, idx) {
+          html += '<button type="button" class="sg8knsa2-set-pill' +
+            (idx === state.activeSetIdx ? ' sg8knsa2-active' : '') +
+            '" data-set-idx="' + idx + '">ಸೆಟ್ - ' + st.setNo + '</button>';
         });
         bar.innerHTML = html;
-        bar.querySelectorAll('.sg8knsa2_set_chip').forEach(function (btn) {
+        bar.querySelectorAll('.sg8knsa2-set-pill').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            state.activeSetIdx = parseInt(btn.getAttribute('data-set'), 10);
-            renderSetBar();
+            state.activeSetIdx = parseInt(btn.getAttribute('data-set-idx'), 10);
+            renderSetSwitcher();
             render();
           });
         });
@@ -1436,422 +1414,385 @@
           .replace(/"/g, '&quot;');
       }
 
+      function getMeta() {
+        return {
+          school: document.getElementById('sg8knsa2-school').value.trim() || 'ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ / ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ',
+          student: document.getElementById('sg8knsa2-student').value.trim(),
+          regno: document.getElementById('sg8knsa2-regno').value.trim(),
+          date: document.getElementById('sg8knsa2-date').value.trim() || '___ / ___ / 2027'
+        };
+      }
+
       function makeLines(count) {
-        var html = '<div class="sg8knsa2_lines_wrap">';
+        var html = '<div class="sg8knsa2-lines">';
         for (var i = 0; i < count; i++) {
-          html += '<div class="sg8knsa2_ans_line"></div>';
+          html += '<div class="sg8knsa2-line"></div>';
         }
         html += '</div>';
         return html;
       }
 
-      function getSchoolLogoSVG() {
-        return '<svg class="sg8knsa2_logo_svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-          '<circle cx="32" cy="32" r="29" fill="none" stroke="#111111" stroke-width="2.5"/>' +
-          '<circle cx="32" cy="32" r="24" fill="none" stroke="#111111" stroke-width="1"/>' +
-          '<path d="M18 42 L32 16 L46 42 Z" fill="none" stroke="#111111" stroke-width="2.2"/>' +
-          '<circle cx="32" cy="34" r="4.5" fill="#111111"/>' +
-          '</svg>';
-      }
+      function buildHeaderHTML(subLabel, setNo) {
+        var m = getMeta();
+        var setTag = state.sets.length > 1 ? ' [ಸೆಟ್ - ' + setNo + ']' : '';
+        var html = '<div class="sg8knsa2-paper-top">';
+        html += '<div class="sg8knsa2-logo-row">';
+        if (state.enableLogo) {
+          html += SCHOOL_LOGO_SVG;
+        }
+        html += '<div>';
+        html += '<div class="sg8knsa2-board-title">ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪಠ್ಯಕ್ರಮ ದ್ವಿತೀಯ ಸಂಕಲನಾತ್ಮಕ ಮೌಲ್ಯಮಾಪನ – 2 (SA-2) 2026-27' + setTag + '</div>';
+        html += '<div class="sg8knsa2-school-name">' + esc(m.school) + (subLabel ? ' — ' + esc(subLabel) : '') + '</div>';
+        html += '</div></div>';
 
-      function buildHeaderHTML(p, modeLabel) {
-        var school = document.getElementById('sg8knsa2_school').value.trim() || 'ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ';
-        var student = document.getElementById('sg8knsa2_student').value.trim() || '________________________';
-        var regno = document.getElementById('sg8knsa2_regno').value.trim() || '____________';
-        var date = document.getElementById('sg8knsa2_date').value.trim() || '___ / ___ / 2027';
-        var showLogo = document.getElementById('sg8knsa2_chk_logo').checked;
-        var totals = computeTotals(p);
-        var setTag = state.sets.length > 1 ? ' (ಸೆಟ್ - ' + (state.activeSetIdx + 1) + ')' : '';
-
-        var html = '<div class="sg8knsa2_paper_header">';
-        html += '<div class="sg8knsa2_logo_row">';
-        if (showLogo) html += getSchoolLogoSVG();
-        html += '<div>' +
-          '<div class="sg8knsa2_board_title">ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪಠ್ಯಕ್ರಮ ದ್ವಿತೀಯ ಸಂಕಲನಾತ್ಮಕ ಮೌಲ್ಯಮಾಪನ – 2 (SA-2) 2026-27' + setTag + '</div>' +
-          '<div class="sg8knsa2_school_title">' + esc(school) + (modeLabel ? ' — ' + esc(modeLabel) : '') + '</div>' +
-          '</div></div>';
-
-        html += '<div class="sg8knsa2_meta_grid">' +
+        html +=
+          '<div class="sg8knsa2-meta-grid">' +
           '<div>ತರಗತಿ: 8ನೇ ತರಗತಿ</div>' +
           '<div>ವಿಷಯ: ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ</div>' +
-          '<div>ಸಮಯ: ' + esc(p.time) + '</div>' +
-          '<div>ಗರಿಷ್ಠ ಅಂಕಗಳು: ' + totals.totalM + ' (ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು: ' + totals.totalQ + ')</div>' +
+          '<div>ಗರಿಷ್ಠ ಅಂಕಗಳು: 50</div>' +
+          '<div>ಸಮಯ: 2 ಗಂಟೆಗಳು</div>' +
+          '<div>ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು: 24</div>' +
+          '<div>ದಿನಾಂಕ: ' + esc(m.date) + '</div>' +
           '</div>';
 
-        html += '<div class="sg8knsa2_student_box">' +
-          '<div>ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು: ' + esc(student) + '</div>' +
-          '<div>ನೋಂದಣಿ ಸಂಖ್ಯೆ: ' + esc(regno) + '</div>' +
-          '<div>ದಿನಾಂಕ: ' + esc(date) + '</div>' +
-          '</div>';
-
+        if (state.view === 'qp' || state.view === 'qca') {
+          html +=
+            '<div class="sg8knsa2-student-strip">' +
+            '<div>ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು: ' + (m.student ? esc(m.student) : '____________________________') + '</div>' +
+            '<div>ನೋಂದಣಿ ಸಂಖ್ಯೆ: ' + (m.regno ? esc(m.regno) : '______________') + '</div>' +
+            '<div>ದಿನಾಂಕ: ' + esc(m.date) + '</div>' +
+            '</div>';
+        }
         html += '</div>';
         return html;
       }
 
-      function renderQuestionPaper(p, withLines) {
+      function renderQuestionPaper(paper, withLines) {
         var qNum = 1;
-        var html = buildHeaderHTML(p, withLines ? 'ಪ್ರಶ್ನೆ ಮತ್ತು ಉತ್ತರ ಪತ್ರಿಕೆ' : '');
+        var html = buildHeaderHTML(withLines ? 'ಪ್ರಶ್ನೆ ಮತ್ತು ಉತ್ತರ ಪತ್ರಿಕೆ' : '', paper.setNo);
 
-        html += '<div class="sg8knsa2_instructions">' +
+        html +=
+          '<div class="sg8knsa2-instructions">' +
           '<strong>ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸೂಚನೆಗಳು:</strong> 1. ಪ್ರಶ್ನೆಗಳನ್ನು ಓದಿ ಅರ್ಥೈಸಿಕೊಂಡು ಉತ್ತರಿಸಿ. 2. ಬರವಣಿಗೆ ಅಂದವಾಗಿ ಶುದ್ಧವಾಗಿರಲಿ. 3. ಪ್ರಶ್ನೆ ಸಂಖ್ಯೆಯನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆದು ಉತ್ತರಿಸಿ.' +
           '</div>';
 
-        // Section I: MCQ (3×1=3)
-        if (p.s1.length) {
-          html += '<div class="sg8knsa2_section_head"><span>I. ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ನಾಲ್ಕು ಆಯ್ಕೆಗಳನ್ನು ನೀಡಲಾಗಿದೆ. ಹೆಚ್ಚು ಸೂಕ್ತವಾದ ಉತ್ತರವನ್ನು ಆರಿಸಿ ಕ್ರಮಾಕ್ಷರದೊಂದಿಗೆ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">' + p.s1.length + ' × 1 = ' + p.s1.length + '</span></div>';
-          p.s1.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
-            html += '<div class="sg8knsa2_options_grid">';
-            item.opts.forEach(function (o) { html += '<div>' + esc(o) + '</div>'; });
-            html += '</div>';
-            if (withLines) html += '<div class="sg8knsa2_ans_inline"><span>ಉತ್ತರ:</span><div class="sg8knsa2_ans_inline_rule"></div></div>';
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // I. MCQ (3 × 1 = 3)
+        html += '<div class="sg8knsa2-sec-head"><span>I. ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಅಥವಾ ಅಪೂರ್ಣ ಹೇಳಿಕೆಗೆ ನಾಲ್ಕು ಆಯ್ಕೆಗಳನ್ನು ನೀಡಲಾಗಿದೆ. ಅವುಗಳಲ್ಲಿ ಹೆಚ್ಚು ಸೂಕ್ತವಾದ ಉತ್ತರವನ್ನು ಆರಿಸಿ ಕ್ರಮಾಕ್ಷರದೊಂದಿಗೆ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(3 × 1 = 03)</span></div>';
+        paper.sec1.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          html += '<div class="sg8knsa2-opts">' + item.opts.map(function (o) { return '<div>' + esc(o) + '</div>'; }).join('') + '</div>';
+          if (withLines) html += '<div class="sg8knsa2-inline-ans"><span>ಉತ್ತರ:</span><div class="sg8knsa2-inline-rule"></div></div>';
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section II: One sentence (7×1=7)
-        if (p.s2.length) {
-          html += '<div class="sg8knsa2_section_head"><span>II. ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಒಂದೊಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">' + p.s2.length + ' × 1 = ' + p.s2.length + '</span></div>';
-          p.s2.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
-            if (withLines) html += makeLines(2);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // II. One sentence (7 × 1 = 7)
+        html += '<div class="sg8knsa2-sec-head"><span>II. ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಒಂದೊಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(7 × 1 = 07)</span></div>';
+        paper.sec2.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) html += makeLines(2);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section III: 3-4 sentences (5×2=10)
-        if (p.s3.length) {
-          html += '<div class="sg8knsa2_section_head"><span>III. ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">' + p.s3.length + ' × 2 = ' + (p.s3.length * 2) + '</span></div>';
-          p.s3.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
-            if (withLines) html += makeLines(4);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // III. 3-4 sentences (5 × 2 = 10)
+        html += '<div class="sg8knsa2-sec-head"><span>III. ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(5 × 2 = 10)</span></div>';
+        paper.sec3.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) html += makeLines(4);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section IV: Poet/Author intro (1×3=3)
-        if (p.s4.length) {
-          html += '<div class="sg8knsa2_section_head"><span>IV. ಈ ಕೆಳಗಿನ ಕವಿ/ಸಾಹಿತಿಯ ಜನ್ಮಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ಕುರಿತು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">' + p.s4.length + ' × 3 = ' + (p.s4.length * 3) + '</span></div>';
-          p.s4.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
-            if (withLines) html += makeLines(6);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // IV. Poet/Author Intro (1 × 3 = 3)
+        html += '<div class="sg8knsa2-sec-head"><span>IV. ಈ ಕೆಳಗಿನ ಕವಿ/ಸಾಹಿತಿಯ ಜನ್ಮ ಸ್ಥಳ, ಕಾಲ, ಕೃತಿ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳನ್ನು ಕುರಿತು ವಾಕ್ಯರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 3 = 03)</span></div>';
+        paper.sec4.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) html += makeLines(6);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section V: Expand a proverb (1×3=3, internal choice)
-        if (p.s5.length) {
-          html += '<div class="sg8knsa2_section_head"><span>V. ಈ ಕೆಳಗಿನ ಗಾದೆ ಮಾತುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಒಂದನ್ನು ಆರಿಸಿಕೊಂಡು ವಿಸ್ತರಿಸಿ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">1 × 3 = 3</span></div>';
-          p.s5.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.opt1) + '</div>';
-            html += '<span class="sg8knsa2_or_badge">ಅಥವಾ</span>';
-            html += '<div class="sg8knsa2_choice_text">' + esc(item.opt2) + '</div>';
-            if (withLines) html += makeLines(6);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // V. Expand Proverb (1 × 3 = 3, Internal Choice)
+        html += '<div class="sg8knsa2-sec-head"><span>V. ಈ ಕೆಳಗಿನ ಗಾದೆ ಮಾತುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಒಂದನ್ನು ಆರಿಸಿಕೊಂಡು ವಿಸ್ತರಿಸಿ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 3 = 03)</span></div>';
+        paper.sec5.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.opt1) + '</div>';
+          html += '<div class="sg8knsa2-or-block"><div class="sg8knsa2-or-tag">ಅಥವಾ</div><div class="sg8knsa2-q-text">' + esc(item.opt2) + '</div></div>';
+          if (withLines) html += makeLines(6);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section VI: Explain with context (2×3=6)
-        if (p.s6.length) {
-          html += '<div class="sg8knsa2_section_head"><span>VI. ಸಂದರ್ಭದೊಡನೆ ಸ್ವಾರಸ್ಯವನ್ನು ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">' + p.s6.length + ' × 3 = ' + (p.s6.length * 3) + '</span></div>';
-          p.s6.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
-            if (withLines) html += makeLines(6);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // VI. Context Explanation (2 × 3 = 6)
+        html += '<div class="sg8knsa2-sec-head"><span>VI. ಸಂದರ್ಭದೊಡನೆ ಸ್ವಾರಸ್ಯವನ್ನು ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(2 × 3 = 06)</span></div>';
+        paper.sec6.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) html += makeLines(6);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section VII: 5-6 sentences (1×3=3)
-        if (p.s7.length) {
-          html += '<div class="sg8knsa2_section_head"><span>VII. ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗೆ ಐದು ಅಥವಾ ಆರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">1 × 3 = 3</span></div>';
-          p.s7.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
-            if (withLines) html += makeLines(6);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // VII. 5-6 sentences (1 × 3 = 3)
+        html += '<div class="sg8knsa2-sec-head"><span>VII. ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗೆ ಐದು ಅಥವಾ ಆರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 3 = 03)</span></div>';
+        paper.sec7.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) html += makeLines(6);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section VIII: Passage (1×3=3)
-        if (p.s8.length) {
-          html += '<div class="sg8knsa2_section_head"><span>VIII. ಈ ಕೆಳಗಿನ ಗದ್ಯ ಭಾಗವನ್ನು ಮನಸ್ಸಿನಲ್ಲಿ ಓದಿಕೊಂಡು ಕೊಟ್ಟಿರುವ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸರಿಯಾದ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">1 × 3 = 3 (1+2)</span></div>';
-          p.s8.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_passage_box">' + esc(item.text) + '</div>';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ:</div>';
-            item.subq.forEach(function (sq, idx) {
-              html += '<div class="sg8knsa2_sub_q">' + esc(sq) + '</div>';
-              if (withLines) html += makeLines(idx === 0 ? 2 : 3);
-            });
-            html += '</div>';
-            qNum++;
+        // VIII. Unseen Passage (1 × 3 = 3)
+        html += '<div class="sg8knsa2-sec-head"><span>VIII. ಈ ಕೆಳಗಿನ ಗದ್ಯ ಭಾಗವನ್ನು ಮನಸ್ಸಿನಲ್ಲಿ ಓದಿಕೊಂಡು ಕೊಟ್ಟಿರುವ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸರಿಯಾದ ಉತ್ತರ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 3 = 03)</span></div>';
+        paper.sec8.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-passage">' + esc(item.passage) + '</div>';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ಪ್ರಶ್ನೆಗಳು:</div>';
+          item.subq.forEach(function (sq, si) {
+            html += '<div class="sg8knsa2-subq">' + esc(sq) + '</div>';
+            if (withLines) html += makeLines(si === 0 ? 2 : 4);
           });
-        }
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section IX: Complete the poem (1×4=4, internal choice)
-        if (p.s9.length) {
-          html += '<div class="sg8knsa2_section_head"><span>IX. ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಒಂದು ಪದ್ಯ ಭಾಗವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">1 × 4 = 4</span></div>';
-          p.s9.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '.</div>';
-            html += '<div class="sg8knsa2_choice_text">' + esc(item.opt1) + '</div>';
-            html += '<span class="sg8knsa2_or_badge">ಅಥವಾ</span>';
-            html += '<div class="sg8knsa2_choice_text">' + esc(item.opt2) + '</div>';
-            if (withLines) html += makeLines(6);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // IX. Complete Poem (1 × 4 = 4, Internal Choice)
+        html += '<div class="sg8knsa2-sec-head"><span>IX. ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಒಂದು ಪದ್ಯ ಭಾಗವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 4 = 04)</span></div>';
+        paper.sec9.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.opt1) + '</div>';
+          html += '<div class="sg8knsa2-or-block"><div class="sg8knsa2-or-tag">ಅಥವಾ</div><div class="sg8knsa2-q-text">' + esc(item.opt2) + '</div></div>';
+          if (withLines) html += makeLines(6);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section X: Essay writing (1×4=4, internal choice)
-        if (p.s10.length) {
-          html += '<div class="sg8knsa2_section_head"><span>X. ಈ ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಒಂದು ವಿಷಯವನ್ನು ಕುರಿತು ಪ್ರಬಂಧ ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">1 × 4 = 4</span></div>';
-          p.s10.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.opt1) + '</div>';
-            html += '<span class="sg8knsa2_or_badge">ಅಥವಾ</span>';
-            html += '<div class="sg8knsa2_choice_text">' + esc(item.opt2) + '</div>';
-            if (withLines) html += makeLines(9);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // X. Essay Writing (1 × 4 = 4, Internal Choice)
+        html += '<div class="sg8knsa2-sec-head"><span>X. ಈ ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಒಂದು ವಿಷಯವನ್ನು ಕುರಿತು ಪ್ರಬಂಧ ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 4 = 04)</span></div>';
+        paper.sec10.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.opt1) + '</div>';
+          html += '<div class="sg8knsa2-or-block"><div class="sg8knsa2-or-tag">ಅಥವಾ</div><div class="sg8knsa2-q-text">' + esc(item.opt2) + '</div></div>';
+          if (withLines) html += makeLines(9);
+          html += '</div>';
+          qNum++;
+        });
 
-        // Section XI: Letter writing (1×4=4, internal choice)
-        if (p.s11.length) {
-          html += '<div class="sg8knsa2_section_head"><span>XI. ಈ ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಒಂದು ವಿಷಯದ ಬಗ್ಗೆ ಪತ್ರವನ್ನು ಬರೆಯಿರಿ.</span><span class="sg8knsa2_sec_marks">1 × 4 = 4</span></div>';
-          p.s11.forEach(function (item) {
-            html += '<div class="sg8knsa2_q_item">';
-            html += '<div class="sg8knsa2_q_text">' + qNum + '. ' + esc(item.opt1) + '</div>';
-            html += '<span class="sg8knsa2_or_badge">ಅಥವಾ</span>';
-            html += '<div class="sg8knsa2_choice_text">' + esc(item.opt2) + '</div>';
-            if (withLines) html += makeLines(9);
-            html += '</div>';
-            qNum++;
-          });
-        }
+        // XI. Letter Writing (1 × 4 = 4, Internal Choice)
+        html += '<div class="sg8knsa2-sec-head"><span>XI. ಈ ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಒಂದು ವಿಷಯದ ಬಗ್ಗೆ ಪತ್ರವನ್ನು ಬರೆಯಿರಿ.</span><span class="sg8knsa2-sec-marks">(1 × 4 = 04)</span></div>';
+        paper.sec11.forEach(function (item) {
+          html += '<div class="sg8knsa2-q-item">';
+          html += '<div class="sg8knsa2-q-text">' + qNum + '. ' + esc(item.opt1) + '</div>';
+          html += '<div class="sg8knsa2-or-block"><div class="sg8knsa2-or-tag">ಅಥವಾ</div><div class="sg8knsa2-q-text">' + esc(item.opt2) + '</div></div>';
+          if (withLines) html += makeLines(9);
+          html += '</div>';
+          qNum++;
+        });
 
-        html += '<div class="sg8knsa2_watermark_preview">SmartGuruji</div>';
+        html += '<div class="sg8knsa2-watermark-preview">SmartGuruji</div>';
         return html;
       }
 
-      function renderAnswerKey(p) {
-        if (!document.getElementById('sg8knsa2_chk_ak').checked) {
-          return '<div class="sg8knsa2_status_bar">ಉತ್ತರ ಸೂಚಿ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ. ವೀಕ್ಷಿಸಲು ಮೇಲಿನ "ಉತ್ತರ ಸೂಚಿ ಸಕ್ರಿಯಗೊಳಿಸಿ" ಆಯ್ಕೆಯನ್ನು ಆನ್ ಮಾಡಿ.</div>';
-        }
+      function renderAnswerKey(paper) {
         var qNum = 1;
-        var html = buildHeaderHTML(p, 'ಉತ್ತರ ಸೂಚಿ (Answer Key)');
+        var html = buildHeaderHTML('ಉತ್ತರ ಸೂಚಿ (Answer Key)', paper.setNo);
 
-        function appendSec(title, arr, marksEach, labelFn) {
-          if (!arr.length) return;
-          html += '<div class="sg8knsa2_section_head"><span>' + title + '</span><span class="sg8knsa2_sec_marks">' + arr.length + ' × ' + marksEach + ' = ' + (arr.length * marksEach) + '</span></div>';
-          arr.forEach(function (item) {
-            html += '<div class="sg8knsa2_ak_item">' +
-              '<div class="sg8knsa2_ak_q">ಪ್ರ. ' + qNum + '. ' + esc(labelFn(item)) + '</div>' +
-              '<div class="sg8knsa2_ak_a">ಉತ್ತರ: ' + esc(item.ans) + '</div>' +
+        function addBlock(title, marksStr, items) {
+          html += '<div class="sg8knsa2-sec-head"><span>' + title + '</span><span class="sg8knsa2-sec-marks">(' + marksStr + ')</span></div>';
+          items.forEach(function (it) {
+            var qLabel = it.q || (it.opt1 + ' / ' + it.opt2);
+            html +=
+              '<div class="sg8knsa2-ak-card">' +
+              '<div class="sg8knsa2-ak-q">ಪ್ರ. ' + qNum + '. ' + esc(qLabel) + '</div>' +
+              '<div class="sg8knsa2-ak-a">ಉತ್ತರ: ' + esc(it.ans) + '</div>' +
               '</div>';
             qNum++;
           });
         }
 
-        appendSec('I. ಬಹು ಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳು', p.s1, 1, function (x) { return x.q; });
-        appendSec('II. ಒಂದು ವಾಕ್ಯದ ಉತ್ತರಗಳು', p.s2, 1, function (x) { return x.q; });
-        appendSec('III. ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳ ಉತ್ತರಗಳು', p.s3, 2, function (x) { return x.q; });
-        appendSec('IV. ಕವಿ/ಸಾಹಿತಿ ಪರಿಚಯ', p.s4, 3, function (x) { return x.q; });
-        appendSec('V. ಗಾದೆ ಮಾತು ವಿಸ್ತರಣೆ', p.s5, 3, function (x) { return x.opt1 + ' / ' + x.opt2; });
-        appendSec('VI. ಸಂದರ್ಭ ಸಹಿತ ಸ್ವಾರಸ್ಯ', p.s6, 3, function (x) { return x.q; });
-        appendSec('VII. ಐದು-ಆರು ವಾಕ್ಯಗಳ ಉತ್ತರ', p.s7, 3, function (x) { return x.q; });
-        appendSec('VIII. ಅಪಠಿತ ಗದ್ಯ ಭಾಗ', p.s8, 3, function (x) { return x.subq.join(' | '); });
-        appendSec('IX. ಪದ್ಯ ಭಾಗ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ', p.s9, 4, function (x) { return 'ಅನ್ವೇಷಣೆ ಪದ್ಯ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ'; });
-        appendSec('X. ಪ್ರಬಂಧ ಮೌಲ್ಯಮಾಪನ ಮಾರ್ಗದರ್ಶಿ', p.s10, 4, function (x) { return x.opt1 + ' / ' + x.opt2; });
-        appendSec('XI. ಪತ್ರಲೇಖನ ಅಂಕ ವಿಭಜನೆ', p.s11, 4, function (x) { return x.opt1 + ' / ' + x.opt2; });
+        addBlock('I. ಬಹು ಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳು', '3 × 1 = 03', paper.sec1);
+        addBlock('II. ಒಂದು ವಾಕ್ಯದ ಉತ್ತರಗಳು', '7 × 1 = 07', paper.sec2);
+        addBlock('III. ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳ ಉತ್ತರಗಳು', '5 × 2 = 10', paper.sec3);
+        addBlock('IV. ಕವಿ / ಸಾಹಿತಿ ಪರಿಚಯ', '1 × 3 = 03', paper.sec4);
+        addBlock('V. ಗಾದೆ ಮಾತು ವಿಸ್ತರಣೆ', '1 × 3 = 03', paper.sec5);
+        addBlock('VI. ಸಂದರ್ಭದೊಡನೆ ಸ್ವಾರಸ್ಯ', '2 × 3 = 06', paper.sec6);
+        addBlock('VII. ಐದು-ಆರು ವಾಕ್ಯಗಳ ಉತ್ತರ', '1 × 3 = 03', paper.sec7);
+        addBlock('VIII. ಅಪಠಿತ ಗದ್ಯ ಭಾಗ', '1 × 3 = 03', paper.sec8);
+        addBlock('IX. ಪದ್ಯ ಭಾಗ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ', '1 × 4 = 04', paper.sec9);
+        addBlock('X. ಪ್ರಬಂಧ ಬರವಣಿಗೆ', '1 × 4 = 04', paper.sec10);
+        addBlock('XI. ಪತ್ರಲೇಖನ', '1 × 4 = 04', paper.sec11);
 
-        html += '<div class="sg8knsa2_watermark_preview">SmartGuruji</div>';
+        html += '<div class="sg8knsa2-watermark-preview">SmartGuruji</div>';
         return html;
       }
 
-      function renderBlueprint(p) {
-        var totals = computeTotals(p);
-        var entries = [];
-        p.s1.forEach(function (x) { entries.push({ item: x, m: 1 }); });
-        p.s2.forEach(function (x) { entries.push({ item: x, m: 1 }); });
-        p.s3.forEach(function (x) { entries.push({ item: x, m: 2 }); });
-        p.s4.forEach(function (x) { entries.push({ item: x, m: 3 }); });
-        p.s5.forEach(function (x) { entries.push({ item: x, m: 3 }); });
-        p.s6.forEach(function (x) { entries.push({ item: x, m: 3 }); });
-        p.s7.forEach(function (x) { entries.push({ item: x, m: 3 }); });
-        p.s8.forEach(function (x) { entries.push({ item: x, m: 3 }); });
-        p.s9.forEach(function (x) { entries.push({ item: x, m: 4 }); });
-        p.s10.forEach(function (x) { entries.push({ item: x, m: 4 }); });
-        p.s11.forEach(function (x) { entries.push({ item: x, m: 4 }); });
-
-        function groupBy(keyFn) {
-          var map = {};
-          entries.forEach(function (e) {
-            var k = keyFn(e);
-            if (!map[k]) map[k] = { q: 0, m: 0, m1: 0, m2: 0, m3: 0, m4: 0 };
-            map[k].q += 1;
-            map[k].m += e.m;
-            if (e.m === 1) map[k].m1 += 1;
-            else if (e.m === 2) map[k].m2 += 1;
-            else if (e.m === 3) map[k].m3 += 1;
-            else if (e.m === 4) map[k].m4 += 1;
-          });
-          return map;
-        }
-
-        var html = buildHeaderHTML(p, 'ಘಟಕವಾರು ಅಂಕ ಹಂಚಿಕೆ — ಬ್ಲೂಪ್ರಿಂಟ್');
+      function renderBlueprint(paper) {
+        var html = buildHeaderHTML('ನೀಲನಕ್ಷೆ ಮತ್ತು ಘಟಕವಾರು ಅಂಕ ಹಂಚಿಕೆ (Blueprint)', paper.setNo);
 
         // 1. Section-wise & Marks-wise Table
-        html += '<div class="sg8knsa2_bp_title">1. ವಿಭಾಗವಾರು ಮತ್ತು ಅಂಕವಾರು ವಿನ್ಯಾಸ (Section-wise &amp; Marks-wise)</div>';
-        html += '<div class="sg8knsa2_table_wrap"><table class="sg8knsa2_table"><thead><tr>' +
-          '<th>ವಿಭಾಗ</th><th>ಪ್ರಶ್ನೆಯ ವಿಧ</th><th>ಪ್ರಶ್ನೆಗಳು</th><th>ಪ್ರತಿ ಅಂಕ</th><th>ಒಟ್ಟು ಅಂಕಗಳು</th>' +
-          '</tr></thead><tbody>';
-        var secRows = [
-          ['I', 'ಬಹು ಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳು (MCQ)', p.s1.length, 1],
-          ['II', 'ಒಂದು ವಾಕ್ಯದ ಉತ್ತರಗಳು', p.s2.length, 1],
-          ['III', 'ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳ ಉತ್ತರಗಳು', p.s3.length, 2],
-          ['IV', 'ಕವಿ / ಸಾಹಿತಿ ಪರಿಚಯ', p.s4.length, 3],
-          ['V', 'ಗಾದೆ ಮಾತು ವಿಸ್ತರಣೆ (ಆಂತರಿಕ ಆಯ್ಕೆ)', p.s5.length, 3],
-          ['VI', 'ಸಂದರ್ಭ ಸಹಿತ ಸ್ವಾರಸ್ಯ', p.s6.length, 3],
-          ['VII', 'ಐದು-ಆರು ವಾಕ್ಯಗಳ ಉತ್ತರ', p.s7.length, 3],
-          ['VIII', 'ಅಪಠಿತ ಗದ್ಯ ಭಾಗ', p.s8.length, 3],
-          ['IX', 'ಪದ್ಯ ಭಾಗ ಪೂರ್ಣಗೊಳಿಸಿ (ಆಂತರಿಕ ಆಯ್ಕೆ)', p.s9.length, 4],
-          ['X', 'ಪ್ರಬಂಧ ಬರವಣಿಗೆ (ಆಂತರಿಕ ಆಯ್ಕೆ)', p.s10.length, 4],
-          ['XI', 'ಪತ್ರಲೇಖನ (ಆಂತರಿಕ ಆಯ್ಕೆ)', p.s11.length, 4]
-        ];
-        secRows.forEach(function (r) {
-          if (r[2] > 0) {
-            html += '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td><td>' + r[3] + '</td><td>' + (r[2] * r[3]) + '</td></tr>';
-          }
-        });
-        html += '<tr class="sg8knsa2_total_row"><td colspan="2">ಸಮಗ್ರ ಒಟ್ಟು</td><td>' + totals.totalQ + '</td><td>-</td><td>' + totals.totalM + '</td></tr>';
-        html += '</tbody></table></div>';
+        html += '<div class="sg8knsa2-bp-heading">1. ವಿಭಾಗವಾರು ಮತ್ತು ಅಂಕವಾರು ವಿವರ (Section-wise &amp; Marks-wise)</div>';
+        html += '<div class="sg8knsa2-table-wrap"><table class="sg8knsa2-table"><thead><tr>' +
+          '<th>ವಿಭಾಗ</th><th>ಪ್ರಶ್ನೆಯ ವಿಧ</th><th>ಪ್ರಶ್ನೆ ಸಂಖ್ಯೆ</th><th>ಪ್ರಶ್ನೆಗಳು × ಅಂಕ</th><th>ಒಟ್ಟು ಅಂಕಗಳು</th>' +
+          '</tr></thead><tbody>' +
+          '<tr><td>I</td><td>ಬಹು ಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳು (MCQ)</td><td>1 – 3</td><td>3 × 1</td><td>3</td></tr>' +
+          '<tr><td>II</td><td>ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ</td><td>4 – 10</td><td>7 × 1</td><td>7</td></tr>' +
+          '<tr><td>III</td><td>ಮೂರು-ನಾಲ್ಕು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ</td><td>11 – 15</td><td>5 × 2</td><td>10</td></tr>' +
+          '<tr><td>IV</td><td>ಕವಿ / ಸಾಹಿತಿ ಪರಿಚಯ</td><td>16</td><td>1 × 3</td><td>3</td></tr>' +
+          '<tr><td>V</td><td>ಗಾದೆ ಮಾತು ವಿಸ್ತರಿಸಿ (ಆಂತರಿಕ ಆಯ್ಕೆ)</td><td>17</td><td>1 × 3</td><td>3</td></tr>' +
+          '<tr><td>VI</td><td>ಸಂದರ್ಭದೊಡನೆ ಸ್ವಾರಸ್ಯ ವಿವರಿಸಿ</td><td>18 – 19</td><td>2 × 3</td><td>6</td></tr>' +
+          '<tr><td>VII</td><td>ಐದು-ಆರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ</td><td>20</td><td>1 × 3</td><td>3</td></tr>' +
+          '<tr><td>VIII</td><td>ಅಪಠಿತ ಗದ್ಯ ಭಾಗ ಓದಿ ಉತ್ತರಿಸಿ</td><td>21</td><td>1 × 3 (1+2)</td><td>3</td></tr>' +
+          '<tr><td>IX</td><td>ಪದ್ಯ ಭಾಗ ಪೂರ್ಣಗೊಳಿಸಿ (ಆಂತರಿಕ ಆಯ್ಕೆ)</td><td>22</td><td>1 × 4</td><td>4</td></tr>' +
+          '<tr><td>X</td><td>ಪ್ರಬಂಧ ಬರೆಯಿರಿ (ಆಂತರಿಕ ಆಯ್ಕೆ)</td><td>23</td><td>1 × 4</td><td>4</td></tr>' +
+          '<tr><td>XI</td><td>ಪತ್ರಲೇಖನ (ಆಂತರಿಕ ಆಯ್ಕೆ)</td><td>24</td><td>1 × 4</td><td>4</td></tr>' +
+          '<tr class="sg8knsa2-total"><td colspan="2">ಒಟ್ಟು (TOTAL)</td><td>1 – 24</td><td>24 ಪ್ರಶ್ನೆಗಳು</td><td>50</td></tr>' +
+          '</tbody></table></div>';
 
-        // 2. Content Category-wise Table
-        var catMap = groupBy(function (e) { return e.item.cat; });
-        var catOrder = ['ಗದ್ಯಭಾಗ', 'ಪದ್ಯಭಾಗ', 'ಪೂರಕ ಓದು', 'ಅಪಠಿತ ಗದ್ಯ', 'ವ್ಯಾಕರಣಾಂಶಗಳು'];
-        html += '<div class="sg8knsa2_bp_title">2. ವಿಷಯ ವಿಭಾಗವಾರು ಅಂಕ ಹಂಚಿಕೆ (Content Category-wise)</div>';
-        html += '<div class="sg8knsa2_table_wrap"><table class="sg8knsa2_table"><thead><tr>' +
-          '<th>ವಿಷಯ ವಿಭಾಗ</th><th>1 ಅಂಕ</th><th>2 ಅಂಕ</th><th>3 ಅಂಕ</th><th>4 ಅಂಕ</th><th>ಒಟ್ಟು ಪ್ರಶ್ನೆ</th><th>ಒಟ್ಟು ಅಂಕ</th>' +
-          '</tr></thead><tbody>';
-        var s1c = 0, s2c = 0, s3c = 0, s4c = 0;
-        catOrder.forEach(function (c) {
-          var rec = catMap[c] || { q: 0, m: 0, m1: 0, m2: 0, m3: 0, m4: 0 };
-          s1c += rec.m1; s2c += rec.m2; s3c += rec.m3; s4c += rec.m4;
-          html += '<tr><td>' + c + '</td><td>' + rec.m1 + '</td><td>' + rec.m2 + '</td><td>' + rec.m3 + '</td><td>' + rec.m4 + '</td><td>' + rec.q + '</td><td>' + rec.m + '</td></tr>';
-        });
-        html += '<tr class="sg8knsa2_total_row"><td>ಸಮಗ್ರ ಒಟ್ಟು</td><td>' + s1c + '</td><td>' + s2c + '</td><td>' + s3c + '</td><td>' + s4c + '</td><td>' + totals.totalQ + '</td><td>' + totals.totalM + '</td></tr>';
-        html += '</tbody></table></div>';
+        // 2. Content Area-wise Summary
+        html += '<div class="sg8knsa2-bp-heading">2. ವಿಷಯ ಕ್ಷೇತ್ರವಾರು ಅಂಕ ಹಂಚಿಕೆ (Content Area-wise Weightage)</div>';
+        html += '<div class="sg8knsa2-table-wrap"><table class="sg8knsa2-table"><thead><tr>' +
+          '<th>ವಿಷಯ ವಿಭಾಗ</th><th>1 ಅಂಕ</th><th>2 ಅಂಕ</th><th>3 ಅಂಕ</th><th>4 ಅಂಕ</th><th>ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು</th><th>ಒಟ್ಟು ಅಂಕಗಳು</th>' +
+          '</tr></thead><tbody>' +
+          '<tr><td>ಗದ್ಯಭಾಗ</td><td>3</td><td>3</td><td>2</td><td>0</td><td>8</td><td>15</td></tr>' +
+          '<tr><td>ಪದ್ಯಭಾಗ</td><td>3</td><td>1</td><td>2</td><td>1</td><td>7</td><td>15</td></tr>' +
+          '<tr><td>ಪೂರಕ ಓದು</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2</td><td>3</td></tr>' +
+          '<tr><td>ಅಪಠಿತ ಗದ್ಯ</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>ವ್ಯಾಕರಣಾಂಶಗಳು</td><td>3</td><td>0</td><td>1</td><td>2</td><td>6</td><td>14</td></tr>' +
+          '<tr class="sg8knsa2-total"><td>ಸಮಗ್ರ ಒಟ್ಟು</td><td>10</td><td>5</td><td>6</td><td>3</td><td>24</td><td>50</td></tr>' +
+          '</tbody></table></div>';
 
-        // 3. Chapterwise Weightage Table (Exact Transcription of Official Chart)
-        var chMap = groupBy(function (e) { return e.item.ch; });
-        var officialChapters = [
-          'ಬುದ್ಧನ ಸಲಹೆ', 'ಕನಸು ಮತ್ತು ಸಂದೇಶ', 'ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ', 'ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ',
-          'ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ', 'ಪರಿವರ್ತನೆ', 'ಒಂದು ಮರದ ಬೆಲೆ', 'ಎಮ್ಮ ಮನೆಯಂಗಳದಿ',
-          'ಅನ್ವೇಷಣೆ', 'ಹಾರಿದ ಹಕ್ಕಿಗಳು', 'ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ', 'ನನ್ನ ಹಾಗೆಯೆ',
-          'ತೂಗಿತೂಗಿ ಮರಗಳೇ', 'ಮಳೆ ಬರಲಿ', 'ಹಕ್ಕಿಗಳು', 'ಗೌರವಿಸು ಜೀವನವ',
-          'ಒಗಟು', 'ವಚನಗಳು', 'ಸರ್. ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ', 'ಅಪಠಿತ ಗದ್ಯ',
-          'ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು', 'ಗಾದೆ', 'ಪ್ರಬಂಧ', 'ಪತ್ರಲೇಖನ'
-        ];
-        html += '<div class="sg8knsa2_bp_title">3. ಘಟಕವಾರು ಅಂಕ ಹಂಚಿಕೆ (Chapterwise Weightage — 2026)</div>';
-        html += '<div class="sg8knsa2_table_wrap"><table class="sg8knsa2_table"><thead><tr>' +
-          '<th>ಕ್ರ.ಸಂ.</th><th>ಘಟಕಗಳ ಹೆಸರು</th><th>1 ಅಂಕ</th><th>2 ಅಂಕ</th><th>3 ಅಂಕ</th><th>4 ಅಂಕ</th><th>ಒಟ್ಟು ಪ್ರಶ್ನೆ</th><th>ಒಟ್ಟು ಅಂಕ</th>' +
-          '</tr></thead><tbody>';
-        officialChapters.forEach(function (ch, i) {
-          var rec = chMap[ch] || { q: 0, m: 0, m1: 0, m2: 0, m3: 0, m4: 0 };
-          html += '<tr><td>' + (i + 1) + '</td><td>' + esc(ch) + '</td><td>' + (rec.m1 || '') + '</td><td>' + (rec.m2 || '') + '</td><td>' + (rec.m3 || '') + '</td><td>' + (rec.m4 || '') + '</td><td>' + rec.q + '</td><td>' + rec.m + '</td></tr>';
-        });
-        html += '<tr class="sg8knsa2_total_row"><td colspan="2">ಸಮಗ್ರ ಒಟ್ಟು</td><td>' + s1c + '</td><td>' + s2c + '</td><td>' + s3c + '</td><td>' + s4c + '</td><td>' + totals.totalQ + '</td><td>' + totals.totalM + '</td></tr>';
-        html += '</tbody></table></div>';
+        // 3. Official Chapterwise Weightage Chart (Transcribed from uploaded 2026 Weightage Image)
+        html += '<div class="sg8knsa2-bp-heading">3. ಘಟಕವಾರು ಅಂಕ ಹಂಚಿಕೆ (Official Chapterwise Weightage — 2026)</div>';
+        html += '<div class="sg8knsa2-table-wrap"><table class="sg8knsa2-table"><thead><tr>' +
+          '<th>ಕ್ರ.ಸಂ</th><th>ಘಟಕಗಳ ಹೆಸರು</th><th>1 ಅಂಕ</th><th>2 ಅಂಕ</th><th>3 ಅಂಕ</th><th>4 ಅಂಕ</th><th>ಒಟ್ಟು ಪ್ರಶ್ನೆ</th><th>ಒಟ್ಟು ಅಂಕ</th>' +
+          '</tr></thead><tbody>' +
+          '<tr><td>01</td><td>ಬುದ್ಧನ ಸಲಹೆ (ಗದ್ಯ)</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>02</td><td>ಕನಸು ಮತ್ತು ಸಂದೇಶ (ಗದ್ಯ)</td><td>-</td><td>1</td><td>-</td><td>-</td><td>1</td><td>2</td></tr>' +
+          '<tr><td>03</td><td>ಗಾಂಧೀಜಿಯ ಬಾಲ್ಯ (ಗದ್ಯ)</td><td>-</td><td>1</td><td>-</td><td>-</td><td>1</td><td>2</td></tr>' +
+          '<tr><td>04</td><td>ಸುಕ್ರಿ ಬೊಮ್ಮಗೌಡ (ಗದ್ಯ)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>05</td><td>ಏನಾದರೂ ಮಾಡಿ ದೂರಬೇಡಿ (ಗದ್ಯ)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>06</td><td>ಪರಿವರ್ತನೆ (ಗದ್ಯ)</td><td>-</td><td>1</td><td>-</td><td>-</td><td>1</td><td>2</td></tr>' +
+          '<tr><td>07</td><td>ಒಂದು ಮರದ ಬೆಲೆ (ಗದ್ಯ)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>08</td><td>ಎಮ್ಮ ಮನೆಯಂಗಳದಿ (ಗದ್ಯ)</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>09</td><td>ಅನ್ವೇಷಣೆ (ಪದ್ಯ)</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td><td>4</td></tr>' +
+          '<tr><td>10</td><td>ಹಾರಿದ ಹಕ್ಕಿಗಳು (ಪದ್ಯ)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>11</td><td>ಜ್ಯೋತಿಯೇ ಆಗು ಜಗಕ್ಕೆಲ್ಲಾ (ಪದ್ಯ)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>12</td><td>ನನ್ನ ಹಾಗೆಯೆ (ಪದ್ಯ)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>13</td><td>ತೂಗಿತೂಗಿ ಮರಗಳೇ (ಪದ್ಯ)</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>14</td><td>ಮಳೆ ಬರಲಿ (ಪದ್ಯ)</td><td>-</td><td>1</td><td>-</td><td>-</td><td>1</td><td>2</td></tr>' +
+          '<tr><td>15</td><td>ಹಕ್ಕಿಗಳು (ಪದ್ಯ)</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>16</td><td>ಒಗಟು (ಪೂರಕ ಓದು)</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>' +
+          '<tr><td>17</td><td>ವಚನಗಳು (ಪೂರಕ ಓದು)</td><td>-</td><td>1</td><td>-</td><td>-</td><td>1</td><td>2</td></tr>' +
+          '<tr><td>18</td><td>ಅಪಠಿತ ಗದ್ಯ</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>19</td><td>ವಸ್ತುನಿಷ್ಠ ಪ್ರಶ್ನೆಗಳು (ವ್ಯಾಕರಣ)</td><td>3</td><td>-</td><td>-</td><td>-</td><td>3</td><td>3</td></tr>' +
+          '<tr><td>20</td><td>ಗಾದೆ (ವ್ಯಾಕರಣ)</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>3</td></tr>' +
+          '<tr><td>21</td><td>ಪ್ರಬಂಧ (ವ್ಯಾಕರಣ)</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td><td>4</td></tr>' +
+          '<tr><td>22</td><td>ಪತ್ರಲೇಖನ (ವ್ಯಾಕರಣ)</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td><td>4</td></tr>' +
+          '<tr class="sg8knsa2-total"><td colspan="2">ಸಮಗ್ರ ಒಟ್ಟು</td><td>10</td><td>5</td><td>6</td><td>3</td><td>24</td><td>50</td></tr>' +
+          '</tbody></table></div>';
 
-        html += '<div class="sg8knsa2_watermark_preview">SmartGuruji</div>';
+        html += '<div class="sg8knsa2-watermark-preview">SmartGuruji</div>';
         return html;
       }
 
       function render() {
-        var p = state.sets[state.activeSetIdx];
-        if (!p) return;
-        var totals = computeTotals(p);
-        document.getElementById('sg8knsa2_status').textContent =
-          'ಪರಿಶೀಲನೆ ಯಶಸ್ವಿ: ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು = ' + totals.totalQ + ' | ಒಟ್ಟು ಅಂಕಗಳು = ' + totals.totalM + ' | ಸಮಯ: ' + p.time + ' | ಸೆಟ್: ' + (state.activeSetIdx + 1) + '/' + state.sets.length;
+        var paper = state.sets[state.activeSetIdx];
+        if (!paper) return;
 
-        var out = document.getElementById('sg8knsa2_paper_output');
-        if (state.view === 'qp') out.innerHTML = renderQuestionPaper(p, false);
-        else if (state.view === 'qca') out.innerHTML = renderQuestionPaper(p, true);
-        else if (state.view === 'ak') out.innerHTML = renderAnswerKey(p);
-        else out.innerHTML = renderBlueprint(p);
+        var val = validatePaper(paper);
+        var statusEl = document.getElementById('sg8knsa2-status');
+        statusEl.innerHTML =
+          '<span>ಪರಿಶೀಲನೆ: ' + (val.valid ? 'ಅಧಿಕೃತ ನೀಲನಕ್ಷೆಗೆ 100% ಹೊಂದಿಕೆಯಾಗಿದೆ' : 'ಪರಿಶೀಲನೆ ಅಗತ್ಯ') + '</span>' +
+          '<span>ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು: ' + val.qCount + ' / 24 • ಒಟ್ಟು ಅಂಕಗಳು: ' + val.totalMarks + ' / 50</span>';
+
+        var akTab = document.getElementById('sg8knsa2-tab-ak');
+        akTab.style.display = state.enableAK ? '' : 'none';
+        if (!state.enableAK && state.view === 'ak') {
+          state.view = 'qp';
+          syncTabUI();
+        }
+
+        var out = document.getElementById('sg8knsa2-output');
+        if (state.view === 'qp') {
+          out.innerHTML = renderQuestionPaper(paper, false);
+        } else if (state.view === 'qca') {
+          out.innerHTML = renderQuestionPaper(paper, true);
+        } else if (state.view === 'ak') {
+          out.innerHTML = renderAnswerKey(paper);
+        } else {
+          out.innerHTML = renderBlueprint(paper);
+        }
+      }
+
+      function syncTabUI() {
+        document.querySelectorAll('#sg8knsa2-root .sg8knsa2-tab').forEach(function (t) {
+          t.classList.toggle('sg8knsa2-active', t.getAttribute('data-view') === state.view);
+        });
       }
 
       /* =====================================================================
          TEACHER QUESTION EDITOR
          ===================================================================== */
       function openEditor() {
-        var p = state.sets[state.activeSetIdx];
-        if (!p) return;
-        var box = document.getElementById('sg8knsa2_editor');
-        var list = document.getElementById('sg8knsa2_editor_list');
+        var paper = state.sets[state.activeSetIdx];
+        var box = document.getElementById('sg8knsa2-editor');
+        var list = document.getElementById('sg8knsa2-editor-list');
         var html = '';
         var qNum = 1;
 
-        function addEditFields(secKey, arr, isChoice) {
+        function addEditGroup(secKey, arr) {
           arr.forEach(function (item, idx) {
-            var val = isChoice ? (item.opt1 + ' || ' + item.opt2) : (item.q || item.text);
-            html += '<div class="sg8knsa2_editor_item">' +
-              '<label>ಪ್ರಶ್ನೆ ' + qNum + ' (' + esc(item.ch) + ')</label>' +
-              '<textarea data-sec="' + secKey + '" data-idx="' + idx + '" data-choice="' + (isChoice ? '1' : '0') + '">' + esc(val) + '</textarea>' +
+            var val = item.q ? item.q : (item.opt1 + ' || ' + item.opt2);
+            html +=
+              '<div class="sg8knsa2-editor-row">' +
+              '<label>ಪ್ರಶ್ನೆ ' + qNum + ' (' + esc(item.ch || '') + ')</label>' +
+              '<textarea data-sec="' + secKey + '" data-idx="' + idx + '">' + esc(val) + '</textarea>' +
               '</div>';
             qNum++;
           });
         }
 
-        addEditFields('s1', p.s1, false);
-        addEditFields('s2', p.s2, false);
-        addEditFields('s3', p.s3, false);
-        addEditFields('s4', p.s4, false);
-        addEditFields('s5', p.s5, true);
-        addEditFields('s6', p.s6, false);
-        addEditFields('s7', p.s7, false);
-        addEditFields('s9', p.s9, true);
-        addEditFields('s10', p.s10, true);
-        addEditFields('s11', p.s11, true);
+        addEditGroup('sec1', paper.sec1);
+        addEditGroup('sec2', paper.sec2);
+        addEditGroup('sec3', paper.sec3);
+        addEditGroup('sec4', paper.sec4);
+        addEditGroup('sec5', paper.sec5);
+        addEditGroup('sec6', paper.sec6);
+        addEditGroup('sec7', paper.sec7);
+        addEditGroup('sec8', paper.sec8);
+        addEditGroup('sec9', paper.sec9);
+        addEditGroup('sec10', paper.sec10);
+        addEditGroup('sec11', paper.sec11);
 
         list.innerHTML = html;
-        box.classList.add('sg8knsa2_open');
+        box.classList.add('sg8knsa2-open');
         box.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
 
-      function saveEditor() {
-        var p = state.sets[state.activeSetIdx];
-        var areas = document.querySelectorAll('#sg8knsa2_editor_list textarea');
+      function saveEditorChanges() {
+        var paper = state.sets[state.activeSetIdx];
+        var areas = document.querySelectorAll('#sg8knsa2-editor-list textarea');
         areas.forEach(function (ta) {
           var sec = ta.getAttribute('data-sec');
           var idx = parseInt(ta.getAttribute('data-idx'), 10);
-          var isChoice = ta.getAttribute('data-choice') === '1';
-          var val = ta.value.trim();
-          if (isChoice) {
-            var parts = val.split('||');
-            p[sec][idx].opt1 = (parts[0] || '').trim();
-            if (parts[1]) p[sec][idx].opt2 = parts[1].trim();
-          } else {
-            p[sec][idx].q = val;
+          var text = ta.value.trim();
+          var target = paper[sec][idx];
+          if (target.opt1 !== undefined && text.indexOf('||') !== -1) {
+            var parts = text.split('||');
+            target.opt1 = parts[0].trim();
+            target.opt2 = (parts[1] || '').trim();
+          } else if (target.q !== undefined) {
+            target.q = text;
           }
         });
-        document.getElementById('sg8knsa2_mode').value = 'ಸಂಪಾದಿಸಿದ';
-        document.getElementById('sg8knsa2_editor').classList.remove('sg8knsa2_open');
+        document.getElementById('sg8knsa2-mode').value = 'edited';
+        document.getElementById('sg8knsa2-editor').classList.remove('sg8knsa2-open');
         render();
       }
 
@@ -1861,61 +1802,65 @@
          No page border, minimum 5mm margins, SmartGuruji corner watermark
          ===================================================================== */
       function buildStandalonePrintHTML() {
-        var paperContent = document.getElementById('sg8knsa2_paper_output').innerHTML;
+        var content = document.getElementById('sg8knsa2-output').innerHTML;
         return '<!DOCTYPE html><html lang="kn"><head><meta charset="UTF-8"/>' +
           '<meta name="viewport" content="width=device-width, initial-scale=1.0"/>' +
-          '<title>8th SL Kannada SA-2 Question Paper - SmartGuruji</title>' +
+          '<title>8ನೇ ತರಗತಿ ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ SA-2 - SmartGuruji</title>' +
           '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700;800&display=swap" rel="stylesheet"/>' +
           '<style>' +
           '@page { size: A4 portrait; margin: 5mm; }' +
           '* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }' +
-          'html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; font-family: "Noto Sans Kannada", sans-serif; font-size: 10pt; line-height: 1.33; }' +
-          '.sg8_print_sheet { border: none; padding: 0 0 6mm 0; position: relative; }' +
-          '.sg8knsa2_paper_header { text-align: center; border-bottom: 1.4pt solid #000000; padding-bottom: 5px; margin-bottom: 7px; }' +
-          '.sg8knsa2_logo_row { display: flex; align-items: center; justify-content: center; gap: 10px; }' +
-          '.sg8knsa2_logo_svg { width: 34px; height: 34px; }' +
-          '.sg8knsa2_board_title { font-size: 12pt; font-weight: 800; margin: 0 0 2px 0; }' +
-          '.sg8knsa2_school_title { font-size: 10.8pt; font-weight: 700; margin: 0 0 4px 0; }' +
-          '.sg8knsa2_meta_grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px 8px; text-align: left; font-size: 9.5pt; font-weight: 700; border-top: 0.6pt dashed #333333; padding-top: 4px; }' +
-          '.sg8knsa2_student_box { display: grid; grid-template-columns: 2fr 1.2fr 1fr; gap: 6px; margin-top: 5px; padding: 4px 7px; border: 0.7pt solid #000000; font-size: 9.2pt; font-weight: 600; text-align: left; }' +
-          '.sg8knsa2_instructions { font-size: 9pt; padding: 4px 6px; margin-bottom: 6px; background: #f8fafc; }' +
-          '.sg8knsa2_section_head { display: flex; justify-content: space-between; align-items: baseline; background: #f3f4f6; padding: 3px 7px; border-left: 2.8pt solid #000000; margin: 7px 0 4px 0; font-size: 9.8pt; font-weight: 800; break-after: avoid; page-break-after: avoid; }' +
-          '.sg8knsa2_sec_marks { white-space: nowrap; font-size: 9.5pt; }' +
-          '.sg8knsa2_q_item { margin-bottom: 5px; break-inside: avoid; page-break-inside: avoid; }' +
-          '.sg8knsa2_q_text { font-size: 9.8pt; font-weight: 600; margin: 0 0 2px 0; }' +
-          '.sg8knsa2_options_grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; padding-left: 14px; font-size: 9.5pt; }' +
-          '.sg8knsa2_or_badge { display: block; text-align: center; font-weight: 800; font-size: 9.2pt; margin: 2px 0; }' +
-          '.sg8knsa2_choice_text { padding-left: 14px; font-size: 9.6pt; font-weight: 600; white-space: pre-line; }' +
-          '.sg8knsa2_passage_box { border-left: 2pt solid #333333; padding: 4px 8px; margin: 3px 0 4px 10px; font-size: 9.4pt; background: #f9fafb; text-align: justify; }' +
-          '.sg8knsa2_sub_q { padding-left: 14px; margin-top: 2px; font-size: 9.5pt; font-weight: 600; }' +
-          '.sg8knsa2_lines_wrap { margin: 2px 0 3px 14px; }' +
-          '.sg8knsa2_ans_line { height: 8.5mm; border-bottom: 0.6pt dotted #222222; width: 100%; }' +
-          '.sg8knsa2_ans_inline { display: flex; align-items: flex-end; gap: 6px; margin: 2px 0 3px 14px; font-size: 9.5pt; font-weight: 600; }' +
-          '.sg8knsa2_ans_inline_rule { flex: 1; border-bottom: 0.6pt dotted #222222; height: 6mm; }' +
-          '.sg8knsa2_ak_item { padding: 4px 7px; margin-bottom: 4px; border-left: 2.2pt solid #000000; background: #f9fafb; break-inside: avoid; page-break-inside: avoid; }' +
-          '.sg8knsa2_ak_q { font-weight: 700; margin-bottom: 2px; }' +
-          '.sg8knsa2_ak_a { font-weight: 600; white-space: pre-line; }' +
-          '.sg8knsa2_bp_title { font-size: 10.2pt; font-weight: 800; margin: 8px 0 4px 0; break-after: avoid; }' +
-          '.sg8knsa2_table_wrap { margin-bottom: 8px; }' +
-          '.sg8knsa2_table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }' +
-          '.sg8knsa2_table th, .sg8knsa2_table td { border: 0.6pt solid #000000; padding: 3px 5px; text-align: left; }' +
-          '.sg8knsa2_table th { background: #e5e7eb; color: #000000; font-weight: 700; }' +
-          '.sg8knsa2_table tr.sg8knsa2_total_row td { background: #f3f4f6; font-weight: 800; }' +
-          '.sg8knsa2_watermark_preview { display: none; }' +
-          '.sg8_fixed_watermark { position: fixed; bottom: 1.5mm; right: 3mm; font-size: 8.5pt; font-weight: 700; color: #666666; letter-spacing: 0.4px; }' +
+          'html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; font-family: "Noto Sans Kannada", sans-serif; font-size: 9.8pt; line-height: 1.32; }' +
+          '.sg_print_sheet { border: none; padding: 0 0 6mm 0; }' +
+          '.sg8knsa2-paper-top { text-align: center; border-bottom: 1.4pt solid #000000; padding-bottom: 5px; margin-bottom: 7px; }' +
+          '.sg8knsa2-logo-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 3px; }' +
+          '.sg8knsa2-logo-svg { width: 34px; height: 34px; }' +
+          '.sg8knsa2-board-title { font-size: 11.5pt; font-weight: 800; margin: 0; }' +
+          '.sg8knsa2-school-name { font-size: 10.5pt; font-weight: 700; margin: 2px 0 4px 0; }' +
+          '.sg8knsa2-meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px 8px; text-align: left; font-size: 9.2pt; font-weight: 600; border-top: 0.6pt dashed #333333; padding-top: 4px; }' +
+          '.sg8knsa2-student-strip { display: grid; grid-template-columns: 2fr 1.2fr 1fr; gap: 6px; margin-top: 5px; padding: 4px 7px; border: 0.7pt solid #000000; font-size: 9.2pt; font-weight: 600; text-align: left; }' +
+          '.sg8knsa2-instructions { font-size: 8.8pt; padding: 4px 6px; margin-bottom: 6px; background: #f8fafc; }' +
+          '.sg8knsa2-sec-head { display: flex; justify-content: space-between; align-items: baseline; background: #f3f4f6; padding: 3px 7px; border-left: 2.6pt solid #000000; margin: 7px 0 5px 0; font-size: 9.8pt; font-weight: 800; break-after: avoid; page-break-after: avoid; }' +
+          '.sg8knsa2-sec-marks { white-space: nowrap; font-size: 9.2pt; }' +
+          '.sg8knsa2-q-item { margin-bottom: 5px; break-inside: avoid; page-break-inside: avoid; }' +
+          '.sg8knsa2-q-text { font-size: 9.8pt; font-weight: 600; margin: 0 0 2px 0; white-space: pre-line; }' +
+          '.sg8knsa2-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; padding-left: 14px; font-size: 9.4pt; }' +
+          '.sg8knsa2-passage { border-left: 2pt solid #333333; padding: 4px 8px; margin: 3px 0 4px 12px; font-size: 9.3pt; text-align: justify; background: #f9fafb; }' +
+          '.sg8knsa2-subq { padding-left: 14px; margin-top: 2px; font-size: 9.4pt; font-weight: 600; }' +
+          '.sg8knsa2-or-block { padding-left: 14px; }' +
+          '.sg8knsa2-or-tag { font-weight: 800; margin: 2px 0; text-align: center; max-width: 180px; }' +
+          '.sg8knsa2-lines { margin: 2px 0 3px 14px; }' +
+          '.sg8knsa2-line { height: 8.5mm; border-bottom: 0.6pt dotted #222222; width: 100%; }' +
+          '.sg8knsa2-inline-ans { display: flex; align-items: flex-end; gap: 6px; margin: 2px 0 3px 14px; font-size: 9.3pt; font-weight: 600; }' +
+          '.sg8knsa2-inline-rule { flex: 1; border-bottom: 0.6pt dotted #222222; height: 5.8mm; }' +
+          '.sg8knsa2-ak-card { padding: 4px 7px; margin-bottom: 4px; border-left: 2.2pt solid #000000; background: #f9fafb; break-inside: avoid; page-break-inside: avoid; }' +
+          '.sg8knsa2-ak-q { font-weight: 700; margin-bottom: 2px; }' +
+          '.sg8knsa2-ak-a { font-weight: 600; white-space: pre-line; }' +
+          '.sg8knsa2-bp-heading { font-size: 10.2pt; font-weight: 800; margin: 8px 0 4px 0; break-after: avoid; }' +
+          '.sg8knsa2-table-wrap { margin-bottom: 8px; }' +
+          '.sg8knsa2-table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }' +
+          '.sg8knsa2-table th, .sg8knsa2-table td { border: 0.6pt solid #000000; padding: 3px 5px; text-align: left; }' +
+          '.sg8knsa2-table th { background: #e5e7eb; color: #000000; font-weight: 700; }' +
+          '.sg8knsa2-table tr.sg8knsa2-total td { background: #f3f4f6; font-weight: 800; }' +
+          '.sg8knsa2-watermark-preview { display: none; }' +
+          '.sg8knsa2-fixed-wm { position: fixed; bottom: 1.5mm; right: 3mm; font-size: 8.5pt; font-weight: 700; color: #666666; letter-spacing: 0.4px; }' +
           '</style></head><body>' +
-          '<div class="sg8_print_sheet">' + paperContent + '</div>' +
-          '<div class="sg8_fixed_watermark">SmartGuruji</div>' +
+          '<div class="sg_print_sheet">' + content + '</div>' +
+          '<div class="sg8knsa2-fixed-wm">SmartGuruji</div>' +
           '<script>window.onload = function(){ setTimeout(function(){ window.focus(); window.print(); }, 350); };<\/script>' +
           '</body></html>';
       }
 
-      function handlePrint() {
+      function executePrint() {
         var printHTML = buildStandalonePrintHTML();
 
-        // Strategy 1: Standalone clean window (fixes Samsung Internet & embedded website PDF issues)
+        // Strategy 1: Standalone clean tab (fixes Samsung Internet & embedded website Save-as-PDF)
         var win = null;
-        try { win = window.open('', '_blank'); } catch (e) { win = null; }
+        try {
+          win = window.open('', '_blank');
+        } catch (e) {
+          win = null;
+        }
         if (win && win.document) {
           win.document.open();
           win.document.write(printHTML);
@@ -1923,13 +1868,13 @@
           return;
         }
 
-        // Strategy 2: Hidden isolated iframe fallback
+        // Strategy 2: Hidden isolated iframe fallback (when popups are blocked)
         try {
-          var oldFrame = document.getElementById('sg8knsa2_print_iframe');
+          var oldFrame = document.getElementById('sg8knsa2-print-frame');
           if (oldFrame) oldFrame.parentNode.removeChild(oldFrame);
 
           var iframe = document.createElement('iframe');
-          iframe.id = 'sg8knsa2_print_iframe';
+          iframe.id = 'sg8knsa2-print-frame';
           iframe.style.position = 'fixed';
           iframe.style.right = '0';
           iframe.style.bottom = '0';
@@ -1947,7 +1892,7 @@
             iframe.contentWindow.print();
           }, 400);
         } catch (err) {
-          // Strategy 3: Direct print fallback
+          // Strategy 3: Direct browser print fallback
           window.print();
         }
       }
@@ -1955,75 +1900,70 @@
       /* =====================================================================
          EVENT BINDINGS
          ===================================================================== */
-      var markBtns = document.querySelectorAll('#sg8knsa2_root .sg8knsa2_mark_btn');
-      markBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          markBtns.forEach(function (b) { b.classList.remove('sg8knsa2_active'); });
-          btn.classList.add('sg8knsa2_active');
-          state.marks = parseInt(btn.getAttribute('data-marks'), 10);
-          generateSets();
-        });
+      document.getElementById('sg8knsa2-btn-new').addEventListener('click', generateSets);
+      document.getElementById('sg8knsa2-btn-set').addEventListener('click', addAnotherSet);
+      document.getElementById('sg8knsa2-btn-edit').addEventListener('click', openEditor);
+      document.getElementById('sg8knsa2-btn-save-edit').addEventListener('click', saveEditorChanges);
+      document.getElementById('sg8knsa2-btn-close-edit').addEventListener('click', function () {
+        document.getElementById('sg8knsa2-editor').classList.remove('sg8knsa2-open');
       });
 
-      var tabBtns = document.querySelectorAll('#sg8knsa2_root .sg8knsa2_tab_btn');
-      function switchView(viewName) {
-        state.view = viewName;
-        tabBtns.forEach(function (b) {
-          b.classList.toggle('sg8knsa2_active', b.getAttribute('data-view') === viewName);
-        });
-        render();
-      }
-      tabBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          switchView(btn.getAttribute('data-view'));
-        });
-      });
-
-      ['sg8knsa2_school', 'sg8knsa2_student', 'sg8knsa2_regno', 'sg8knsa2_date'].forEach(function (id) {
-        document.getElementById(id).addEventListener('input', render);
-      });
-      ['sg8knsa2_chk_logo', 'sg8knsa2_chk_ak'].forEach(function (id) {
-        document.getElementById(id).addEventListener('change', render);
-      });
-      ['sg8knsa2_sets', 'sg8knsa2_diff'].forEach(function (id) {
-        document.getElementById(id).addEventListener('change', generateSets);
-      });
-
-      document.getElementById('sg8knsa2_btn_new').addEventListener('click', generateSets);
-      document.getElementById('sg8knsa2_btn_set').addEventListener('click', function () {
-        var diff = document.getElementById('sg8knsa2_diff').value;
-        state.sets.push(buildSinglePaper(state.marks, diff, state.sets.length));
-        state.activeSetIdx = state.sets.length - 1;
-        renderSetBar();
+      document.getElementById('sg8knsa2-btn-ak').addEventListener('click', function () {
+        state.enableAK = true;
+        document.getElementById('sg8knsa2-toggle-ak').checked = true;
+        state.view = 'ak';
+        syncTabUI();
         render();
       });
-      document.getElementById('sg8knsa2_btn_edit').addEventListener('click', openEditor);
-      document.getElementById('sg8knsa2_btn_save_edit').addEventListener('click', saveEditor);
-      document.getElementById('sg8knsa2_btn_close_edit').addEventListener('click', function () {
-        document.getElementById('sg8knsa2_editor').classList.remove('sg8knsa2_open');
-      });
-      document.getElementById('sg8knsa2_btn_ak').addEventListener('click', function () {
-        document.getElementById('sg8knsa2_chk_ak').checked = true;
-        switchView('ak');
-      });
-      document.getElementById('sg8knsa2_btn_print').addEventListener('click', handlePrint);
-      document.getElementById('sg8knsa2_btn_pdf').addEventListener('click', handlePrint);
-      document.getElementById('sg8knsa2_btn_reset').addEventListener('click', function () {
-        state.marks = 50;
-        markBtns.forEach(function (b) {
-          b.classList.toggle('sg8knsa2_active', b.getAttribute('data-marks') === '50');
-        });
-        document.getElementById('sg8knsa2_sets').value = '1';
-        document.getElementById('sg8knsa2_diff').value = 'ಮಿಶ್ರಿತ';
-        document.getElementById('sg8knsa2_mode').value = 'ಅಧ್ಯಾಯವಾರು';
-        document.getElementById('sg8knsa2_chk_logo').checked = true;
-        document.getElementById('sg8knsa2_chk_ak').checked = true;
-        document.getElementById('sg8knsa2_editor').classList.remove('sg8knsa2_open');
-        switchView('qp');
+
+      document.getElementById('sg8knsa2-btn-print').addEventListener('click', executePrint);
+      document.getElementById('sg8knsa2-btn-pdf').addEventListener('click', executePrint);
+
+      document.getElementById('sg8knsa2-btn-reset').addEventListener('click', function () {
+        document.getElementById('sg8knsa2-school').value = 'ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ / ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ';
+        document.getElementById('sg8knsa2-student').value = '';
+        document.getElementById('sg8knsa2-regno').value = '';
+        document.getElementById('sg8knsa2-date').value = '___ / ___ / 2027';
+        document.getElementById('sg8knsa2-sets').value = '1';
+        document.getElementById('sg8knsa2-diff').value = 'mixed';
+        document.getElementById('sg8knsa2-mode').value = 'random';
+        document.getElementById('sg8knsa2-toggle-ak').checked = true;
+        document.getElementById('sg8knsa2-toggle-logo').checked = true;
+        document.getElementById('sg8knsa2-editor').classList.remove('sg8knsa2-open');
+        state.enableAK = true;
+        state.enableLogo = true;
+        state.view = 'qp';
+        syncTabUI();
         generateSets();
       });
 
-      // Initial generation (Official 50 Marks / 24 Questions)
+      document.getElementById('sg8knsa2-toggle-ak').addEventListener('change', function (e) {
+        state.enableAK = e.target.checked;
+        render();
+      });
+
+      document.getElementById('sg8knsa2-toggle-logo').addEventListener('change', function (e) {
+        state.enableLogo = e.target.checked;
+        render();
+      });
+
+      ['sg8knsa2-school', 'sg8knsa2-student', 'sg8knsa2-regno', 'sg8knsa2-date'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', render);
+      });
+
+      ['sg8knsa2-sets', 'sg8knsa2-diff', 'sg8knsa2-mode'].forEach(function (id) {
+        document.getElementById(id).addEventListener('change', generateSets);
+      });
+
+      document.querySelectorAll('#sg8knsa2-root .sg8knsa2-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          state.view = tab.getAttribute('data-view');
+          syncTabUI();
+          render();
+        });
+      });
+
+      // Initial Generation
       generateSets();
     })();
   </script>
